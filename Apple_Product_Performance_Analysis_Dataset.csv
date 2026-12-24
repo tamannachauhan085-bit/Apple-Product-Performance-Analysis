@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,Region,Country,Product,Category,Units_Sold,Unit_Price_USD,Unit_Cost_USD,Discount_Pct,Sales_Channel,Customer_Segment,Returned,Revenue_USD,Total_Cost_USD,Profit_USD
+APL101488,2025-01-01,North America,Canada,iPhone 16,iPhone,3,799,430,0.05,Retail Store,New Customer,No,2277.15,1290,987.15
+APL101409,2025-01-01,Europe,France,AirPods 4,Accessories,3,129,62,0.1,Online Store,Business,No,348.3,186,162.3
+APL101482,2025-01-01,Asia Pacific,Singapore,iPad Pro,iPad,2,999,590,0.05,Online Store,New Customer,Yes,1898.1,1180,718.1
+APL100845,2025-01-02,Asia Pacific,Japan,AirPods Pro 2,Accessories,6,249,120,0.2,Retail Store,New Customer,No,1195.2,720,475.2
+APL100901,2025-01-02,North America,Canada,iPhone 16,iPhone,5,799,430,0.1,Authorized Reseller,New Customer,No,3595.5,2150,1445.5
+APL101237,2025-01-02,North America,United States,MacBook Air M3,Mac,8,1099,690,0.0,Authorized Reseller,Returning Customer,No,8792.0,5520,3272.0
+APL100381,2025-01-02,Greater China,China,iPhone 16 Pro,iPhone,1,999,540,0.05,Retail Store,Returning Customer,No,949.05,540,409.05
+APL100846,2025-01-02,Asia Pacific,Japan,MacBook Pro 14,Mac,3,1999,1280,0.05,Authorized Reseller,Returning Customer,No,5697.15,3840,1857.15
+APL101294,2025-01-02,Greater China,Hong Kong,iPad Air,iPad,8,599,350,0.05,Retail Store,Returning Customer,No,4552.4,2800,1752.4
+APL100773,2025-01-02,Greater China,China,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,Business,No,2793.0,1470,1323.0
+APL100104,2025-01-03,Greater China,Hong Kong,Apple Watch Ultra 2,Wearables,6,799,430,0.1,Online Store,New Customer,No,4314.6,2580,1734.6
+APL100575,2025-01-03,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Retail Store,Business,No,6834.3,3900,2934.3
+APL101190,2025-01-03,North America,United States,MacBook Pro 14,Mac,8,1999,1280,0.05,Retail Store,New Customer,No,15192.4,10240,4952.4
+APL100465,2025-01-03,North America,Canada,Apple Watch Series 10,Wearables,1,399,210,0.0,Authorized Reseller,New Customer,No,399.0,210,189.0
+APL100707,2025-01-03,North America,Canada,iPhone 16 Pro Max,iPhone,3,1199,650,0.05,Retail Store,Returning Customer,No,3417.15,1950,1467.15
+APL101279,2025-01-03,Europe,France,iPhone 16 Pro,iPhone,3,999,540,0.05,Authorized Reseller,Returning Customer,No,2847.15,1620,1227.15
+APL101070,2025-01-04,Asia Pacific,India,iPhone 16 Pro,iPhone,5,999,540,0.1,Retail Store,New Customer,No,4495.5,2700,1795.5
+APL100303,2025-01-04,North America,United States,iPhone 16 Pro,iPhone,5,999,540,0.05,Online Store,Returning Customer,No,4745.25,2700,2045.25
+APL101175,2025-01-04,North America,United States,Apple Watch Ultra 2,Wearables,8,799,430,0.0,Authorized Reseller,Returning Customer,No,6392.0,3440,2952.0
+APL100801,2025-01-05,North America,United States,iPhone 16,iPhone,6,799,430,0.05,Authorized Reseller,New Customer,No,4554.3,2580,1974.3
+APL100790,2025-01-05,Europe,United Kingdom,Apple Watch Series 10,Wearables,6,399,210,0.05,Online Store,New Customer,No,2274.3,1260,1014.3
+APL100410,2025-01-06,Asia Pacific,Australia,iPhone 16,iPhone,2,799,430,0.1,Online Store,Returning Customer,No,1438.2,860,578.2
+APL100839,2025-01-06,North America,United States,AirPods 4,Accessories,1,129,62,0.0,Retail Store,Returning Customer,No,129.0,62,67.0
+APL101038,2025-01-06,Asia Pacific,Singapore,AirPods 4,Accessories,5,129,62,0.2,Authorized Reseller,Returning Customer,No,516.0,310,206.0
+APL101121,2025-01-06,North America,United States,AirPods Pro 2,Accessories,5,249,120,0.15,Online Store,Business,No,1058.25,600,458.25
+APL100889,2025-01-06,North America,United States,AirPods Pro 2,Accessories,8,249,120,0.0,Retail Store,New Customer,No,1992.0,960,1032.0
+APL100478,2025-01-07,Europe,United Kingdom,AirPods Pro 2,Accessories,2,249,120,0.0,Online Store,New Customer,No,498.0,240,258.0
+APL100415,2025-01-07,North America,Canada,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Authorized Reseller,New Customer,No,5995.0,3250,2745.0
+APL101366,2025-01-07,Greater China,Hong Kong,iPhone 16,iPhone,1,799,430,0.0,Authorized Reseller,Returning Customer,No,799.0,430,369.0
+APL100233,2025-01-08,Asia Pacific,Singapore,MacBook Pro 14,Mac,5,1999,1280,0.05,Online Store,Returning Customer,Yes,9495.25,6400,3095.25
+APL100300,2025-01-08,North America,Canada,iPhone 16,iPhone,4,799,430,0.05,Online Store,Returning Customer,No,3036.2,1720,1316.2
+APL100540,2025-01-08,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Online Store,Returning Customer,No,6834.3,3900,2934.3
+APL100821,2025-01-09,Europe,United Kingdom,Apple Watch Ultra 2,Wearables,7,799,430,0.15,Retail Store,New Customer,No,4754.05,3010,1744.05
+APL101167,2025-01-09,Asia Pacific,India,iPhone 16,iPhone,3,799,430,0.05,Authorized Reseller,Returning Customer,No,2277.15,1290,987.15
+APL100170,2025-01-09,Europe,Germany,iPad Air,iPad,6,599,350,0.05,Retail Store,New Customer,No,3414.3,2100,1314.3
+APL100272,2025-01-09,Asia Pacific,Singapore,iPad Air,iPad,1,599,350,0.0,Authorized Reseller,New Customer,No,599.0,350,249.0
+APL100369,2025-01-09,North America,Canada,iPhone 16,iPhone,7,799,430,0.1,Online Store,New Customer,No,5033.7,3010,2023.7
+APL101180,2025-01-10,Europe,United Kingdom,AirPods Pro 2,Accessories,3,249,120,0.0,Retail Store,Returning Customer,No,747.0,360,387.0
+APL101399,2025-01-10,Asia Pacific,Australia,iPhone 16,iPhone,2,799,430,0.15,Authorized Reseller,New Customer,No,1358.3,860,498.3
+APL100429,2025-01-10,North America,United States,AirPods Pro 2,Accessories,4,249,120,0.1,Authorized Reseller,Returning Customer,No,896.4,480,416.4
+APL100454,2025-01-10,Asia Pacific,India,iPhone 16,iPhone,7,799,430,0.1,Authorized Reseller,New Customer,No,5033.7,3010,2023.7
+APL101493,2025-01-11,Europe,France,Apple TV 4K,Accessories,1,129,75,0.0,Authorized Reseller,Returning Customer,No,129.0,75,54.0
+APL101300,2025-01-11,North America,United States,Apple Watch Series 10,Wearables,3,399,210,0.0,Retail Store,New Customer,No,1197.0,630,567.0
+APL100830,2025-01-11,Greater China,China,iPad Pro,iPad,3,999,590,0.15,Online Store,New Customer,No,2547.45,1770,777.45
+APL100138,2025-01-12,North America,United States,iPhone 16,iPhone,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL100385,2025-01-12,Greater China,China,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,New Customer,No,3996.0,2160,1836.0
+APL100787,2025-01-12,Asia Pacific,Japan,Apple TV 4K,Accessories,5,129,75,0.15,Retail Store,Business,No,548.25,375,173.25
+APL100147,2025-01-13,North America,Canada,Apple Watch Series 10,Wearables,6,399,210,0.0,Authorized Reseller,Returning Customer,No,2394.0,1260,1134.0
+APL100663,2025-01-13,Asia Pacific,Japan,AirPods Pro 2,Accessories,1,249,120,0.05,Online Store,Returning Customer,No,236.55,120,116.55
+APL100117,2025-01-14,Greater China,China,iPhone 16,iPhone,4,799,430,0.05,Retail Store,New Customer,No,3036.2,1720,1316.2
+APL101446,2025-01-14,Asia Pacific,India,MacBook Air M3,Mac,1,1099,690,0.0,Retail Store,New Customer,No,1099.0,690,409.0
+APL100970,2025-01-14,Asia Pacific,Japan,iPhone 16,iPhone,3,799,430,0.05,Online Store,New Customer,No,2277.15,1290,987.15
+APL100844,2025-01-14,Europe,Germany,iPad Air,iPad,2,599,350,0.1,Authorized Reseller,New Customer,No,1078.2,700,378.2
+APL100328,2025-01-14,Europe,Germany,AirPods 4,Accessories,1,129,62,0.1,Authorized Reseller,New Customer,No,116.1,62,54.1
+APL101266,2025-01-14,Europe,Germany,MacBook Pro 14,Mac,2,1999,1280,0.05,Online Store,Business,No,3798.1,2560,1238.1
+APL100870,2025-01-15,North America,United States,MacBook Air M3,Mac,6,1099,690,0.0,Authorized Reseller,Business,No,6594.0,4140,2454.0
+APL101240,2025-01-15,North America,United States,iPad Pro,iPad,5,999,590,0.2,Authorized Reseller,Business,No,3996.0,2950,1046.0
+APL101452,2025-01-15,Greater China,Hong Kong,Apple TV 4K,Accessories,4,129,75,0.1,Authorized Reseller,New Customer,No,464.4,300,164.4
+APL100902,2025-01-16,North America,Canada,AirPods 4,Accessories,2,129,62,0.1,Online Store,New Customer,No,232.2,124,108.2
+APL101019,2025-01-16,North America,Canada,iPhone 16,iPhone,7,799,430,0.0,Authorized Reseller,Business,No,5593.0,3010,2583.0
+APL101099,2025-01-16,Europe,France,Apple Watch Series 10,Wearables,6,399,210,0.05,Online Store,Returning Customer,No,2274.3,1260,1014.3
+APL100562,2025-01-16,Greater China,Hong Kong,MacBook Pro 14,Mac,3,1999,1280,0.0,Online Store,Business,No,5997.0,3840,2157.0
+APL100817,2025-01-16,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.05,Online Store,New Customer,No,2088.1,1380,708.1
+APL100250,2025-01-16,North America,United States,MacBook Air M3,Mac,1,1099,690,0.0,Retail Store,New Customer,No,1099.0,690,409.0
+APL100056,2025-01-16,North America,United States,MacBook Pro 14,Mac,6,1999,1280,0.1,Retail Store,New Customer,No,10794.6,7680,3114.6
+APL101110,2025-01-17,North America,United States,MacBook Pro 14,Mac,7,1999,1280,0.05,Retail Store,New Customer,No,13293.35,8960,4333.35
+APL100352,2025-01-17,North America,Canada,iPhone 16,iPhone,2,799,430,0.0,Online Store,New Customer,No,1598.0,860,738.0
+APL100811,2025-01-17,Greater China,Hong Kong,iPad Air,iPad,8,599,350,0.1,Authorized Reseller,Business,No,4312.8,2800,1512.8
+APL100397,2025-01-17,Asia Pacific,Singapore,iPhone 16,iPhone,2,799,430,0.05,Online Store,Returning Customer,No,1518.1,860,658.1
+APL101286,2025-01-18,Asia Pacific,Australia,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,New Customer,No,2397.0,1290,1107.0
+APL101270,2025-01-18,Europe,Germany,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,New Customer,No,2793.0,1470,1323.0
+APL101463,2025-01-18,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Retail Store,Business,No,1199.0,650,549.0
+APL100574,2025-01-18,Asia Pacific,Singapore,MacBook Air M3,Mac,3,1099,690,0.0,Authorized Reseller,Returning Customer,No,3297.0,2070,1227.0
+APL100848,2025-01-19,North America,United States,Apple Watch Series 10,Wearables,8,399,210,0.05,Retail Store,New Customer,No,3032.4,1680,1352.4
+APL101453,2025-01-19,Greater China,China,iPad Pro,iPad,8,999,590,0.2,Online Store,Business,No,6393.6,4720,1673.6
+APL100584,2025-01-19,Greater China,China,Apple Watch Series 10,Wearables,1,399,210,0.1,Retail Store,Returning Customer,No,359.1,210,149.1
+APL100699,2025-01-19,Asia Pacific,Australia,iPhone 16,iPhone,6,799,430,0.05,Retail Store,Returning Customer,No,4554.3,2580,1974.3
+APL101464,2025-01-19,Europe,United Kingdom,Apple TV 4K,Accessories,8,129,75,0.1,Retail Store,Returning Customer,No,928.8,600,328.8
+APL100887,2025-01-20,Europe,United Kingdom,Apple TV 4K,Accessories,6,129,75,0.2,Retail Store,Returning Customer,Yes,619.2,450,169.2
+APL100898,2025-01-20,Asia Pacific,Japan,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Returning Customer,No,6594.0,4140,2454.0
+APL100546,2025-01-20,Europe,Germany,MacBook Air M3,Mac,1,1099,690,0.1,Authorized Reseller,Returning Customer,No,989.1,690,299.1
+APL101267,2025-01-21,North America,United States,MacBook Air M3,Mac,3,1099,690,0.1,Retail Store,Business,No,2967.3,2070,897.3
+APL100858,2025-01-21,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Returning Customer,No,6594.0,4140,2454.0
+APL101026,2025-01-21,Europe,United Kingdom,AirPods Pro 2,Accessories,2,249,120,0.1,Online Store,New Customer,No,448.2,240,208.2
+APL101021,2025-01-21,Europe,Germany,iPhone 16 Pro,iPhone,2,999,540,0.05,Online Store,New Customer,No,1898.1,1080,818.1
+APL100542,2025-01-21,Asia Pacific,India,iPad Air,iPad,6,599,350,0.1,Online Store,Business,No,3234.6,2100,1134.6
+APL100150,2025-01-22,Europe,United Kingdom,iPhone 16 Pro,iPhone,7,999,540,0.0,Authorized Reseller,Returning Customer,No,6993.0,3780,3213.0
+APL101136,2025-01-22,North America,Canada,iPhone 16,iPhone,3,799,430,0.15,Online Store,Returning Customer,No,2037.45,1290,747.45
+APL101351,2025-01-23,Asia Pacific,India,iPhone 16 Pro,iPhone,8,999,540,0.0,Online Store,Returning Customer,No,7992.0,4320,3672.0
+APL101470,2025-01-23,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.05,Authorized Reseller,New Customer,No,5694.3,3240,2454.3
+APL101411,2025-01-23,Europe,United Kingdom,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,New Customer,No,6594.0,4140,2454.0
+APL100619,2025-01-23,North America,Canada,iPhone 16 Pro Max,iPhone,4,1199,650,0.0,Authorized Reseller,Returning Customer,No,4796.0,2600,2196.0
+APL100036,2025-01-24,Europe,Germany,Apple Watch Series 10,Wearables,3,399,210,0.0,Retail Store,New Customer,No,1197.0,630,567.0
+APL100279,2025-01-24,Asia Pacific,India,iPhone 16 Pro Max,iPhone,8,1199,650,0.2,Retail Store,Returning Customer,No,7673.6,5200,2473.6
+APL101456,2025-01-24,Europe,France,iPhone 16 Pro Max,iPhone,1,1199,650,0.05,Online Store,New Customer,No,1139.05,650,489.05
+APL100387,2025-01-25,Europe,France,iPad Air,iPad,7,599,350,0.0,Online Store,New Customer,No,4193.0,2450,1743.0
+APL101035,2025-01-25,North America,United States,iPhone 16,iPhone,7,799,430,0.15,Online Store,Returning Customer,Yes,4754.05,3010,1744.05
+APL100518,2025-01-25,Greater China,Hong Kong,iPhone 16 Pro,iPhone,1,999,540,0.1,Retail Store,Business,No,899.1,540,359.1
+APL101362,2025-01-25,Europe,Germany,iPad Air,iPad,6,599,350,0.0,Online Store,Returning Customer,No,3594.0,2100,1494.0
+APL100045,2025-01-25,North America,United States,Apple Watch Series 10,Wearables,8,399,210,0.1,Retail Store,Returning Customer,No,2872.8,1680,1192.8
+APL100899,2025-01-26,Greater China,Hong Kong,iPhone 16,iPhone,6,799,430,0.15,Online Store,New Customer,No,4074.9,2580,1494.9
+APL101022,2025-01-27,Asia Pacific,Australia,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,Returning Customer,No,1998.0,1080,918.0
+APL100659,2025-01-27,Greater China,China,AirPods 4,Accessories,7,129,62,0.0,Retail Store,Returning Customer,No,903.0,434,469.0
+APL100069,2025-01-28,Asia Pacific,Japan,Apple Watch Series 10,Wearables,5,399,210,0.05,Online Store,New Customer,No,1895.25,1050,845.25
+APL101215,2025-01-28,Asia Pacific,Singapore,iPad Air,iPad,7,599,350,0.05,Online Store,Business,No,3983.35,2450,1533.35
+APL101253,2025-01-28,Greater China,China,iPhone 16 Pro,iPhone,6,999,540,0.05,Online Store,Returning Customer,No,5694.3,3240,2454.3
+APL101055,2025-01-28,Asia Pacific,Australia,AirPods 4,Accessories,4,129,62,0.1,Online Store,New Customer,No,464.4,248,216.4
+APL100217,2025-01-29,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Retail Store,New Customer,No,6474.6,3900,2574.6
+APL100127,2025-01-29,Europe,United Kingdom,iPad Air,iPad,8,599,350,0.0,Online Store,Returning Customer,No,4792.0,2800,1992.0
+APL101027,2025-01-29,Asia Pacific,Australia,iPad Pro,iPad,8,999,590,0.0,Online Store,Business,No,7992.0,4720,3272.0
+APL101096,2025-01-30,Asia Pacific,Japan,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Online Store,Returning Customer,No,7553.7,4550,3003.7
+APL100439,2025-01-30,North America,United States,iPhone 16,iPhone,3,799,430,0.1,Online Store,New Customer,No,2157.3,1290,867.3
+APL100431,2025-01-31,Asia Pacific,India,iPad Air,iPad,1,599,350,0.15,Online Store,New Customer,No,509.15,350,159.15
+APL101122,2025-01-31,Europe,United Kingdom,AirPods 4,Accessories,2,129,62,0.0,Online Store,New Customer,No,258.0,124,134.0
+APL100246,2025-01-31,Europe,United Kingdom,iPad Air,iPad,6,599,350,0.0,Authorized Reseller,Returning Customer,No,3594.0,2100,1494.0
+APL100678,2025-01-31,North America,United States,iPad Air,iPad,1,599,350,0.1,Online Store,Business,No,539.1,350,189.1
+APL100280,2025-01-31,Europe,United Kingdom,iPhone 16,iPhone,2,799,430,0.1,Authorized Reseller,New Customer,No,1438.2,860,578.2
+APL101256,2025-01-31,Greater China,China,iPhone 16,iPhone,2,799,430,0.0,Retail Store,Returning Customer,No,1598.0,860,738.0
+APL101361,2025-01-31,Europe,Germany,iPhone 16 Pro,iPhone,4,999,540,0.1,Online Store,Business,No,3596.4,2160,1436.4
+APL101328,2025-01-31,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.1,Online Store,Returning Customer,No,1436.4,840,596.4
+APL100007,2025-02-01,North America,United States,iPad Air,iPad,7,599,350,0.1,Retail Store,Returning Customer,No,3773.7,2450,1323.7
+APL100196,2025-02-01,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,New Customer,No,2198.0,1380,818.0
+APL100753,2025-02-01,Europe,France,MacBook Air M3,Mac,7,1099,690,0.05,Online Store,Returning Customer,No,7308.35,4830,2478.35
+APL100881,2025-02-01,Europe,United Kingdom,Apple Watch Series 10,Wearables,4,399,210,0.0,Retail Store,New Customer,No,1596.0,840,756.0
+APL100172,2025-02-02,Asia Pacific,Australia,Apple Watch Series 10,Wearables,7,399,210,0.05,Retail Store,Returning Customer,No,2653.35,1470,1183.35
+APL100728,2025-02-02,Greater China,Hong Kong,iPhone 16 Pro,iPhone,7,999,540,0.0,Online Store,Business,No,6993.0,3780,3213.0
+APL100695,2025-02-02,North America,United States,Apple Watch Series 10,Wearables,1,399,210,0.0,Online Store,Returning Customer,No,399.0,210,189.0
+APL100001,2025-02-02,North America,Canada,AirPods 4,Accessories,4,129,62,0.05,Online Store,New Customer,No,490.2,248,242.2
+APL100359,2025-02-03,Greater China,China,Apple Watch Series 10,Wearables,7,399,210,0.05,Online Store,New Customer,No,2653.35,1470,1183.35
+APL100826,2025-02-03,North America,United States,iPad Air,iPad,4,599,350,0.05,Authorized Reseller,New Customer,No,2276.2,1400,876.2
+APL100133,2025-02-03,Greater China,China,iPhone 16,iPhone,8,799,430,0.1,Online Store,New Customer,No,5752.8,3440,2312.8
+APL100910,2025-02-03,North America,Canada,AirPods 4,Accessories,2,129,62,0.15,Retail Store,Returning Customer,No,219.3,124,95.3
+APL100033,2025-02-03,Europe,France,iPhone 16 Pro,iPhone,6,999,540,0.2,Retail Store,New Customer,No,4795.2,3240,1555.2
+APL100243,2025-02-04,Asia Pacific,Japan,AirPods Pro 2,Accessories,6,249,120,0.0,Authorized Reseller,Returning Customer,No,1494.0,720,774.0
+APL100674,2025-02-04,Europe,Germany,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Retail Store,New Customer,No,1199.0,650,549.0
+APL100977,2025-02-04,North America,United States,iPhone 16,iPhone,2,799,430,0.05,Online Store,Business,No,1518.1,860,658.1
+APL100700,2025-02-04,North America,Canada,MacBook Air M3,Mac,7,1099,690,0.1,Retail Store,New Customer,No,6923.7,4830,2093.7
+APL100951,2025-02-04,Greater China,China,MacBook Air M3,Mac,4,1099,690,0.05,Online Store,New Customer,No,4176.2,2760,1416.2
+APL100010,2025-02-04,Europe,France,Apple Watch Series 10,Wearables,2,399,210,0.0,Online Store,Returning Customer,No,798.0,420,378.0
+APL100376,2025-02-04,Europe,Germany,MacBook Air M3,Mac,4,1099,690,0.1,Authorized Reseller,New Customer,No,3956.4,2760,1196.4
+APL100581,2025-02-04,Asia Pacific,Japan,Apple Watch Ultra 2,Wearables,4,799,430,0.1,Online Store,New Customer,No,2876.4,1720,1156.4
+APL100791,2025-02-04,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,2,999,540,0.05,Authorized Reseller,New Customer,No,1898.1,1080,818.1
+APL100087,2025-02-05,Asia Pacific,India,iPhone 16 Pro,iPhone,6,999,540,0.1,Online Store,Returning Customer,No,5394.6,3240,2154.6
+APL100218,2025-02-05,North America,Canada,iPhone 16,iPhone,1,799,430,0.0,Online Store,Returning Customer,No,799.0,430,369.0
+APL100588,2025-02-06,Europe,United Kingdom,MacBook Pro 14,Mac,8,1999,1280,0.05,Retail Store,Returning Customer,No,15192.4,10240,4952.4
+APL100891,2025-02-06,Asia Pacific,India,iPhone 16,iPhone,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL101450,2025-02-07,Asia Pacific,Australia,iPhone 16,iPhone,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL100258,2025-02-07,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.05,Online Store,New Customer,Yes,2278.1,1300,978.1
+APL100580,2025-02-07,North America,Canada,iPhone 16,iPhone,6,799,430,0.1,Online Store,Business,No,4314.6,2580,1734.6
+APL101289,2025-02-07,Europe,Germany,Apple TV 4K,Accessories,3,129,75,0.05,Online Store,Returning Customer,No,367.65,225,142.65
+APL101359,2025-02-07,North America,United States,MacBook Pro 14,Mac,8,1999,1280,0.0,Retail Store,Business,No,15992.0,10240,5752.0
+APL101436,2025-02-07,North America,United States,iPad Air,iPad,1,599,350,0.05,Authorized Reseller,New Customer,No,569.05,350,219.05
+APL100171,2025-02-08,North America,United States,Apple TV 4K,Accessories,5,129,75,0.05,Retail Store,New Customer,No,612.75,375,237.75
+APL100818,2025-02-08,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.0,Retail Store,Returning Customer,No,5994.0,3240,2754.0
+APL101166,2025-02-08,North America,United States,iPhone 16 Pro,iPhone,4,999,540,0.0,Authorized Reseller,Returning Customer,Yes,3996.0,2160,1836.0
+APL100583,2025-02-08,Europe,United Kingdom,MacBook Air M3,Mac,7,1099,690,0.0,Online Store,New Customer,No,7693.0,4830,2863.0
+APL100460,2025-02-08,Europe,France,AirPods 4,Accessories,4,129,62,0.1,Retail Store,New Customer,No,464.4,248,216.4
+APL100516,2025-02-08,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,8,399,210,0.05,Online Store,Returning Customer,No,3032.4,1680,1352.4
+APL101272,2025-02-09,North America,United States,MacBook Air M3,Mac,5,1099,690,0.05,Online Store,Returning Customer,No,5220.25,3450,1770.25
+APL100480,2025-02-09,North America,Canada,iPad Air,iPad,6,599,350,0.0,Authorized Reseller,New Customer,No,3594.0,2100,1494.0
+APL100322,2025-02-09,Asia Pacific,Australia,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Business,No,6594.0,4140,2454.0
+APL101227,2025-02-09,Europe,Germany,iPad Air,iPad,3,599,350,0.1,Authorized Reseller,Returning Customer,No,1617.3,1050,567.3
+APL100310,2025-02-09,Asia Pacific,Singapore,iPhone 16,iPhone,4,799,430,0.0,Online Store,Business,Yes,3196.0,1720,1476.0
+APL101489,2025-02-10,Europe,France,iPhone 16 Pro,iPhone,8,999,540,0.1,Retail Store,Returning Customer,No,7192.8,4320,2872.8
+APL101484,2025-02-10,Greater China,Hong Kong,iPhone 16 Pro,iPhone,3,999,540,0.1,Retail Store,New Customer,No,2697.3,1620,1077.3
+APL100808,2025-02-10,Europe,France,iPad Pro,iPad,8,999,590,0.05,Online Store,Business,No,7592.4,4720,2872.4
+APL101466,2025-02-10,North America,United States,iPhone 16,iPhone,4,799,430,0.15,Online Store,Returning Customer,No,2716.6,1720,996.6
+APL101216,2025-02-11,North America,United States,iPhone 16 Pro,iPhone,3,999,540,0.15,Authorized Reseller,New Customer,No,2547.45,1620,927.45
+APL100873,2025-02-11,Asia Pacific,Japan,iPhone 16,iPhone,7,799,430,0.1,Online Store,Business,No,5033.7,3010,2023.7
+APL100120,2025-02-11,North America,Canada,iPhone 16 Pro,iPhone,6,999,540,0.0,Retail Store,New Customer,No,5994.0,3240,2754.0
+APL101321,2025-02-11,Greater China,Hong Kong,AirPods 4,Accessories,8,129,62,0.1,Online Store,New Customer,Yes,928.8,496,432.8
+APL100501,2025-02-11,North America,United States,MacBook Air M3,Mac,8,1099,690,0.0,Retail Store,Returning Customer,No,8792.0,5520,3272.0
+APL100538,2025-02-12,North America,Canada,iPad Air,iPad,2,599,350,0.1,Online Store,Returning Customer,No,1078.2,700,378.2
+APL100365,2025-02-12,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,3,1199,650,0.1,Authorized Reseller,New Customer,No,3237.3,1950,1287.3
+APL101020,2025-02-12,Asia Pacific,Australia,Apple Watch Series 10,Wearables,4,399,210,0.0,Retail Store,Business,No,1596.0,840,756.0
+APL100726,2025-02-12,Europe,Germany,AirPods 4,Accessories,3,129,62,0.0,Retail Store,New Customer,No,387.0,186,201.0
+APL100497,2025-02-13,Asia Pacific,Australia,Apple Watch Series 10,Wearables,4,399,210,0.0,Authorized Reseller,Returning Customer,No,1596.0,840,756.0
+APL100313,2025-02-13,North America,Canada,iPad Air,iPad,4,599,350,0.0,Online Store,Business,No,2396.0,1400,996.0
+APL100198,2025-02-13,Greater China,China,iPhone 16,iPhone,3,799,430,0.05,Retail Store,Returning Customer,No,2277.15,1290,987.15
+APL101157,2025-02-13,Europe,France,AirPods Pro 2,Accessories,1,249,120,0.2,Retail Store,Returning Customer,No,199.2,120,79.2
+APL100863,2025-02-13,Asia Pacific,Australia,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,Returning Customer,No,2793.0,1470,1323.0
+APL101050,2025-02-13,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,6,399,210,0.2,Online Store,New Customer,No,1915.2,1260,655.2
+APL100946,2025-02-13,Europe,Germany,AirPods Pro 2,Accessories,3,249,120,0.05,Retail Store,New Customer,No,709.65,360,349.65
+APL100724,2025-02-13,Europe,France,MacBook Air M3,Mac,8,1099,690,0.2,Retail Store,New Customer,No,7033.6,5520,1513.6
+APL101343,2025-02-13,Europe,Germany,iPad Air,iPad,7,599,350,0.05,Online Store,Business,No,3983.35,2450,1533.35
+APL100778,2025-02-13,Europe,France,iPhone 16,iPhone,4,799,430,0.0,Retail Store,Returning Customer,No,3196.0,1720,1476.0
+APL100386,2025-02-14,North America,United States,Apple Watch Series 10,Wearables,6,399,210,0.1,Retail Store,Returning Customer,No,2154.6,1260,894.6
+APL100418,2025-02-14,Europe,United Kingdom,Apple Watch Ultra 2,Wearables,2,799,430,0.15,Online Store,Returning Customer,No,1358.3,860,498.3
+APL100784,2025-02-14,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,3,999,540,0.0,Online Store,Business,No,2997.0,1620,1377.0
+APL100783,2025-02-14,Europe,France,AirPods Pro 2,Accessories,8,249,120,0.0,Online Store,New Customer,No,1992.0,960,1032.0
+APL101238,2025-02-15,Asia Pacific,Singapore,AirPods 4,Accessories,1,129,62,0.1,Authorized Reseller,Returning Customer,Yes,116.1,62,54.1
+APL100874,2025-02-15,North America,United States,iPhone 16,iPhone,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL100436,2025-02-15,Asia Pacific,Australia,iPad Air,iPad,5,599,350,0.0,Online Store,New Customer,No,2995.0,1750,1245.0
+APL101005,2025-02-16,North America,Canada,MacBook Pro 14,Mac,3,1999,1280,0.15,Online Store,Returning Customer,No,5097.45,3840,1257.45
+APL100221,2025-02-16,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.1,Retail Store,Returning Customer,No,1798.2,1080,718.2
+APL100018,2025-02-16,North America,United States,iPhone 16,iPhone,7,799,430,0.15,Retail Store,New Customer,No,4754.05,3010,1744.05
+APL100157,2025-02-16,Europe,United Kingdom,iPhone 16,iPhone,7,799,430,0.05,Retail Store,New Customer,No,5313.35,3010,2303.35
+APL100759,2025-02-16,North America,Canada,AirPods Pro 2,Accessories,8,249,120,0.1,Retail Store,Returning Customer,No,1792.8,960,832.8
+APL100705,2025-02-17,North America,Canada,iPhone 16,iPhone,1,799,430,0.05,Authorized Reseller,Returning Customer,No,759.05,430,329.05
+APL100434,2025-02-17,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.05,Online Store,Business,No,2847.15,1620,1227.15
+APL100945,2025-02-17,Asia Pacific,Japan,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,Returning Customer,No,1998.0,1080,918.0
+APL100074,2025-02-17,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,6,399,210,0.0,Online Store,Business,No,2394.0,1260,1134.0
+APL100948,2025-02-18,Asia Pacific,Japan,iPhone 16,iPhone,7,799,430,0.0,Authorized Reseller,New Customer,No,5593.0,3010,2583.0
+APL100443,2025-02-18,Greater China,Hong Kong,iPhone 16,iPhone,2,799,430,0.05,Retail Store,New Customer,No,1518.1,860,658.1
+APL100670,2025-02-18,Greater China,China,iPad Air,iPad,3,599,350,0.0,Online Store,Returning Customer,No,1797.0,1050,747.0
+APL100414,2025-02-18,North America,Canada,iPhone 16,iPhone,1,799,430,0.0,Retail Store,Business,No,799.0,430,369.0
+APL101358,2025-02-19,Greater China,China,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Authorized Reseller,Returning Customer,No,5995.0,3250,2745.0
+APL100604,2025-02-19,North America,United States,iPhone 16 Pro,iPhone,2,999,540,0.0,Retail Store,Returning Customer,No,1998.0,1080,918.0
+APL101342,2025-02-19,Greater China,Hong Kong,iPhone 16,iPhone,6,799,430,0.1,Online Store,New Customer,No,4314.6,2580,1734.6
+APL100823,2025-02-19,Europe,France,MacBook Pro 14,Mac,2,1999,1280,0.0,Online Store,Returning Customer,No,3998.0,2560,1438.0
+APL100721,2025-02-20,Greater China,China,iPad Pro,iPad,7,999,590,0.05,Online Store,Business,No,6643.35,4130,2513.35
+APL101445,2025-02-20,Europe,United Kingdom,iPhone 16,iPhone,7,799,430,0.05,Authorized Reseller,Returning Customer,No,5313.35,3010,2303.35
+APL100682,2025-02-20,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,8,999,540,0.0,Retail Store,New Customer,No,7992.0,4320,3672.0
+APL100769,2025-02-21,North America,Canada,iPad Pro,iPad,6,999,590,0.1,Online Store,Returning Customer,No,5394.6,3540,1854.6
+APL101090,2025-02-21,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,2,999,540,0.1,Online Store,New Customer,No,1798.2,1080,718.2
+APL100620,2025-02-21,North America,United States,Apple TV 4K,Accessories,5,129,75,0.0,Authorized Reseller,Returning Customer,Yes,645.0,375,270.0
+APL100306,2025-02-21,Asia Pacific,Singapore,iPhone 16,iPhone,2,799,430,0.15,Online Store,New Customer,No,1358.3,860,498.3
+APL100100,2025-02-21,Greater China,Hong Kong,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,New Customer,No,2397.0,1290,1107.0
+APL100329,2025-02-21,Asia Pacific,Singapore,MacBook Pro 14,Mac,4,1999,1280,0.15,Online Store,Returning Customer,No,6796.6,5120,1676.6
+APL100241,2025-02-21,Asia Pacific,Japan,AirPods Pro 2,Accessories,3,249,120,0.0,Online Store,New Customer,No,747.0,360,387.0
+APL100118,2025-02-21,Asia Pacific,Australia,Apple Watch Series 10,Wearables,1,399,210,0.1,Online Store,Returning Customer,No,359.1,210,149.1
+APL101187,2025-02-21,Europe,France,iPhone 16,iPhone,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL100462,2025-02-21,Asia Pacific,Australia,Apple Watch Ultra 2,Wearables,3,799,430,0.05,Retail Store,New Customer,No,2277.15,1290,987.15
+APL100834,2025-02-22,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.0,Retail Store,New Customer,No,6594.0,4140,2454.0
+APL101063,2025-02-22,Asia Pacific,Singapore,iPhone 16,iPhone,7,799,430,0.2,Retail Store,New Customer,No,4474.4,3010,1464.4
+APL100408,2025-02-22,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.1,Authorized Reseller,Returning Customer,No,2697.3,1620,1077.3
+APL100924,2025-02-22,North America,United States,AirPods Pro 2,Accessories,2,249,120,0.05,Online Store,New Customer,No,473.1,240,233.1
+APL100256,2025-02-22,Europe,Germany,AirPods 4,Accessories,3,129,62,0.05,Retail Store,New Customer,No,367.65,186,181.65
+APL100528,2025-02-22,North America,United States,iPhone 16,iPhone,5,799,430,0.05,Retail Store,Returning Customer,No,3795.25,2150,1645.25
+APL100752,2025-02-23,Greater China,China,MacBook Pro 14,Mac,5,1999,1280,0.0,Retail Store,New Customer,No,9995.0,6400,3595.0
+APL100975,2025-02-23,Europe,United Kingdom,iPhone 16,iPhone,5,799,430,0.05,Authorized Reseller,New Customer,Yes,3795.25,2150,1645.25
+APL100522,2025-02-23,Europe,Germany,AirPods 4,Accessories,5,129,62,0.15,Authorized Reseller,Business,No,548.25,310,238.25
+APL101104,2025-02-24,Asia Pacific,Japan,iPhone 16 Pro Max,iPhone,4,1199,650,0.05,Retail Store,Returning Customer,No,4556.2,2600,1956.2
+APL100938,2025-02-24,Europe,United Kingdom,iPad Pro,iPad,1,999,590,0.0,Retail Store,Returning Customer,No,999.0,590,409.0
+APL100457,2025-02-24,Europe,United Kingdom,AirPods Pro 2,Accessories,1,249,120,0.15,Retail Store,New Customer,No,211.65,120,91.65
+APL100182,2025-02-25,Europe,United Kingdom,iPhone 16 Pro,iPhone,2,999,540,0.05,Retail Store,New Customer,No,1898.1,1080,818.1
+APL100390,2025-02-25,Asia Pacific,Japan,iPhone 16 Pro,iPhone,4,999,540,0.05,Online Store,New Customer,No,3796.2,2160,1636.2
+APL100357,2025-02-25,North America,Canada,iPad Air,iPad,6,599,350,0.0,Retail Store,New Customer,No,3594.0,2100,1494.0
+APL101481,2025-02-25,North America,Canada,MacBook Air M3,Mac,3,1099,690,0.1,Online Store,New Customer,No,2967.3,2070,897.3
+APL100273,2025-02-25,Greater China,China,iPad Pro,iPad,7,999,590,0.05,Online Store,Business,No,6643.35,4130,2513.35
+APL100058,2025-02-26,North America,Canada,iPhone 16,iPhone,2,799,430,0.0,Authorized Reseller,Returning Customer,No,1598.0,860,738.0
+APL101229,2025-02-26,Asia Pacific,Japan,iPad Air,iPad,1,599,350,0.0,Authorized Reseller,New Customer,No,599.0,350,249.0
+APL100961,2025-02-26,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Online Store,Business,No,1199.0,650,549.0
+APL100884,2025-02-26,Asia Pacific,Japan,MacBook Air M3,Mac,1,1099,690,0.0,Retail Store,Returning Customer,No,1099.0,690,409.0
+APL100536,2025-02-26,Greater China,China,AirPods 4,Accessories,5,129,62,0.1,Authorized Reseller,New Customer,No,580.5,310,270.5
+APL100533,2025-02-26,Europe,Germany,MacBook Air M3,Mac,5,1099,690,0.05,Online Store,Business,No,5220.25,3450,1770.25
+APL101046,2025-02-26,North America,Canada,iPhone 16 Pro,iPhone,8,999,540,0.1,Retail Store,New Customer,No,7192.8,4320,2872.8
+APL101406,2025-02-26,Greater China,China,iPad Air,iPad,2,599,350,0.05,Authorized Reseller,Returning Customer,No,1138.1,700,438.1
+APL100937,2025-02-27,Europe,Germany,iPhone 16 Pro Max,iPhone,5,1199,650,0.1,Retail Store,Returning Customer,No,5395.5,3250,2145.5
+APL100847,2025-02-27,North America,United States,Apple Watch Series 10,Wearables,5,399,210,0.0,Online Store,Returning Customer,No,1995.0,1050,945.0
+APL100750,2025-02-27,Asia Pacific,Australia,iPhone 16 Pro,iPhone,5,999,540,0.1,Online Store,Returning Customer,No,4495.5,2700,1795.5
+APL100287,2025-02-28,North America,Canada,iPad Pro,iPad,4,999,590,0.0,Online Store,New Customer,No,3996.0,2360,1636.0
+APL100083,2025-02-28,Europe,United Kingdom,iPad Pro,iPad,2,999,590,0.0,Online Store,New Customer,No,1998.0,1180,818.0
+APL100178,2025-02-28,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Authorized Reseller,New Customer,No,6474.6,3900,2574.6
+APL101076,2025-03-01,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.0,Online Store,Returning Customer,No,2198.0,1380,818.0
+APL101487,2025-03-01,North America,Canada,Apple Watch Ultra 2,Wearables,8,799,430,0.0,Authorized Reseller,New Customer,No,6392.0,3440,2952.0
+APL100041,2025-03-02,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Returning Customer,No,6594.0,4140,2454.0
+APL100187,2025-03-02,Greater China,Hong Kong,Apple Watch Series 10,Wearables,1,399,210,0.15,Authorized Reseller,Returning Customer,No,339.15,210,129.15
+APL100532,2025-03-02,Europe,France,iPhone 16,iPhone,3,799,430,0.2,Online Store,New Customer,No,1917.6,1290,627.6
+APL100350,2025-03-02,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.05,Online Store,Returning Customer,No,6264.3,4140,2124.3
+APL101078,2025-03-02,Europe,France,iPad Air,iPad,8,599,350,0.05,Online Store,New Customer,No,4552.4,2800,1752.4
+APL100623,2025-03-02,Europe,Germany,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,New Customer,No,2198.0,1380,818.0
+APL100168,2025-03-02,North America,United States,iPhone 16 Pro,iPhone,8,999,540,0.2,Retail Store,Business,No,6393.6,4320,2073.6
+APL100467,2025-03-02,North America,United States,iPad Air,iPad,6,599,350,0.15,Retail Store,New Customer,No,3054.9,2100,954.9
+APL100703,2025-03-03,Greater China,Hong Kong,iPad Air,iPad,3,599,350,0.05,Online Store,New Customer,No,1707.15,1050,657.15
+APL100685,2025-03-03,North America,Canada,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,Returning Customer,No,5994.0,3240,2754.0
+APL100704,2025-03-04,Greater China,Hong Kong,Apple Watch Series 10,Wearables,6,399,210,0.0,Retail Store,Business,No,2394.0,1260,1134.0
+APL101433,2025-03-04,Asia Pacific,Japan,AirPods 4,Accessories,2,129,62,0.05,Retail Store,Business,No,245.1,124,121.1
+APL101193,2025-03-04,Europe,France,iPad Air,iPad,1,599,350,0.15,Retail Store,Returning Customer,No,509.15,350,159.15
+APL100262,2025-03-04,Europe,France,Apple Watch Series 10,Wearables,3,399,210,0.05,Authorized Reseller,Returning Customer,No,1137.15,630,507.15
+APL101032,2025-03-05,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,3,1199,650,0.0,Online Store,Business,No,3597.0,1950,1647.0
+APL100259,2025-03-05,Asia Pacific,Japan,iPad Air,iPad,2,599,350,0.1,Online Store,Business,No,1078.2,700,378.2
+APL100908,2025-03-05,Asia Pacific,Singapore,AirPods Pro 2,Accessories,8,249,120,0.0,Retail Store,New Customer,No,1992.0,960,1032.0
+APL100411,2025-03-05,North America,Canada,iPad Pro,iPad,7,999,590,0.05,Retail Store,New Customer,No,6643.35,4130,2513.35
+APL100544,2025-03-05,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,Returning Customer,No,3996.0,2160,1836.0
+APL101174,2025-03-06,North America,Canada,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Retail Store,New Customer,No,7553.7,4550,3003.7
+APL100661,2025-03-06,Asia Pacific,Japan,iPhone 16 Pro,iPhone,2,999,540,0.2,Retail Store,New Customer,No,1598.4,1080,518.4
+APL101405,2025-03-06,Europe,United Kingdom,MacBook Air M3,Mac,7,1099,690,0.05,Retail Store,Business,No,7308.35,4830,2478.35
+APL100761,2025-03-06,North America,Canada,Apple TV 4K,Accessories,5,129,75,0.1,Retail Store,Returning Customer,No,580.5,375,205.5
+APL100230,2025-03-06,North America,Canada,MacBook Pro 14,Mac,3,1999,1280,0.2,Retail Store,Returning Customer,No,4797.6,3840,957.6
+APL100251,2025-03-07,North America,United States,Apple TV 4K,Accessories,6,129,75,0.0,Retail Store,New Customer,No,774.0,450,324.0
+APL100349,2025-03-07,Greater China,China,Apple Watch Ultra 2,Wearables,1,799,430,0.05,Online Store,Returning Customer,No,759.05,430,329.05
+APL100392,2025-03-07,Asia Pacific,Australia,Apple Watch Series 10,Wearables,6,399,210,0.1,Retail Store,Business,No,2154.6,1260,894.6
+APL100635,2025-03-08,Greater China,Hong Kong,iPad Air,iPad,6,599,350,0.05,Online Store,Returning Customer,No,3414.3,2100,1314.3
+APL100469,2025-03-08,Asia Pacific,India,iPhone 16 Pro Max,iPhone,8,1199,650,0.0,Online Store,Returning Customer,No,9592.0,5200,4392.0
+APL100023,2025-03-08,Europe,Germany,MacBook Air M3,Mac,7,1099,690,0.15,Retail Store,Business,No,6539.05,4830,1709.05
+APL101106,2025-03-08,Greater China,China,iPhone 16,iPhone,5,799,430,0.05,Retail Store,New Customer,No,3795.25,2150,1645.25
+APL100564,2025-03-08,North America,Canada,iPhone 16 Pro,iPhone,8,999,540,0.1,Retail Store,Business,Yes,7192.8,4320,2872.8
+APL100912,2025-03-08,Asia Pacific,Japan,MacBook Air M3,Mac,2,1099,690,0.05,Authorized Reseller,Business,No,2088.1,1380,708.1
+APL101432,2025-03-09,Greater China,Hong Kong,AirPods Pro 2,Accessories,4,249,120,0.15,Retail Store,New Customer,No,846.6,480,366.6
+APL100253,2025-03-10,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.0,Retail Store,New Customer,No,2997.0,1620,1377.0
+APL101345,2025-03-10,Greater China,Hong Kong,Apple Watch Series 10,Wearables,6,399,210,0.2,Online Store,Returning Customer,No,1915.2,1260,655.2
+APL101326,2025-03-10,Europe,Germany,iPad Air,iPad,2,599,350,0.1,Retail Store,Returning Customer,No,1078.2,700,378.2
+APL101178,2025-03-11,Asia Pacific,Japan,Apple TV 4K,Accessories,8,129,75,0.05,Online Store,Returning Customer,No,980.4,600,380.4
+APL100072,2025-03-11,Europe,United Kingdom,Apple TV 4K,Accessories,1,129,75,0.1,Authorized Reseller,Returning Customer,No,116.1,75,41.1
+APL100888,2025-03-12,Greater China,Hong Kong,AirPods 4,Accessories,8,129,62,0.0,Authorized Reseller,Returning Customer,No,1032.0,496,536.0
+APL100523,2025-03-12,Europe,France,iPhone 16,iPhone,7,799,430,0.0,Online Store,Returning Customer,No,5593.0,3010,2583.0
+APL101115,2025-03-12,Asia Pacific,Australia,Apple Watch Ultra 2,Wearables,6,799,430,0.15,Retail Store,Returning Customer,No,4074.9,2580,1494.9
+APL101113,2025-03-12,Greater China,Hong Kong,Apple Watch Ultra 2,Wearables,1,799,430,0.05,Online Store,Returning Customer,No,759.05,430,329.05
+APL100993,2025-03-13,North America,United States,iPhone 16,iPhone,8,799,430,0.0,Authorized Reseller,New Customer,No,6392.0,3440,2952.0
+APL100052,2025-03-13,North America,United States,iPhone 16,iPhone,5,799,430,0.1,Retail Store,New Customer,No,3595.5,2150,1445.5
+APL100398,2025-03-13,Asia Pacific,Australia,iPhone 16,iPhone,5,799,430,0.0,Retail Store,New Customer,No,3995.0,2150,1845.0
+APL100543,2025-03-13,Europe,Germany,AirPods Pro 2,Accessories,3,249,120,0.0,Authorized Reseller,New Customer,No,747.0,360,387.0
+APL100838,2025-03-14,Europe,Germany,iPhone 16,iPhone,8,799,430,0.0,Authorized Reseller,Returning Customer,Yes,6392.0,3440,2952.0
+APL100426,2025-03-14,Asia Pacific,India,MacBook Pro 14,Mac,5,1999,1280,0.15,Online Store,Returning Customer,No,8495.75,6400,2095.75
+APL100102,2025-03-14,North America,Canada,iPhone 16 Pro,iPhone,1,999,540,0.1,Online Store,Business,No,899.1,540,359.1
+APL100664,2025-03-15,Greater China,Hong Kong,Apple Watch Series 10,Wearables,3,399,210,0.0,Retail Store,Returning Customer,No,1197.0,630,567.0
+APL100224,2025-03-15,Greater China,China,Apple Watch Series 10,Wearables,3,399,210,0.0,Authorized Reseller,New Customer,No,1197.0,630,567.0
+APL100872,2025-03-15,Europe,France,iPhone 16 Pro,iPhone,2,999,540,0.05,Retail Store,Business,No,1898.1,1080,818.1
+APL101364,2025-03-15,Asia Pacific,India,Apple TV 4K,Accessories,4,129,75,0.0,Retail Store,New Customer,No,516.0,300,216.0
+APL100339,2025-03-15,Europe,France,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Online Store,Returning Customer,No,6834.3,3900,2934.3
+APL100653,2025-03-15,Greater China,China,iPhone 16 Pro Max,iPhone,7,1199,650,0.0,Online Store,Returning Customer,No,8393.0,4550,3843.0
+APL101085,2025-03-15,North America,United States,iPad Air,iPad,2,599,350,0.1,Retail Store,Returning Customer,No,1078.2,700,378.2
+APL100009,2025-03-15,North America,United States,iPhone 16,iPhone,1,799,430,0.05,Online Store,Returning Customer,No,759.05,430,329.05
+APL101474,2025-03-17,North America,United States,iPhone 16,iPhone,2,799,430,0.0,Authorized Reseller,New Customer,No,1598.0,860,738.0
+APL100735,2025-03-18,Asia Pacific,Japan,iPhone 16,iPhone,4,799,430,0.1,Online Store,Returning Customer,No,2876.4,1720,1156.4
+APL101072,2025-03-18,Europe,France,iPad Pro,iPad,2,999,590,0.05,Retail Store,New Customer,No,1898.1,1180,718.1
+APL100142,2025-03-20,Greater China,China,iPhone 16 Pro,iPhone,3,999,540,0.05,Online Store,Returning Customer,No,2847.15,1620,1227.15
+APL101395,2025-03-20,North America,Canada,iPhone 16 Pro Max,iPhone,3,1199,650,0.1,Retail Store,Business,No,3237.3,1950,1287.3
+APL100964,2025-03-21,Greater China,China,iPhone 16 Pro,iPhone,2,999,540,0.05,Online Store,New Customer,No,1898.1,1080,818.1
+APL100903,2025-03-21,North America,Canada,Apple Watch Series 10,Wearables,3,399,210,0.05,Retail Store,Returning Customer,No,1137.15,630,507.15
+APL101355,2025-03-22,Europe,Germany,AirPods Pro 2,Accessories,5,249,120,0.1,Retail Store,New Customer,No,1120.5,600,520.5
+APL100363,2025-03-23,Asia Pacific,Singapore,iPad Air,iPad,8,599,350,0.0,Retail Store,Returning Customer,No,4792.0,2800,1992.0
+APL101257,2025-03-23,Europe,United Kingdom,iPhone 16,iPhone,7,799,430,0.15,Retail Store,Returning Customer,No,4754.05,3010,1744.05
+APL100078,2025-03-24,North America,United States,iPad Air,iPad,2,599,350,0.15,Authorized Reseller,Returning Customer,No,1018.3,700,318.3
+APL100976,2025-03-24,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,Returning Customer,Yes,1998.0,1080,918.0
+APL100032,2025-03-24,Greater China,China,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL100567,2025-03-25,Europe,Germany,AirPods 4,Accessories,2,129,62,0.0,Authorized Reseller,Business,No,258.0,124,134.0
+APL100412,2025-03-25,Asia Pacific,Australia,iPhone 16,iPhone,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL100626,2025-03-26,North America,Canada,iPad Air,iPad,5,599,350,0.05,Online Store,New Customer,No,2845.25,1750,1095.25
+APL100486,2025-03-26,North America,United States,Apple Watch Series 10,Wearables,7,399,210,0.2,Retail Store,New Customer,No,2234.4,1470,764.4
+APL101479,2025-03-26,North America,United States,AirPods 4,Accessories,6,129,62,0.1,Authorized Reseller,Returning Customer,No,696.6,372,324.6
+APL100326,2025-03-26,North America,United States,AirPods 4,Accessories,4,129,62,0.0,Retail Store,Returning Customer,No,516.0,248,268.0
+APL101112,2025-03-26,Greater China,China,AirPods 4,Accessories,3,129,62,0.1,Online Store,Returning Customer,No,348.3,186,162.3
+APL101288,2025-03-27,North America,Canada,iPhone 16 Pro,iPhone,8,999,540,0.05,Retail Store,New Customer,No,7592.4,4320,3272.4
+APL100148,2025-03-27,North America,United States,Apple Watch Series 10,Wearables,3,399,210,0.0,Online Store,Returning Customer,No,1197.0,630,567.0
+APL100637,2025-03-27,Asia Pacific,Japan,AirPods 4,Accessories,8,129,62,0.0,Retail Store,New Customer,No,1032.0,496,536.0
+APL101386,2025-03-27,Europe,France,AirPods Pro 2,Accessories,1,249,120,0.0,Online Store,New Customer,No,249.0,120,129.0
+APL101291,2025-03-27,North America,Canada,iPhone 16,iPhone,3,799,430,0.15,Online Store,Business,Yes,2037.45,1290,747.45
+APL100719,2025-03-28,Asia Pacific,India,AirPods Pro 2,Accessories,5,249,120,0.1,Retail Store,Business,No,1120.5,600,520.5
+APL100327,2025-03-28,Europe,United Kingdom,MacBook Air M3,Mac,2,1099,690,0.2,Online Store,New Customer,No,1758.4,1380,378.4
+APL100510,2025-03-28,Greater China,China,iPhone 16 Pro,iPhone,8,999,540,0.0,Online Store,New Customer,No,7992.0,4320,3672.0
+APL100566,2025-03-28,Asia Pacific,Australia,AirPods 4,Accessories,8,129,62,0.1,Online Store,New Customer,No,928.8,496,432.8
+APL101308,2025-03-28,Europe,France,iPhone 16 Pro Max,iPhone,2,1199,650,0.0,Online Store,Returning Customer,No,2398.0,1300,1098.0
+APL101265,2025-03-29,Europe,United Kingdom,Apple Watch Series 10,Wearables,6,399,210,0.0,Online Store,New Customer,Yes,2394.0,1260,1134.0
+APL100593,2025-03-29,Europe,United Kingdom,AirPods 4,Accessories,8,129,62,0.0,Authorized Reseller,New Customer,No,1032.0,496,536.0
+APL100854,2025-03-29,Asia Pacific,Japan,MacBook Air M3,Mac,2,1099,690,0.15,Retail Store,Returning Customer,No,1868.3,1380,488.3
+APL100384,2025-03-29,Asia Pacific,India,iPad Air,iPad,2,599,350,0.0,Online Store,Returning Customer,No,1198.0,700,498.0
+APL100097,2025-03-29,Europe,France,iPhone 16,iPhone,2,799,430,0.1,Online Store,Returning Customer,No,1438.2,860,578.2
+APL101047,2025-03-29,Europe,United Kingdom,iPhone 16 Pro,iPhone,4,999,540,0.1,Online Store,New Customer,No,3596.4,2160,1436.4
+APL100832,2025-03-29,North America,Canada,iPad Pro,iPad,7,999,590,0.0,Authorized Reseller,New Customer,No,6993.0,4130,2863.0
+APL100189,2025-03-29,Greater China,China,iPhone 16,iPhone,4,799,430,0.15,Online Store,Business,No,2716.6,1720,996.6
+APL101402,2025-03-30,North America,United States,Apple Watch Series 10,Wearables,3,399,210,0.2,Retail Store,Returning Customer,No,957.6,630,327.6
+APL101251,2025-03-30,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,5,1199,650,0.15,Retail Store,Returning Customer,No,5095.75,3250,1845.75
+APL101124,2025-03-30,Greater China,Hong Kong,MacBook Air M3,Mac,2,1099,690,0.1,Online Store,Business,No,1978.2,1380,598.2
+APL100857,2025-03-31,Greater China,Hong Kong,AirPods 4,Accessories,3,129,62,0.2,Retail Store,New Customer,No,309.6,186,123.6
+APL100119,2025-03-31,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.15,Retail Store,New Customer,No,2547.45,1620,927.45
+APL101013,2025-03-31,North America,Canada,AirPods Pro 2,Accessories,6,249,120,0.0,Online Store,Returning Customer,No,1494.0,720,774.0
+APL101107,2025-03-31,North America,United States,Apple Watch Series 10,Wearables,7,399,210,0.0,Online Store,Business,No,2793.0,1470,1323.0
+APL100989,2025-03-31,Europe,France,Apple TV 4K,Accessories,6,129,75,0.15,Online Store,Returning Customer,No,657.9,450,207.9
+APL100831,2025-03-31,Greater China,Hong Kong,MacBook Air M3,Mac,1,1099,690,0.0,Online Store,Returning Customer,No,1099.0,690,409.0
+APL101454,2025-03-31,North America,Canada,iPad Pro,iPad,2,999,590,0.0,Retail Store,New Customer,No,1998.0,1180,818.0
+APL100315,2025-03-31,North America,Canada,iPhone 16 Pro Max,iPhone,1,1199,650,0.15,Online Store,Returning Customer,No,1019.15,650,369.15
+APL100508,2025-04-01,Asia Pacific,Singapore,AirPods 4,Accessories,4,129,62,0.05,Authorized Reseller,New Customer,No,490.2,248,242.2
+APL100925,2025-04-01,Asia Pacific,Japan,iPhone 16 Pro,iPhone,1,999,540,0.05,Retail Store,Business,No,949.05,540,409.05
+APL100568,2025-04-02,North America,United States,MacBook Pro 14,Mac,5,1999,1280,0.0,Authorized Reseller,Returning Customer,No,9995.0,6400,3595.0
+APL101413,2025-04-02,Europe,France,Apple Watch Series 10,Wearables,8,399,210,0.0,Online Store,New Customer,No,3192.0,1680,1512.0
+APL100483,2025-04-02,North America,United States,AirPods 4,Accessories,1,129,62,0.1,Online Store,New Customer,No,116.1,62,54.1
+APL100617,2025-04-02,North America,United States,iPhone 16 Pro Max,iPhone,4,1199,650,0.15,Online Store,New Customer,No,4076.6,2600,1476.6
+APL100696,2025-04-03,Europe,Germany,MacBook Air M3,Mac,6,1099,690,0.0,Retail Store,Returning Customer,No,6594.0,4140,2454.0
+APL101307,2025-04-03,Greater China,China,iPad Air,iPad,6,599,350,0.15,Retail Store,New Customer,No,3054.9,2100,954.9
+APL100919,2025-04-03,North America,Canada,iPad Pro,iPad,6,999,590,0.0,Retail Store,New Customer,No,5994.0,3540,2454.0
+APL100933,2025-04-04,Asia Pacific,Japan,MacBook Pro 14,Mac,1,1999,1280,0.1,Retail Store,Returning Customer,No,1799.1,1280,519.1
+APL100346,2025-04-04,Europe,France,Apple Watch Series 10,Wearables,1,399,210,0.1,Online Store,Returning Customer,No,359.1,210,149.1
+APL101425,2025-04-04,North America,Canada,iPad Air,iPad,2,599,350,0.1,Online Store,Returning Customer,No,1078.2,700,378.2
+APL101179,2025-04-05,North America,Canada,iPad Pro,iPad,7,999,590,0.05,Online Store,Returning Customer,No,6643.35,4130,2513.35
+APL100380,2025-04-06,Greater China,Hong Kong,AirPods Pro 2,Accessories,6,249,120,0.0,Online Store,Business,No,1494.0,720,774.0
+APL100211,2025-04-06,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Online Store,Business,No,6474.6,3900,2574.6
+APL101297,2025-04-06,Europe,France,MacBook Air M3,Mac,5,1099,690,0.0,Retail Store,Returning Customer,No,5495.0,3450,2045.0
+APL100209,2025-04-07,Europe,France,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL101459,2025-04-07,North America,Canada,iPhone 16,iPhone,1,799,430,0.1,Retail Store,Returning Customer,No,719.1,430,289.1
+APL100206,2025-04-08,Greater China,China,MacBook Air M3,Mac,8,1099,690,0.05,Retail Store,New Customer,No,8352.4,5520,2832.4
+APL101429,2025-04-08,North America,United States,iPhone 16 Pro,iPhone,3,999,540,0.0,Retail Store,Returning Customer,No,2997.0,1620,1377.0
+APL101261,2025-04-08,North America,United States,AirPods Pro 2,Accessories,2,249,120,0.1,Authorized Reseller,Returning Customer,No,448.2,240,208.2
+APL100618,2025-04-08,North America,United States,iPhone 16,iPhone,4,799,430,0.1,Retail Store,Returning Customer,No,2876.4,1720,1156.4
+APL100292,2025-04-08,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,8,399,210,0.05,Online Store,New Customer,No,3032.4,1680,1352.4
+APL100890,2025-04-09,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,5,999,540,0.05,Online Store,New Customer,No,4745.25,2700,2045.25
+APL101011,2025-04-09,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.15,Online Store,Business,No,5094.9,3240,1854.9
+APL100744,2025-04-09,Asia Pacific,Singapore,MacBook Pro 14,Mac,2,1999,1280,0.15,Online Store,New Customer,No,3398.3,2560,838.3
+APL101123,2025-04-09,Greater China,China,AirPods Pro 2,Accessories,6,249,120,0.2,Online Store,Returning Customer,No,1195.2,720,475.2
+APL100509,2025-04-09,Europe,France,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,New Customer,No,2793.0,1470,1323.0
+APL100779,2025-04-09,North America,United States,Apple Watch Series 10,Wearables,6,399,210,0.15,Online Store,New Customer,No,2034.9,1260,774.9
+APL100216,2025-04-10,Europe,Germany,Apple Watch Series 10,Wearables,2,399,210,0.1,Retail Store,Returning Customer,No,718.2,420,298.2
+APL100281,2025-04-11,Europe,France,iPad Pro,iPad,5,999,590,0.0,Online Store,Returning Customer,No,4995.0,2950,2045.0
+APL101491,2025-04-11,North America,United States,MacBook Pro 14,Mac,7,1999,1280,0.05,Online Store,Returning Customer,No,13293.35,8960,4333.35
+APL100143,2025-04-11,North America,Canada,Apple TV 4K,Accessories,1,129,75,0.2,Online Store,Returning Customer,No,103.2,75,28.2
+APL100505,2025-04-11,North America,Canada,Apple Watch Series 10,Wearables,1,399,210,0.0,Retail Store,New Customer,No,399.0,210,189.0
+APL101322,2025-04-11,Europe,France,iPad Air,iPad,8,599,350,0.05,Retail Store,Returning Customer,No,4552.4,2800,1752.4
+APL100111,2025-04-12,Asia Pacific,India,iPhone 16 Pro Max,iPhone,2,1199,650,0.1,Online Store,New Customer,No,2158.2,1300,858.2
+APL100413,2025-04-12,Asia Pacific,India,MacBook Pro 14,Mac,7,1999,1280,0.05,Retail Store,Business,No,13293.35,8960,4333.35
+APL100950,2025-04-12,Asia Pacific,India,iPhone 16 Pro Max,iPhone,5,1199,650,0.2,Retail Store,Returning Customer,No,4796.0,3250,1546.0
+APL101192,2025-04-12,Europe,Germany,Apple Watch Series 10,Wearables,5,399,210,0.15,Online Store,Business,No,1695.75,1050,645.75
+APL100039,2025-04-12,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,8,999,540,0.0,Retail Store,New Customer,No,7992.0,4320,3672.0
+APL100152,2025-04-13,North America,Canada,iPad Air,iPad,2,599,350,0.0,Retail Store,New Customer,No,1198.0,700,498.0
+APL100399,2025-04-13,Europe,France,Apple Watch Series 10,Wearables,8,399,210,0.05,Retail Store,Returning Customer,No,3032.4,1680,1352.4
+APL100314,2025-04-13,Asia Pacific,Australia,iPad Air,iPad,8,599,350,0.0,Online Store,New Customer,No,4792.0,2800,1992.0
+APL101028,2025-04-13,Europe,United Kingdom,iPad Pro,iPad,6,999,590,0.1,Authorized Reseller,New Customer,No,5394.6,3540,1854.6
+APL100534,2025-04-14,Asia Pacific,India,iPhone 16,iPhone,6,799,430,0.15,Online Store,New Customer,No,4074.9,2580,1494.9
+APL100814,2025-04-14,Greater China,China,iPhone 16,iPhone,8,799,430,0.05,Online Store,Returning Customer,No,6072.4,3440,2632.4
+APL100573,2025-04-14,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.1,Online Store,Returning Customer,No,2158.2,1300,858.2
+APL101209,2025-04-14,Asia Pacific,Australia,MacBook Air M3,Mac,6,1099,690,0.05,Online Store,Returning Customer,No,6264.3,4140,2124.3
+APL101382,2025-04-14,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Authorized Reseller,Business,No,5995.0,3250,2745.0
+APL101410,2025-04-14,North America,Canada,iPhone 16,iPhone,2,799,430,0.05,Online Store,New Customer,No,1518.1,860,658.1
+APL100299,2025-04-14,Greater China,China,MacBook Air M3,Mac,7,1099,690,0.1,Retail Store,Returning Customer,Yes,6923.7,4830,2093.7
+APL100450,2025-04-15,Asia Pacific,Japan,AirPods 4,Accessories,1,129,62,0.0,Retail Store,New Customer,No,129.0,62,67.0
+APL100660,2025-04-16,Asia Pacific,Singapore,iPhone 16,iPhone,8,799,430,0.0,Online Store,New Customer,No,6392.0,3440,2952.0
+APL100481,2025-04-16,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.0,Online Store,New Customer,No,5495.0,3450,2045.0
+APL101483,2025-04-16,North America,Canada,AirPods 4,Accessories,8,129,62,0.15,Authorized Reseller,Business,No,877.2,496,381.2
+APL100841,2025-04-16,North America,United States,Apple Watch Series 10,Wearables,8,399,210,0.0,Online Store,Returning Customer,No,3192.0,1680,1512.0
+APL100096,2025-04-16,Greater China,China,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL101230,2025-04-16,North America,United States,iPhone 16 Pro,iPhone,1,999,540,0.0,Online Store,Returning Customer,No,999.0,540,459.0
+APL100855,2025-04-16,North America,Canada,iPad Air,iPad,6,599,350,0.05,Authorized Reseller,Returning Customer,No,3414.3,2100,1314.3
+APL100495,2025-04-16,North America,Canada,iPhone 16,iPhone,5,799,430,0.1,Retail Store,Returning Customer,No,3595.5,2150,1445.5
+APL100342,2025-04-17,Asia Pacific,India,AirPods 4,Accessories,2,129,62,0.1,Retail Store,New Customer,No,232.2,124,108.2
+APL101114,2025-04-17,Europe,United Kingdom,MacBook Pro 14,Mac,5,1999,1280,0.0,Retail Store,Returning Customer,No,9995.0,6400,3595.0
+APL100271,2025-04-18,Greater China,China,AirPods Pro 2,Accessories,8,249,120,0.05,Authorized Reseller,Returning Customer,No,1892.4,960,932.4
+APL100796,2025-04-18,Europe,France,iPad Pro,iPad,5,999,590,0.05,Online Store,New Customer,No,4745.25,2950,1795.25
+APL100154,2025-04-18,Europe,United Kingdom,iPhone 16,iPhone,7,799,430,0.0,Online Store,Returning Customer,No,5593.0,3010,2583.0
+APL101451,2025-04-18,North America,United States,AirPods 4,Accessories,7,129,62,0.0,Online Store,New Customer,No,903.0,434,469.0
+APL100419,2025-04-19,Asia Pacific,Singapore,iPhone 16,iPhone,1,799,430,0.1,Retail Store,Returning Customer,No,719.1,430,289.1
+APL101239,2025-04-19,Greater China,China,MacBook Pro 14,Mac,4,1999,1280,0.0,Retail Store,Business,No,7996.0,5120,2876.0
+APL100638,2025-04-19,North America,Canada,iPhone 16 Pro,iPhone,5,999,540,0.0,Online Store,Returning Customer,No,4995.0,2700,2295.0
+APL101338,2025-04-19,North America,United States,iPhone 16,iPhone,1,799,430,0.2,Online Store,Returning Customer,No,639.2,430,209.2
+APL100928,2025-04-20,Europe,United Kingdom,AirPods 4,Accessories,2,129,62,0.05,Authorized Reseller,Returning Customer,No,245.1,124,121.1
+APL100442,2025-04-20,Europe,Germany,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,New Customer,No,3996.0,2160,1836.0
+APL100353,2025-04-20,Asia Pacific,India,iPhone 16,iPhone,1,799,430,0.15,Retail Store,New Customer,No,679.15,430,249.15
+APL100971,2025-04-20,North America,Canada,AirPods Pro 2,Accessories,2,249,120,0.05,Online Store,Business,No,473.1,240,233.1
+APL101316,2025-04-20,Greater China,China,iPad Air,iPad,5,599,350,0.1,Online Store,Returning Customer,No,2695.5,1750,945.5
+APL101403,2025-04-20,Asia Pacific,India,iPhone 16,iPhone,6,799,430,0.1,Retail Store,New Customer,No,4314.6,2580,1734.6
+APL101400,2025-04-20,North America,Canada,Apple Watch Ultra 2,Wearables,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL100263,2025-04-20,Europe,United Kingdom,iPhone 16,iPhone,2,799,430,0.05,Online Store,Returning Customer,No,1518.1,860,658.1
+APL101476,2025-04-21,North America,Canada,iPad Pro,iPad,1,999,590,0.05,Online Store,Returning Customer,No,949.05,590,359.05
+APL100307,2025-04-21,Greater China,China,iPhone 16,iPhone,6,799,430,0.0,Authorized Reseller,Returning Customer,No,4794.0,2580,2214.0
+APL101367,2025-04-21,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.05,Retail Store,New Customer,No,2088.1,1380,708.1
+APL100802,2025-04-21,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.05,Retail Store,Returning Customer,No,3796.2,2160,1636.2
+APL100190,2025-04-21,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,New Customer,No,1998.0,1080,918.0
+APL100136,2025-04-21,Europe,France,Apple Watch Ultra 2,Wearables,1,799,430,0.1,Authorized Reseller,New Customer,No,719.1,430,289.1
+APL100226,2025-04-22,Europe,Germany,AirPods 4,Accessories,6,129,62,0.0,Online Store,New Customer,No,774.0,372,402.0
+APL101391,2025-04-22,Greater China,Hong Kong,iPhone 16 Pro,iPhone,1,999,540,0.0,Online Store,Returning Customer,No,999.0,540,459.0
+APL101105,2025-04-22,Asia Pacific,Australia,AirPods Pro 2,Accessories,4,249,120,0.0,Online Store,Returning Customer,No,996.0,480,516.0
+APL101155,2025-04-22,Europe,United Kingdom,iPad Air,iPad,4,599,350,0.0,Authorized Reseller,Returning Customer,No,2396.0,1400,996.0
+APL100952,2025-04-22,Greater China,Hong Kong,AirPods Pro 2,Accessories,4,249,120,0.05,Retail Store,Business,No,946.2,480,466.2
+APL101186,2025-04-23,North America,United States,AirPods 4,Accessories,3,129,62,0.05,Online Store,Returning Customer,No,367.65,186,181.65
+APL100239,2025-04-23,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Online Store,Returning Customer,No,6834.3,3900,2934.3
+APL100333,2025-04-24,Greater China,China,iPhone 16,iPhone,6,799,430,0.0,Retail Store,Returning Customer,No,4794.0,2580,2214.0
+APL101060,2025-04-24,North America,United States,AirPods 4,Accessories,1,129,62,0.1,Online Store,Returning Customer,No,116.1,62,54.1
+APL100526,2025-04-24,North America,United States,MacBook Air M3,Mac,8,1099,690,0.0,Retail Store,New Customer,No,8792.0,5520,3272.0
+APL100400,2025-04-24,Greater China,Hong Kong,iPad Pro,iPad,7,999,590,0.0,Retail Store,Returning Customer,No,6993.0,4130,2863.0
+APL100748,2025-04-25,Asia Pacific,Singapore,AirPods 4,Accessories,5,129,62,0.1,Retail Store,Returning Customer,No,580.5,310,270.5
+APL101462,2025-04-25,Europe,Germany,MacBook Air M3,Mac,7,1099,690,0.15,Authorized Reseller,Returning Customer,No,6539.05,4830,1709.05
+APL100749,2025-04-25,North America,Canada,iPhone 16 Pro Max,iPhone,6,1199,650,0.15,Retail Store,Business,No,6114.9,3900,2214.9
+APL101034,2025-04-25,North America,United States,iPad Air,iPad,5,599,350,0.0,Online Store,New Customer,No,2995.0,1750,1245.0
+APL100447,2025-04-25,North America,United States,Apple Watch Series 10,Wearables,8,399,210,0.0,Online Store,New Customer,No,3192.0,1680,1512.0
+APL101014,2025-04-25,North America,Canada,iPhone 16,iPhone,7,799,430,0.1,Online Store,Business,No,5033.7,3010,2023.7
+APL100088,2025-04-25,Greater China,China,MacBook Air M3,Mac,4,1099,690,0.1,Retail Store,New Customer,No,3956.4,2760,1196.4
+APL100968,2025-04-26,Europe,Germany,iPhone 16,iPhone,2,799,430,0.1,Authorized Reseller,Business,No,1438.2,860,578.2
+APL100799,2025-04-26,North America,United States,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Business,No,6594.0,4140,2454.0
+APL100368,2025-04-26,Asia Pacific,Japan,iPad Pro,iPad,6,999,590,0.15,Retail Store,Returning Customer,No,5094.9,3540,1554.9
+APL100338,2025-04-26,Asia Pacific,India,AirPods Pro 2,Accessories,7,249,120,0.0,Online Store,Returning Customer,No,1743.0,840,903.0
+APL101177,2025-04-26,North America,Canada,iPad Air,iPad,6,599,350,0.0,Online Store,New Customer,No,3594.0,2100,1494.0
+APL100988,2025-04-26,North America,Canada,MacBook Air M3,Mac,3,1099,690,0.1,Online Store,Returning Customer,No,2967.3,2070,897.3
+APL100309,2025-04-26,Europe,Germany,iPad Air,iPad,6,599,350,0.1,Retail Store,New Customer,No,3234.6,2100,1134.6
+APL100554,2025-04-27,North America,Canada,MacBook Pro 14,Mac,4,1999,1280,0.05,Retail Store,New Customer,No,7596.2,5120,2476.2
+APL100525,2025-04-27,North America,Canada,MacBook Pro 14,Mac,4,1999,1280,0.0,Retail Store,Returning Customer,No,7996.0,5120,2876.0
+APL101435,2025-04-27,Europe,France,iPad Air,iPad,5,599,350,0.0,Online Store,New Customer,No,2995.0,1750,1245.0
+APL100403,2025-04-27,North America,Canada,MacBook Pro 14,Mac,8,1999,1280,0.05,Authorized Reseller,Business,No,15192.4,10240,4952.4
+APL101439,2025-04-27,North America,Canada,iPhone 16 Pro Max,iPhone,1,1199,650,0.05,Retail Store,New Customer,No,1139.05,650,489.05
+APL100321,2025-04-28,Greater China,Hong Kong,iPhone 16,iPhone,3,799,430,0.0,Retail Store,Returning Customer,No,2397.0,1290,1107.0
+APL100595,2025-04-28,Greater China,China,iPhone 16,iPhone,4,799,430,0.05,Online Store,Returning Customer,No,3036.2,1720,1316.2
+APL100167,2025-04-28,North America,United States,iPhone 16,iPhone,6,799,430,0.0,Online Store,Business,No,4794.0,2580,2214.0
+APL101404,2025-04-28,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,2,999,540,0.05,Authorized Reseller,Returning Customer,No,1898.1,1080,818.1
+APL100607,2025-04-28,Europe,France,iPhone 16,iPhone,3,799,430,0.05,Retail Store,Business,No,2277.15,1290,987.15
+APL101249,2025-04-29,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,7,999,540,0.05,Online Store,Business,No,6643.35,3780,2863.35
+APL101388,2025-04-29,Asia Pacific,India,iPhone 16,iPhone,6,799,430,0.1,Online Store,Returning Customer,No,4314.6,2580,1734.6
+APL100066,2025-04-29,Greater China,China,MacBook Air M3,Mac,6,1099,690,0.05,Online Store,Returning Customer,No,6264.3,4140,2124.3
+APL101095,2025-04-30,North America,Canada,iPhone 16 Pro,iPhone,7,999,540,0.0,Online Store,Returning Customer,No,6993.0,3780,3213.0
+APL100646,2025-04-30,North America,Canada,Apple Watch Series 10,Wearables,6,399,210,0.1,Authorized Reseller,New Customer,No,2154.6,1260,894.6
+APL100632,2025-04-30,North America,United States,Apple TV 4K,Accessories,1,129,75,0.0,Online Store,Business,No,129.0,75,54.0
+APL100254,2025-05-01,North America,Canada,MacBook Pro 14,Mac,7,1999,1280,0.1,Retail Store,Returning Customer,No,12593.7,8960,3633.7
+APL100077,2025-05-01,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Online Store,Returning Customer,No,6474.6,3900,2574.6
+APL101145,2025-05-01,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.1,Online Store,Returning Customer,No,1978.2,1380,598.2
+APL101030,2025-05-02,Europe,United Kingdom,AirPods Pro 2,Accessories,2,249,120,0.0,Retail Store,Business,No,498.0,240,258.0
+APL101494,2025-05-02,North America,Canada,iPhone 16,iPhone,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL100294,2025-05-02,Asia Pacific,Japan,MacBook Pro 14,Mac,8,1999,1280,0.05,Online Store,Business,No,15192.4,10240,4952.4
+APL100487,2025-05-02,North America,Canada,Apple Watch Series 10,Wearables,3,399,210,0.1,Online Store,Returning Customer,No,1077.3,630,447.3
+APL100738,2025-05-02,Europe,France,Apple Watch Series 10,Wearables,4,399,210,0.05,Online Store,Business,No,1516.2,840,676.2
+APL101069,2025-05-02,Europe,United Kingdom,AirPods Pro 2,Accessories,3,249,120,0.05,Authorized Reseller,Returning Customer,No,709.65,360,349.65
+APL100371,2025-05-03,Asia Pacific,India,AirPods Pro 2,Accessories,3,249,120,0.05,Online Store,Business,No,709.65,360,349.65
+APL100169,2025-05-03,North America,Canada,iPhone 16,iPhone,6,799,430,0.0,Online Store,New Customer,No,4794.0,2580,2214.0
+APL100199,2025-05-04,Greater China,China,iPhone 16,iPhone,1,799,430,0.05,Retail Store,New Customer,No,759.05,430,329.05
+APL101142,2025-05-04,Asia Pacific,Japan,MacBook Pro 14,Mac,3,1999,1280,0.1,Authorized Reseller,Returning Customer,No,5397.3,3840,1557.3
+APL101176,2025-05-04,North America,United States,iPad Air,iPad,4,599,350,0.0,Online Store,Returning Customer,No,2396.0,1400,996.0
+APL100627,2025-05-04,Asia Pacific,India,AirPods Pro 2,Accessories,4,249,120,0.1,Online Store,Business,No,896.4,480,416.4
+APL101160,2025-05-05,Greater China,Hong Kong,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,Returning Customer,No,5994.0,3240,2754.0
+APL101330,2025-05-05,North America,United States,AirPods Pro 2,Accessories,6,249,120,0.2,Authorized Reseller,New Customer,No,1195.2,720,475.2
+APL100197,2025-05-06,Asia Pacific,India,iPad Air,iPad,8,599,350,0.15,Retail Store,Returning Customer,No,4073.2,2800,1273.2
+APL100991,2025-05-06,North America,United States,Apple TV 4K,Accessories,3,129,75,0.1,Retail Store,New Customer,No,348.3,225,123.3
+APL101357,2025-05-06,Asia Pacific,Japan,AirPods Pro 2,Accessories,1,249,120,0.15,Online Store,Returning Customer,No,211.65,120,91.65
+APL101372,2025-05-06,North America,United States,iPhone 16,iPhone,7,799,430,0.0,Retail Store,Returning Customer,No,5593.0,3010,2583.0
+APL100139,2025-05-07,North America,Canada,Apple Watch Ultra 2,Wearables,8,799,430,0.05,Retail Store,Returning Customer,No,6072.4,3440,2632.4
+APL101407,2025-05-07,North America,United States,AirPods Pro 2,Accessories,3,249,120,0.05,Authorized Reseller,Returning Customer,No,709.65,360,349.65
+APL100268,2025-05-07,Asia Pacific,India,Apple Watch Ultra 2,Wearables,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL101236,2025-05-07,Greater China,Hong Kong,iPhone 16 Pro,iPhone,7,999,540,0.15,Online Store,New Customer,No,5944.05,3780,2164.05
+APL101383,2025-05-07,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.15,Authorized Reseller,New Customer,No,1698.3,1080,618.3
+APL101312,2025-05-08,North America,Canada,AirPods 4,Accessories,1,129,62,0.05,Online Store,New Customer,No,122.55,62,60.55
+APL101363,2025-05-09,North America,Canada,iPad Pro,iPad,5,999,590,0.05,Authorized Reseller,Returning Customer,No,4745.25,2950,1795.25
+APL100979,2025-05-09,North America,United States,MacBook Pro 14,Mac,3,1999,1280,0.05,Retail Store,Returning Customer,No,5697.15,3840,1857.15
+APL100044,2025-05-10,North America,Canada,MacBook Air M3,Mac,4,1099,690,0.1,Retail Store,New Customer,No,3956.4,2760,1196.4
+APL100521,2025-05-11,Greater China,Hong Kong,MacBook Pro 14,Mac,3,1999,1280,0.1,Authorized Reseller,New Customer,No,5397.3,3840,1557.3
+APL100998,2025-05-12,Europe,Germany,MacBook Air M3,Mac,3,1099,690,0.2,Retail Store,New Customer,No,2637.6,2070,567.6
+APL100765,2025-05-12,Greater China,Hong Kong,iPhone 16,iPhone,7,799,430,0.0,Retail Store,Business,No,5593.0,3010,2583.0
+APL100301,2025-05-13,Asia Pacific,Australia,AirPods Pro 2,Accessories,2,249,120,0.0,Authorized Reseller,Returning Customer,No,498.0,240,258.0
+APL100746,2025-05-13,Asia Pacific,India,Apple Watch Series 10,Wearables,6,399,210,0.05,Retail Store,Business,No,2274.3,1260,1014.3
+APL100053,2025-05-13,Greater China,China,iPad Pro,iPad,1,999,590,0.1,Retail Store,New Customer,No,899.1,590,309.1
+APL100194,2025-05-13,Europe,France,Apple Watch Series 10,Wearables,4,399,210,0.1,Retail Store,Returning Customer,No,1436.4,840,596.4
+APL101052,2025-05-14,Asia Pacific,Japan,iPad Pro,iPad,5,999,590,0.05,Authorized Reseller,New Customer,No,4745.25,2950,1795.25
+APL100630,2025-05-14,Europe,Germany,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,Returning Customer,No,3996.0,2160,1836.0
+APL100063,2025-05-14,Greater China,China,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,New Customer,No,5994.0,3240,2754.0
+APL100201,2025-05-14,Europe,France,Apple Watch Ultra 2,Wearables,4,799,430,0.0,Retail Store,Business,No,3196.0,1720,1476.0
+APL101360,2025-05-14,North America,Canada,Apple Watch Series 10,Wearables,5,399,210,0.0,Retail Store,New Customer,No,1995.0,1050,945.0
+APL101138,2025-05-14,North America,United States,AirPods 4,Accessories,3,129,62,0.0,Online Store,Returning Customer,No,387.0,186,201.0
+APL100628,2025-05-15,Greater China,Hong Kong,Apple Watch Series 10,Wearables,8,399,210,0.0,Authorized Reseller,Returning Customer,No,3192.0,1680,1512.0
+APL101271,2025-05-15,Asia Pacific,Japan,Apple TV 4K,Accessories,8,129,75,0.2,Online Store,Business,No,825.6,600,225.6
+APL100393,2025-05-15,Asia Pacific,India,Apple TV 4K,Accessories,4,129,75,0.1,Retail Store,New Customer,No,464.4,300,164.4
+APL100332,2025-05-16,Greater China,China,iPhone 16 Pro,iPhone,4,999,540,0.05,Authorized Reseller,New Customer,No,3796.2,2160,1636.2
+APL101044,2025-05-16,Asia Pacific,Singapore,AirPods Pro 2,Accessories,7,249,120,0.2,Online Store,New Customer,Yes,1394.4,840,554.4
+APL100022,2025-05-16,Europe,France,Apple Watch Series 10,Wearables,5,399,210,0.15,Retail Store,New Customer,No,1695.75,1050,645.75
+APL100909,2025-05-16,Europe,Germany,iPad Air,iPad,6,599,350,0.0,Online Store,New Customer,No,3594.0,2100,1494.0
+APL100068,2025-05-16,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.15,Online Store,Business,No,3396.6,2160,1236.6
+APL101151,2025-05-16,Europe,France,iPhone 16 Pro,iPhone,5,999,540,0.0,Online Store,Returning Customer,No,4995.0,2700,2295.0
+APL100374,2025-05-17,North America,Canada,iPhone 16,iPhone,3,799,430,0.1,Authorized Reseller,Returning Customer,No,2157.3,1290,867.3
+APL100498,2025-05-17,North America,Canada,Apple Watch Series 10,Wearables,7,399,210,0.2,Online Store,Business,No,2234.4,1470,764.4
+APL101268,2025-05-17,North America,United States,AirPods 4,Accessories,4,129,62,0.1,Retail Store,New Customer,No,464.4,248,216.4
+APL100576,2025-05-17,Greater China,China,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Business,No,6594.0,4140,2454.0
+APL100770,2025-05-18,North America,Canada,iPad Pro,iPad,7,999,590,0.15,Online Store,Returning Customer,No,5944.05,4130,1814.05
+APL100913,2025-05-18,Asia Pacific,Australia,AirPods 4,Accessories,4,129,62,0.0,Retail Store,Returning Customer,Yes,516.0,248,268.0
+APL100379,2025-05-19,Asia Pacific,Australia,MacBook Air M3,Mac,7,1099,690,0.0,Authorized Reseller,Returning Customer,No,7693.0,4830,2863.0
+APL100634,2025-05-19,Greater China,China,MacBook Air M3,Mac,2,1099,690,0.2,Online Store,New Customer,No,1758.4,1380,378.4
+APL101285,2025-05-20,North America,Canada,AirPods Pro 2,Accessories,5,249,120,0.05,Online Store,Business,No,1182.75,600,582.75
+APL100758,2025-05-20,Europe,United Kingdom,iPhone 16 Pro,iPhone,4,999,540,0.15,Authorized Reseller,Returning Customer,No,3396.6,2160,1236.6
+APL100188,2025-05-20,North America,United States,AirPods 4,Accessories,2,129,62,0.0,Retail Store,Returning Customer,No,258.0,124,134.0
+APL101159,2025-05-21,Asia Pacific,Australia,MacBook Air M3,Mac,8,1099,690,0.1,Retail Store,Returning Customer,No,7912.8,5520,2392.8
+APL101017,2025-05-21,Greater China,Hong Kong,iPhone 16 Pro,iPhone,7,999,540,0.0,Retail Store,Returning Customer,No,6993.0,3780,3213.0
+APL101468,2025-05-21,Greater China,Hong Kong,iPad Pro,iPad,4,999,590,0.15,Retail Store,New Customer,No,3396.6,2360,1036.6
+APL100614,2025-05-21,North America,United States,AirPods Pro 2,Accessories,4,249,120,0.1,Authorized Reseller,Returning Customer,No,896.4,480,416.4
+APL101066,2025-05-22,Europe,Germany,Apple Watch Ultra 2,Wearables,1,799,430,0.05,Online Store,Business,No,759.05,430,329.05
+APL101385,2025-05-22,Europe,United Kingdom,AirPods 4,Accessories,6,129,62,0.1,Online Store,Returning Customer,No,696.6,372,324.6
+APL100094,2025-05-22,Europe,France,Apple TV 4K,Accessories,8,129,75,0.05,Online Store,New Customer,No,980.4,600,380.4
+APL100809,2025-05-23,Asia Pacific,India,AirPods Pro 2,Accessories,2,249,120,0.1,Authorized Reseller,New Customer,No,448.2,240,208.2
+APL101173,2025-05-23,Europe,France,Apple TV 4K,Accessories,5,129,75,0.1,Authorized Reseller,Returning Customer,No,580.5,375,205.5
+APL101283,2025-05-24,North America,Canada,iPad Air,iPad,1,599,350,0.1,Retail Store,Business,Yes,539.1,350,189.1
+APL100552,2025-05-24,Europe,United Kingdom,iPad Air,iPad,1,599,350,0.1,Retail Store,New Customer,No,539.1,350,189.1
+APL101352,2025-05-24,North America,Canada,iPhone 16,iPhone,1,799,430,0.0,Online Store,New Customer,No,799.0,430,369.0
+APL101478,2025-05-24,North America,United States,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,New Customer,No,3996.0,2160,1836.0
+APL101094,2025-05-24,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.05,Retail Store,New Customer,No,1898.1,1080,818.1
+APL101320,2025-05-25,Europe,Germany,MacBook Air M3,Mac,3,1099,690,0.15,Authorized Reseller,Returning Customer,No,2802.45,2070,732.45
+APL101168,2025-05-26,Asia Pacific,Singapore,MacBook Air M3,Mac,1,1099,690,0.0,Online Store,Returning Customer,No,1099.0,690,409.0
+APL100440,2025-05-26,Asia Pacific,Japan,iPad Air,iPad,2,599,350,0.15,Retail Store,Returning Customer,No,1018.3,700,318.3
+APL101302,2025-05-27,North America,United States,Apple Watch Series 10,Wearables,6,399,210,0.0,Retail Store,New Customer,No,2394.0,1260,1134.0
+APL100027,2025-05-27,Asia Pacific,India,iPhone 16 Pro,iPhone,8,999,540,0.05,Online Store,Returning Customer,No,7592.4,4320,3272.4
+APL100957,2025-05-27,North America,United States,Apple TV 4K,Accessories,7,129,75,0.05,Online Store,Returning Customer,Yes,857.85,525,332.85
+APL100942,2025-05-28,Greater China,Hong Kong,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,New Customer,No,5994.0,3240,2754.0
+APL100585,2025-05-28,Greater China,Hong Kong,AirPods Pro 2,Accessories,7,249,120,0.05,Online Store,New Customer,No,1655.85,840,815.85
+APL100164,2025-05-29,Greater China,China,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,New Customer,No,2793.0,1470,1323.0
+APL101131,2025-05-29,Europe,Germany,Apple Watch Series 10,Wearables,3,399,210,0.1,Online Store,Returning Customer,No,1077.3,630,447.3
+APL101340,2025-05-29,Europe,France,AirPods 4,Accessories,3,129,62,0.05,Online Store,New Customer,No,367.65,186,181.65
+APL100687,2025-05-29,North America,Canada,iPhone 16 Pro Max,iPhone,6,1199,650,0.0,Online Store,New Customer,No,7194.0,3900,3294.0
+APL100373,2025-05-30,Asia Pacific,India,AirPods 4,Accessories,1,129,62,0.1,Authorized Reseller,New Customer,No,116.1,62,54.1
+APL100163,2025-05-30,Greater China,China,iPhone 16,iPhone,6,799,430,0.0,Retail Store,Returning Customer,No,4794.0,2580,2214.0
+APL101495,2025-05-30,Europe,United Kingdom,iPhone 16 Pro,iPhone,4,999,540,0.0,Authorized Reseller,Returning Customer,No,3996.0,2160,1836.0
+APL100065,2025-05-30,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.0,Retail Store,New Customer,Yes,5495.0,3450,2045.0
+APL100962,2025-05-30,Europe,United Kingdom,iPhone 16,iPhone,8,799,430,0.1,Retail Store,New Customer,No,5752.8,3440,2312.8
+APL100144,2025-05-30,North America,United States,iPhone 16,iPhone,8,799,430,0.05,Online Store,Returning Customer,No,6072.4,3440,2632.4
+APL100907,2025-05-31,North America,Canada,AirPods 4,Accessories,8,129,62,0.05,Retail Store,Returning Customer,No,980.4,496,484.4
+APL100960,2025-05-31,North America,Canada,MacBook Air M3,Mac,8,1099,690,0.15,Retail Store,Returning Customer,No,7473.2,5520,1953.2
+APL101252,2025-05-31,Europe,United Kingdom,iPhone 16,iPhone,1,799,430,0.0,Authorized Reseller,Returning Customer,No,799.0,430,369.0
+APL100496,2025-05-31,North America,United States,AirPods 4,Accessories,5,129,62,0.0,Authorized Reseller,Returning Customer,No,645.0,310,335.0
+APL101043,2025-06-01,North America,United States,iPhone 16,iPhone,3,799,430,0.15,Online Store,Returning Customer,No,2037.45,1290,747.45
+APL101191,2025-06-01,North America,United States,iPhone 16,iPhone,1,799,430,0.05,Online Store,Returning Customer,No,759.05,430,329.05
+APL100572,2025-06-01,Europe,Germany,iPhone 16,iPhone,7,799,430,0.15,Online Store,Returning Customer,No,4754.05,3010,1744.05
+APL101309,2025-06-01,North America,United States,AirPods Pro 2,Accessories,1,249,120,0.15,Retail Store,Returning Customer,No,211.65,120,91.65
+APL100248,2025-06-01,North America,United States,AirPods 4,Accessories,8,129,62,0.0,Online Store,Business,No,1032.0,496,536.0
+APL101485,2025-06-01,Asia Pacific,India,AirPods 4,Accessories,1,129,62,0.0,Authorized Reseller,New Customer,No,129.0,62,67.0
+APL100732,2025-06-02,North America,United States,AirPods Pro 2,Accessories,1,249,120,0.05,Authorized Reseller,Returning Customer,No,236.55,120,116.55
+APL100624,2025-06-02,Asia Pacific,Australia,AirPods 4,Accessories,6,129,62,0.0,Authorized Reseller,Returning Customer,No,774.0,372,402.0
+APL100165,2025-06-02,Greater China,China,iPad Air,iPad,8,599,350,0.1,Retail Store,New Customer,No,4312.8,2800,1512.8
+APL100972,2025-06-02,North America,United States,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,New Customer,No,2397.0,1290,1107.0
+APL100425,2025-06-02,Europe,United Kingdom,iPhone 16,iPhone,3,799,430,0.05,Online Store,New Customer,No,2277.15,1290,987.15
+APL100464,2025-06-02,Europe,United Kingdom,iPhone 16 Pro,iPhone,8,999,540,0.1,Retail Store,Returning Customer,No,7192.8,4320,2872.8
+APL101480,2025-06-02,Asia Pacific,Australia,Apple TV 4K,Accessories,5,129,75,0.05,Retail Store,Business,No,612.75,375,237.75
+APL100929,2025-06-02,Greater China,China,iPhone 16,iPhone,2,799,430,0.05,Authorized Reseller,Returning Customer,No,1518.1,860,658.1
+APL101079,2025-06-02,Greater China,China,iPhone 16,iPhone,8,799,430,0.05,Authorized Reseller,New Customer,No,6072.4,3440,2632.4
+APL100275,2025-06-02,Asia Pacific,Japan,Apple Watch Series 10,Wearables,1,399,210,0.0,Online Store,New Customer,No,399.0,210,189.0
+APL101225,2025-06-02,North America,United States,iPhone 16 Pro,iPhone,7,999,540,0.0,Retail Store,New Customer,No,6993.0,3780,3213.0
+APL101185,2025-06-03,Asia Pacific,Australia,AirPods Pro 2,Accessories,7,249,120,0.05,Retail Store,Returning Customer,No,1655.85,840,815.85
+APL101374,2025-06-03,North America,United States,iPhone 16,iPhone,1,799,430,0.05,Online Store,Returning Customer,No,759.05,430,329.05
+APL100777,2025-06-04,North America,United States,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,Returning Customer,Yes,2793.0,1470,1323.0
+APL101059,2025-06-04,Europe,Germany,MacBook Air M3,Mac,5,1099,690,0.0,Authorized Reseller,New Customer,No,5495.0,3450,2045.0
+APL100500,2025-06-05,Greater China,China,AirPods 4,Accessories,1,129,62,0.2,Retail Store,Returning Customer,No,103.2,62,41.2
+APL101333,2025-06-05,Asia Pacific,Singapore,iPhone 16,iPhone,5,799,430,0.1,Online Store,New Customer,No,3595.5,2150,1445.5
+APL101437,2025-06-05,Asia Pacific,India,AirPods 4,Accessories,3,129,62,0.15,Online Store,Business,No,328.95,186,142.95
+APL100547,2025-06-06,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.05,Retail Store,Returning Customer,No,1899.05,1280,619.05
+APL100954,2025-06-06,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,4,399,210,0.0,Retail Store,New Customer,No,1596.0,840,756.0
+APL101153,2025-06-07,Asia Pacific,India,MacBook Air M3,Mac,4,1099,690,0.0,Authorized Reseller,Returning Customer,No,4396.0,2760,1636.0
+APL100473,2025-06-07,Greater China,Hong Kong,iPad Air,iPad,7,599,350,0.0,Retail Store,Returning Customer,No,4193.0,2450,1743.0
+APL101496,2025-06-07,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.0,Online Store,Returning Customer,No,2398.0,1300,1098.0
+APL100795,2025-06-07,Europe,France,iPad Air,iPad,8,599,350,0.05,Retail Store,New Customer,No,4552.4,2800,1752.4
+APL100238,2025-06-07,North America,United States,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,New Customer,No,3996.0,2160,1836.0
+APL100994,2025-06-07,Greater China,China,iPhone 16 Pro Max,iPhone,2,1199,650,0.1,Authorized Reseller,New Customer,No,2158.2,1300,858.2
+APL101100,2025-06-08,Asia Pacific,Singapore,AirPods Pro 2,Accessories,8,249,120,0.1,Retail Store,New Customer,No,1792.8,960,832.8
+APL100435,2025-06-08,North America,United States,iPhone 16,iPhone,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL100633,2025-06-08,Europe,Germany,iPad Air,iPad,2,599,350,0.1,Authorized Reseller,Returning Customer,No,1078.2,700,378.2
+APL100407,2025-06-08,North America,United States,MacBook Pro 14,Mac,8,1999,1280,0.15,Authorized Reseller,New Customer,No,13593.2,10240,3353.2
+APL100155,2025-06-08,Greater China,China,iPhone 16 Pro,iPhone,8,999,540,0.05,Retail Store,Business,No,7592.4,4320,3272.4
+APL100005,2025-06-08,Asia Pacific,India,iPhone 16,iPhone,7,799,430,0.1,Online Store,Returning Customer,No,5033.7,3010,2023.7
+APL100354,2025-06-08,Asia Pacific,India,iPhone 16 Pro Max,iPhone,1,1199,650,0.15,Online Store,Business,No,1019.15,650,369.15
+APL100091,2025-06-08,North America,Canada,AirPods 4,Accessories,5,129,62,0.0,Retail Store,New Customer,No,645.0,310,335.0
+APL101444,2025-06-08,North America,Canada,AirPods Pro 2,Accessories,5,249,120,0.1,Authorized Reseller,New Customer,No,1120.5,600,520.5
+APL100621,2025-06-08,North America,Canada,iPad Pro,iPad,2,999,590,0.1,Online Store,Returning Customer,No,1798.2,1180,618.2
+APL100082,2025-06-09,Europe,France,iPhone 16,iPhone,1,799,430,0.1,Retail Store,Returning Customer,No,719.1,430,289.1
+APL100140,2025-06-09,Asia Pacific,Singapore,MacBook Air M3,Mac,5,1099,690,0.15,Retail Store,Returning Customer,No,4670.75,3450,1220.75
+APL101039,2025-06-09,Greater China,Hong Kong,MacBook Air M3,Mac,8,1099,690,0.0,Retail Store,Returning Customer,No,8792.0,5520,3272.0
+APL100756,2025-06-09,Europe,Germany,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Retail Store,Returning Customer,No,6834.3,3900,2934.3
+APL100004,2025-06-10,Europe,France,Apple Watch Series 10,Wearables,4,399,210,0.1,Authorized Reseller,Returning Customer,No,1436.4,840,596.4
+APL100298,2025-06-10,Asia Pacific,India,MacBook Pro 14,Mac,3,1999,1280,0.1,Online Store,Returning Customer,No,5397.3,3840,1557.3
+APL101220,2025-06-10,Europe,Germany,Apple Watch Series 10,Wearables,7,399,210,0.15,Online Store,New Customer,No,2374.05,1470,904.05
+APL100121,2025-06-10,Asia Pacific,Australia,iPhone 16,iPhone,6,799,430,0.0,Retail Store,Returning Customer,No,4794.0,2580,2214.0
+APL101418,2025-06-10,Europe,United Kingdom,iPhone 16,iPhone,1,799,430,0.05,Authorized Reseller,Business,No,759.05,430,329.05
+APL100800,2025-06-11,North America,Canada,iPhone 16 Pro,iPhone,7,999,540,0.05,Online Store,New Customer,No,6643.35,3780,2863.35
+APL100285,2025-06-11,Europe,France,iPhone 16 Pro,iPhone,1,999,540,0.15,Online Store,Returning Customer,Yes,849.15,540,309.15
+APL100935,2025-06-11,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.0,Online Store,Returning Customer,No,1999.0,1280,719.0
+APL100030,2025-06-11,Greater China,Hong Kong,MacBook Air M3,Mac,1,1099,690,0.1,Retail Store,New Customer,No,989.1,690,299.1
+APL101293,2025-06-11,Asia Pacific,Japan,iPhone 16,iPhone,1,799,430,0.15,Authorized Reseller,Returning Customer,No,679.15,430,249.15
+APL101263,2025-06-12,North America,United States,iPhone 16 Pro,iPhone,8,999,540,0.0,Retail Store,New Customer,No,7992.0,4320,3672.0
+APL100186,2025-06-12,North America,Canada,iPhone 16,iPhone,6,799,430,0.0,Retail Store,Returning Customer,No,4794.0,2580,2214.0
+APL100923,2025-06-12,Asia Pacific,India,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Authorized Reseller,New Customer,No,6834.3,3900,2934.3
+APL100689,2025-06-12,Greater China,Hong Kong,iPad Air,iPad,3,599,350,0.1,Online Store,Returning Customer,No,1617.3,1050,567.3
+APL100047,2025-06-12,North America,Canada,MacBook Air M3,Mac,8,1099,690,0.2,Retail Store,Returning Customer,No,7033.6,5520,1513.6
+APL100869,2025-06-12,Greater China,Hong Kong,iPad Pro,iPad,4,999,590,0.15,Retail Store,Returning Customer,No,3396.6,2360,1036.6
+APL100267,2025-06-13,Asia Pacific,Australia,iPhone 16 Pro,iPhone,5,999,540,0.0,Online Store,Business,No,4995.0,2700,2295.0
+APL101092,2025-06-13,Europe,Germany,Apple Watch Ultra 2,Wearables,8,799,430,0.15,Online Store,New Customer,No,5433.2,3440,1993.2
+APL101473,2025-06-13,Europe,Germany,iPad Pro,iPad,6,999,590,0.05,Online Store,Returning Customer,No,5694.3,3540,2154.3
+APL100883,2025-06-13,Asia Pacific,Japan,Apple Watch Series 10,Wearables,4,399,210,0.1,Authorized Reseller,Returning Customer,Yes,1436.4,840,596.4
+APL101319,2025-06-13,North America,United States,AirPods 4,Accessories,1,129,62,0.1,Online Store,New Customer,No,116.1,62,54.1
+APL100219,2025-06-13,Europe,Germany,iPhone 16 Pro,iPhone,1,999,540,0.05,Retail Store,Returning Customer,No,949.05,540,409.05
+APL101184,2025-06-13,Asia Pacific,Japan,MacBook Pro 14,Mac,7,1999,1280,0.15,Online Store,Returning Customer,No,11894.05,8960,2934.05
+APL100214,2025-06-14,North America,United States,iPad Air,iPad,7,599,350,0.1,Online Store,Returning Customer,Yes,3773.7,2450,1323.7
+APL100020,2025-06-14,Asia Pacific,Japan,iPhone 16 Pro,iPhone,3,999,540,0.05,Online Store,New Customer,No,2847.15,1620,1227.15
+APL100031,2025-06-14,North America,United States,Apple Watch Ultra 2,Wearables,2,799,430,0.2,Online Store,Returning Customer,No,1278.4,860,418.4
+APL101331,2025-06-14,Europe,United Kingdom,iPhone 16,iPhone,3,799,430,0.15,Online Store,Returning Customer,No,2037.45,1290,747.45
+APL101057,2025-06-14,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Retail Store,Returning Customer,No,6474.6,3900,2574.6
+APL101373,2025-06-14,North America,Canada,MacBook Pro 14,Mac,3,1999,1280,0.0,Retail Store,Business,No,5997.0,3840,2157.0
+APL101368,2025-06-15,North America,Canada,iPad Air,iPad,6,599,350,0.15,Online Store,New Customer,No,3054.9,2100,954.9
+APL100833,2025-06-15,Europe,Germany,MacBook Air M3,Mac,3,1099,690,0.05,Online Store,New Customer,No,3132.15,2070,1062.15
+APL100506,2025-06-15,Greater China,Hong Kong,iPad Air,iPad,3,599,350,0.1,Online Store,New Customer,No,1617.3,1050,567.3
+APL100792,2025-06-15,North America,Canada,iPhone 16 Pro Max,iPhone,4,1199,650,0.0,Online Store,New Customer,No,4796.0,2600,2196.0
+APL100537,2025-06-16,Europe,France,iPhone 16 Pro,iPhone,6,999,540,0.15,Retail Store,Returning Customer,No,5094.9,3240,1854.9
+APL100205,2025-06-16,Greater China,Hong Kong,AirPods Pro 2,Accessories,6,249,120,0.15,Retail Store,New Customer,No,1269.9,720,549.9
+APL100871,2025-06-16,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Returning Customer,No,6594.0,4140,2454.0
+APL101458,2025-06-16,Europe,France,iPad Air,iPad,2,599,350,0.05,Online Store,Business,No,1138.1,700,438.1
+APL100222,2025-06-16,North America,Canada,AirPods 4,Accessories,7,129,62,0.0,Online Store,Returning Customer,No,903.0,434,469.0
+APL100114,2025-06-17,Europe,Germany,iPad Pro,iPad,7,999,590,0.15,Online Store,New Customer,No,5944.05,4130,1814.05
+APL100335,2025-06-17,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,8,1199,650,0.1,Retail Store,Returning Customer,No,8632.8,5200,3432.8
+APL100798,2025-06-17,Asia Pacific,Australia,Apple Watch Ultra 2,Wearables,8,799,430,0.0,Online Store,Returning Customer,No,6392.0,3440,2952.0
+APL100916,2025-06-17,Greater China,China,iPhone 16 Pro Max,iPhone,2,1199,650,0.1,Retail Store,New Customer,No,2158.2,1300,858.2
+APL100905,2025-06-17,Greater China,China,MacBook Air M3,Mac,5,1099,690,0.05,Online Store,Returning Customer,No,5220.25,3450,1770.25
+APL100073,2025-06-18,North America,United States,AirPods 4,Accessories,1,129,62,0.15,Retail Store,New Customer,No,109.65,62,47.65
+APL100612,2025-06-18,Europe,France,iPhone 16 Pro Max,iPhone,6,1199,650,0.0,Retail Store,New Customer,No,7194.0,3900,3294.0
+APL100647,2025-06-18,Europe,Germany,iPhone 16 Pro Max,iPhone,4,1199,650,0.0,Online Store,New Customer,No,4796.0,2600,2196.0
+APL100176,2025-06-18,North America,United States,iPhone 16,iPhone,8,799,430,0.1,Online Store,Returning Customer,Yes,5752.8,3440,2312.8
+APL100485,2025-06-18,North America,United States,Apple Watch Series 10,Wearables,4,399,210,0.0,Retail Store,Returning Customer,No,1596.0,840,756.0
+APL100939,2025-06-18,Europe,Germany,MacBook Pro 14,Mac,5,1999,1280,0.1,Online Store,Returning Customer,No,8995.5,6400,2595.5
+APL101213,2025-06-18,Europe,Germany,MacBook Air M3,Mac,7,1099,690,0.1,Retail Store,New Customer,Yes,6923.7,4830,2093.7
+APL101248,2025-06-19,North America,United States,iPhone 16,iPhone,5,799,430,0.05,Retail Store,New Customer,No,3795.25,2150,1645.25
+APL100231,2025-06-19,Greater China,Hong Kong,MacBook Air M3,Mac,5,1099,690,0.0,Authorized Reseller,New Customer,No,5495.0,3450,2045.0
+APL100474,2025-06-20,Asia Pacific,Singapore,MacBook Air M3,Mac,6,1099,690,0.15,Online Store,Returning Customer,No,5604.9,4140,1464.9
+APL100710,2025-06-20,Europe,United Kingdom,Apple Watch Series 10,Wearables,1,399,210,0.0,Retail Store,Returning Customer,No,399.0,210,189.0
+APL101075,2025-06-20,Asia Pacific,Australia,iPhone 16,iPhone,7,799,430,0.05,Authorized Reseller,Returning Customer,No,5313.35,3010,2303.35
+APL101499,2025-06-20,Europe,France,AirPods 4,Accessories,6,129,62,0.05,Online Store,Returning Customer,No,735.3,372,363.3
+APL100054,2025-06-20,Europe,Germany,Apple Watch Ultra 2,Wearables,6,799,430,0.0,Online Store,Returning Customer,No,4794.0,2580,2214.0
+APL100277,2025-06-20,Greater China,China,MacBook Pro 14,Mac,2,1999,1280,0.0,Retail Store,Returning Customer,No,3998.0,2560,1438.0
+APL101431,2025-06-21,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,5,1199,650,0.1,Online Store,Returning Customer,No,5395.5,3250,2145.5
+APL100124,2025-06-21,Europe,United Kingdom,MacBook Air M3,Mac,2,1099,690,0.05,Online Store,Returning Customer,No,2088.1,1380,708.1
+APL100367,2025-06-21,North America,United States,Apple Watch Series 10,Wearables,3,399,210,0.05,Online Store,Returning Customer,No,1137.15,630,507.15
+APL101102,2025-06-21,Greater China,Hong Kong,iPad Pro,iPad,2,999,590,0.15,Authorized Reseller,Returning Customer,No,1698.3,1180,518.3
+APL100070,2025-06-21,North America,United States,MacBook Air M3,Mac,5,1099,690,0.0,Authorized Reseller,Returning Customer,No,5495.0,3450,2045.0
+APL100109,2025-06-22,Europe,France,iPhone 16 Pro,iPhone,3,999,540,0.05,Online Store,Business,No,2847.15,1620,1227.15
+APL100290,2025-06-22,North America,Canada,MacBook Air M3,Mac,3,1099,690,0.0,Authorized Reseller,New Customer,No,3297.0,2070,1227.0
+APL100076,2025-06-23,North America,Canada,AirPods Pro 2,Accessories,7,249,120,0.0,Retail Store,New Customer,No,1743.0,840,903.0
+APL100519,2025-06-23,Europe,France,iPad Air,iPad,8,599,350,0.05,Authorized Reseller,Returning Customer,No,4552.4,2800,1752.4
+APL100974,2025-06-23,Europe,United Kingdom,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,Returning Customer,No,5994.0,3240,2754.0
+APL101420,2025-06-23,Europe,France,MacBook Pro 14,Mac,1,1999,1280,0.15,Online Store,Business,No,1699.15,1280,419.15
+APL100944,2025-06-23,Asia Pacific,Singapore,iPad Air,iPad,1,599,350,0.05,Online Store,New Customer,No,569.05,350,219.05
+APL100709,2025-06-23,Greater China,China,MacBook Air M3,Mac,7,1099,690,0.1,Online Store,New Customer,No,6923.7,4830,2093.7
+APL101202,2025-06-24,North America,United States,AirPods 4,Accessories,5,129,62,0.0,Retail Store,New Customer,No,645.0,310,335.0
+APL100768,2025-06-24,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,3,1199,650,0.15,Retail Store,New Customer,No,3057.45,1950,1107.45
+APL100785,2025-06-24,North America,Canada,MacBook Pro 14,Mac,4,1999,1280,0.2,Online Store,Returning Customer,No,6396.8,5120,1276.8
+APL100973,2025-06-24,Asia Pacific,Singapore,MacBook Pro 14,Mac,5,1999,1280,0.05,Online Store,New Customer,No,9495.25,6400,3095.25
+APL100622,2025-06-24,Greater China,Hong Kong,iPhone 16 Pro,iPhone,5,999,540,0.0,Authorized Reseller,Business,No,4995.0,2700,2295.0
+APL100644,2025-06-25,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.15,Retail Store,New Customer,No,2547.45,1620,927.45
+APL101101,2025-06-25,North America,United States,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Retail Store,Returning Customer,No,7553.7,4550,3003.7
+APL101146,2025-06-26,North America,United States,iPhone 16 Pro,iPhone,4,999,540,0.1,Retail Store,Returning Customer,Yes,3596.4,2160,1436.4
+APL100276,2025-06-26,North America,United States,AirPods 4,Accessories,6,129,62,0.15,Retail Store,Returning Customer,No,657.9,372,285.9
+APL100282,2025-06-27,Asia Pacific,Australia,iPhone 16,iPhone,2,799,430,0.15,Online Store,New Customer,No,1358.3,860,498.3
+APL101031,2025-06-27,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.1,Retail Store,Business,No,1799.1,1280,519.1
+APL100444,2025-06-28,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,5,1199,650,0.15,Retail Store,New Customer,No,5095.75,3250,1845.75
+APL100651,2025-06-28,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,3,1199,650,0.15,Retail Store,New Customer,No,3057.45,1950,1107.45
+APL101244,2025-06-28,North America,United States,MacBook Pro 14,Mac,3,1999,1280,0.0,Authorized Reseller,Returning Customer,No,5997.0,3840,2157.0
+APL101492,2025-06-28,North America,United States,AirPods 4,Accessories,6,129,62,0.05,Authorized Reseller,New Customer,No,735.3,372,363.3
+APL100729,2025-06-28,Europe,United Kingdom,Apple Watch Series 10,Wearables,7,399,210,0.0,Online Store,Returning Customer,No,2793.0,1470,1323.0
+APL101116,2025-06-28,Greater China,Hong Kong,iPhone 16 Pro,iPhone,5,999,540,0.05,Retail Store,New Customer,No,4745.25,2700,2045.25
+APL100563,2025-06-29,Europe,Germany,AirPods Pro 2,Accessories,6,249,120,0.1,Online Store,Returning Customer,No,1344.6,720,624.6
+APL100284,2025-06-29,Greater China,Hong Kong,iPhone 16,iPhone,1,799,430,0.0,Online Store,Business,No,799.0,430,369.0
+APL100718,2025-06-29,North America,Canada,AirPods 4,Accessories,1,129,62,0.0,Online Store,New Customer,No,129.0,62,67.0
+APL101477,2025-06-29,Asia Pacific,Singapore,MacBook Pro 14,Mac,6,1999,1280,0.0,Retail Store,New Customer,No,11994.0,7680,4314.0
+APL100235,2025-06-29,North America,Canada,iPhone 16,iPhone,4,799,430,0.15,Online Store,Returning Customer,No,2716.6,1720,996.6
+APL100252,2025-06-30,Europe,United Kingdom,iPad Air,iPad,5,599,350,0.05,Authorized Reseller,Returning Customer,No,2845.25,1750,1095.25
+APL101353,2025-06-30,Asia Pacific,Japan,iPad Pro,iPad,2,999,590,0.0,Retail Store,Returning Customer,No,1998.0,1180,818.0
+APL101018,2025-06-30,North America,Canada,MacBook Air M3,Mac,6,1099,690,0.1,Online Store,Business,No,5934.6,4140,1794.6
+APL100203,2025-06-30,North America,Canada,AirPods Pro 2,Accessories,3,249,120,0.1,Online Store,New Customer,No,672.3,360,312.3
+APL101120,2025-06-30,Asia Pacific,India,MacBook Pro 14,Mac,1,1999,1280,0.1,Retail Store,Returning Customer,Yes,1799.1,1280,519.1
+APL100185,2025-06-30,Asia Pacific,Australia,iPhone 16,iPhone,8,799,430,0.1,Retail Store,Returning Customer,No,5752.8,3440,2312.8
+APL101356,2025-07-01,Asia Pacific,Australia,Apple Watch Series 10,Wearables,1,399,210,0.0,Online Store,Business,No,399.0,210,189.0
+APL100055,2025-07-01,North America,Canada,iPad Air,iPad,8,599,350,0.0,Authorized Reseller,Returning Customer,No,4792.0,2800,1992.0
+APL100183,2025-07-01,Europe,France,MacBook Pro 14,Mac,7,1999,1280,0.1,Retail Store,Business,No,12593.7,8960,3633.7
+APL101162,2025-07-02,North America,United States,iPhone 16 Pro,iPhone,2,999,540,0.1,Online Store,New Customer,No,1798.2,1080,718.2
+APL100405,2025-07-02,Europe,United Kingdom,AirPods 4,Accessories,7,129,62,0.0,Authorized Reseller,New Customer,No,903.0,434,469.0
+APL100406,2025-07-02,North America,Canada,AirPods 4,Accessories,3,129,62,0.0,Retail Store,New Customer,No,387.0,186,201.0
+APL100453,2025-07-02,Asia Pacific,Singapore,iPhone 16,iPhone,6,799,430,0.0,Online Store,New Customer,No,4794.0,2580,2214.0
+APL100180,2025-07-02,Asia Pacific,India,MacBook Pro 14,Mac,8,1999,1280,0.1,Authorized Reseller,Returning Customer,No,14392.8,10240,4152.8
+APL100021,2025-07-02,North America,Canada,MacBook Air M3,Mac,7,1099,690,0.2,Online Store,Returning Customer,No,6154.4,4830,1324.4
+APL101053,2025-07-03,North America,Canada,iPad Air,iPad,7,599,350,0.05,Online Store,New Customer,No,3983.35,2450,1533.35
+APL101379,2025-07-03,North America,Canada,AirPods Pro 2,Accessories,3,249,120,0.0,Retail Store,Business,No,747.0,360,387.0
+APL100667,2025-07-03,Europe,France,iPhone 16 Pro,iPhone,5,999,540,0.1,Online Store,Returning Customer,No,4495.5,2700,1795.5
+APL101091,2025-07-03,North America,United States,iPhone 16,iPhone,2,799,430,0.15,Authorized Reseller,New Customer,No,1358.3,860,498.3
+APL101008,2025-07-03,Greater China,China,iPhone 16,iPhone,2,799,430,0.0,Online Store,Business,No,1598.0,860,738.0
+APL101152,2025-07-04,North America,Canada,MacBook Pro 14,Mac,2,1999,1280,0.0,Retail Store,Returning Customer,No,3998.0,2560,1438.0
+APL100115,2025-07-04,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.15,Retail Store,Returning Customer,No,4670.75,3450,1220.75
+APL100876,2025-07-04,Asia Pacific,Australia,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Business,No,6594.0,4140,2454.0
+APL100159,2025-07-04,North America,United States,AirPods Pro 2,Accessories,5,249,120,0.0,Authorized Reseller,Business,No,1245.0,600,645.0
+APL100420,2025-07-04,North America,Canada,AirPods 4,Accessories,3,129,62,0.15,Online Store,Business,No,328.95,186,142.95
+APL100556,2025-07-04,Greater China,Hong Kong,AirPods 4,Accessories,1,129,62,0.1,Retail Store,Returning Customer,No,116.1,62,54.1
+APL100629,2025-07-04,Asia Pacific,Australia,iPad Pro,iPad,6,999,590,0.1,Online Store,New Customer,No,5394.6,3540,1854.6
+APL100897,2025-07-05,North America,Canada,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Online Store,New Customer,No,7553.7,4550,3003.7
+APL101241,2025-07-05,North America,Canada,Apple Watch Ultra 2,Wearables,6,799,430,0.0,Retail Store,New Customer,No,4794.0,2580,2214.0
+APL101051,2025-07-05,Asia Pacific,Australia,AirPods Pro 2,Accessories,3,249,120,0.0,Online Store,Returning Customer,No,747.0,360,387.0
+APL100445,2025-07-05,Greater China,China,AirPods 4,Accessories,6,129,62,0.1,Retail Store,Returning Customer,No,696.6,372,324.6
+APL101490,2025-07-05,Europe,Germany,MacBook Pro 14,Mac,4,1999,1280,0.0,Online Store,Returning Customer,No,7996.0,5120,2876.0
+APL101217,2025-07-05,Asia Pacific,India,Apple Watch Series 10,Wearables,5,399,210,0.0,Retail Store,New Customer,No,1995.0,1050,945.0
+APL100940,2025-07-05,Europe,Germany,iPhone 16,iPhone,5,799,430,0.1,Online Store,Returning Customer,Yes,3595.5,2150,1445.5
+APL100608,2025-07-07,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.05,Online Store,Business,No,3796.2,2160,1636.2
+APL101442,2025-07-07,Europe,Germany,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Authorized Reseller,New Customer,No,1199.0,650,549.0
+APL101000,2025-07-07,Europe,United Kingdom,iPhone 16 Pro,iPhone,5,999,540,0.05,Authorized Reseller,Returning Customer,No,4745.25,2700,2045.25
+APL100017,2025-07-07,North America,United States,AirPods Pro 2,Accessories,4,249,120,0.0,Authorized Reseller,Business,No,996.0,480,516.0
+APL100344,2025-07-07,North America,United States,iPhone 16,iPhone,3,799,430,0.0,Retail Store,Returning Customer,No,2397.0,1290,1107.0
+APL101296,2025-07-07,North America,United States,MacBook Air M3,Mac,4,1099,690,0.15,Online Store,New Customer,No,3736.6,2760,976.6
+APL101207,2025-07-08,Europe,Germany,iPhone 16 Pro,iPhone,8,999,540,0.05,Online Store,New Customer,No,7592.4,4320,3272.4
+APL101460,2025-07-08,North America,Canada,AirPods 4,Accessories,2,129,62,0.0,Authorized Reseller,Returning Customer,No,258.0,124,134.0
+APL101165,2025-07-08,North America,Canada,iPad Pro,iPad,4,999,590,0.05,Authorized Reseller,Business,No,3796.2,2360,1436.2
+APL100717,2025-07-08,Europe,France,Apple Watch Series 10,Wearables,5,399,210,0.1,Online Store,Returning Customer,No,1795.5,1050,745.5
+APL100549,2025-07-08,Asia Pacific,Japan,iPhone 16,iPhone,8,799,430,0.1,Authorized Reseller,New Customer,No,5752.8,3440,2312.8
+APL100803,2025-07-08,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.15,Online Store,Business,No,6114.9,3900,2214.9
+APL101015,2025-07-09,North America,Canada,iPad Air,iPad,6,599,350,0.05,Retail Store,New Customer,No,3414.3,2100,1314.3
+APL101010,2025-07-09,Greater China,Hong Kong,iPad Air,iPad,1,599,350,0.0,Retail Store,Returning Customer,No,599.0,350,249.0
+APL100701,2025-07-09,Asia Pacific,Japan,AirPods Pro 2,Accessories,1,249,120,0.0,Online Store,New Customer,No,249.0,120,129.0
+APL100366,2025-07-09,North America,Canada,iPhone 16 Pro Max,iPhone,7,1199,650,0.0,Authorized Reseller,Returning Customer,No,8393.0,4550,3843.0
+APL100449,2025-07-10,North America,United States,iPhone 16 Pro Max,iPhone,7,1199,650,0.15,Retail Store,New Customer,No,7134.05,4550,2584.05
+APL100712,2025-07-10,Europe,United Kingdom,Apple Watch Series 10,Wearables,8,399,210,0.0,Retail Store,New Customer,No,3192.0,1680,1512.0
+APL100893,2025-07-10,Europe,France,MacBook Pro 14,Mac,1,1999,1280,0.0,Online Store,New Customer,No,1999.0,1280,719.0
+APL100679,2025-07-10,Asia Pacific,India,iPhone 16 Pro,iPhone,7,999,540,0.15,Retail Store,New Customer,No,5944.05,3780,2164.05
+APL100296,2025-07-10,North America,United States,Apple TV 4K,Accessories,2,129,75,0.0,Authorized Reseller,Returning Customer,No,258.0,150,108.0
+APL101195,2025-07-11,Asia Pacific,Australia,iPhone 16 Pro,iPhone,8,999,540,0.0,Retail Store,Returning Customer,No,7992.0,4320,3672.0
+APL100578,2025-07-11,Europe,United Kingdom,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,Business,No,1998.0,1080,918.0
+APL101074,2025-07-11,Europe,France,iPhone 16 Pro,iPhone,8,999,540,0.0,Online Store,Returning Customer,No,7992.0,4320,3672.0
+APL101311,2025-07-11,Greater China,Hong Kong,MacBook Pro 14,Mac,3,1999,1280,0.05,Retail Store,Returning Customer,No,5697.15,3840,1857.15
+APL100997,2025-07-12,Asia Pacific,Singapore,iPhone 16,iPhone,8,799,430,0.15,Retail Store,Returning Customer,No,5433.2,3440,1993.2
+APL100011,2025-07-12,Asia Pacific,Japan,iPhone 16 Pro Max,iPhone,4,1199,650,0.1,Online Store,New Customer,No,4316.4,2600,1716.4
+APL101392,2025-07-13,Europe,Germany,Apple Watch Ultra 2,Wearables,8,799,430,0.1,Online Store,New Customer,No,5752.8,3440,2312.8
+APL101147,2025-07-13,Asia Pacific,Singapore,iPhone 16,iPhone,8,799,430,0.1,Retail Store,Returning Customer,No,5752.8,3440,2312.8
+APL100507,2025-07-13,Asia Pacific,Japan,MacBook Pro 14,Mac,2,1999,1280,0.0,Online Store,New Customer,No,3998.0,2560,1438.0
+APL101299,2025-07-13,North America,Canada,MacBook Pro 14,Mac,7,1999,1280,0.1,Retail Store,Returning Customer,No,12593.7,8960,3633.7
+APL101164,2025-07-13,Europe,Germany,MacBook Air M3,Mac,5,1099,690,0.15,Authorized Reseller,Business,No,4670.75,3450,1220.75
+APL100995,2025-07-13,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,8,999,540,0.0,Retail Store,New Customer,No,7992.0,4320,3672.0
+APL100488,2025-07-13,Europe,France,Apple Watch Series 10,Wearables,3,399,210,0.1,Retail Store,New Customer,No,1077.3,630,447.3
+APL101341,2025-07-14,Europe,France,iPhone 16,iPhone,6,799,430,0.0,Online Store,Returning Customer,No,4794.0,2580,2214.0
+APL100656,2025-07-14,North America,Canada,iPhone 16,iPhone,4,799,430,0.15,Online Store,New Customer,No,2716.6,1720,996.6
+APL100747,2025-07-14,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.05,Online Store,Returning Customer,No,1898.1,1080,818.1
+APL100351,2025-07-14,North America,Canada,iPhone 16,iPhone,6,799,430,0.05,Online Store,Returning Customer,Yes,4554.3,2580,1974.3
+APL101335,2025-07-14,Asia Pacific,Japan,AirPods 4,Accessories,3,129,62,0.05,Online Store,Returning Customer,No,367.65,186,181.65
+APL100561,2025-07-15,Europe,Germany,Apple Watch Series 10,Wearables,5,399,210,0.05,Online Store,Returning Customer,No,1895.25,1050,845.25
+APL100606,2025-07-15,North America,Canada,iPhone 16,iPhone,1,799,430,0.15,Online Store,New Customer,No,679.15,430,249.15
+APL100648,2025-07-15,Greater China,Hong Kong,MacBook Air M3,Mac,6,1099,690,0.15,Online Store,New Customer,No,5604.9,4140,1464.9
+APL100931,2025-07-16,Asia Pacific,Singapore,MacBook Pro 14,Mac,3,1999,1280,0.0,Authorized Reseller,Returning Customer,No,5997.0,3840,2157.0
+APL101140,2025-07-16,Europe,France,AirPods 4,Accessories,5,129,62,0.0,Retail Store,New Customer,No,645.0,310,335.0
+APL100877,2025-07-17,Europe,United Kingdom,iPhone 16,iPhone,8,799,430,0.0,Authorized Reseller,New Customer,No,6392.0,3440,2952.0
+APL101259,2025-07-17,North America,Canada,AirPods Pro 2,Accessories,5,249,120,0.05,Authorized Reseller,Returning Customer,No,1182.75,600,582.75
+APL100927,2025-07-17,Asia Pacific,Singapore,MacBook Pro 14,Mac,5,1999,1280,0.1,Online Store,Returning Customer,No,8995.5,6400,2595.5
+APL100289,2025-07-17,Europe,United Kingdom,iPhone 16,iPhone,3,799,430,0.05,Authorized Reseller,New Customer,No,2277.15,1290,987.15
+APL100539,2025-07-17,Europe,France,iPhone 16,iPhone,5,799,430,0.1,Retail Store,New Customer,No,3595.5,2150,1445.5
+APL101380,2025-07-17,North America,United States,iPhone 16,iPhone,5,799,430,0.1,Online Store,Returning Customer,No,3595.5,2150,1445.5
+APL100917,2025-07-18,Asia Pacific,Japan,MacBook Pro 14,Mac,1,1999,1280,0.1,Retail Store,Returning Customer,No,1799.1,1280,519.1
+APL100305,2025-07-18,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.1,Online Store,Returning Customer,No,1436.4,840,596.4
+APL100789,2025-07-18,Asia Pacific,Japan,iPhone 16 Pro Max,iPhone,6,1199,650,0.0,Online Store,New Customer,No,7194.0,3900,3294.0
+APL100807,2025-07-18,Greater China,China,iPad Pro,iPad,8,999,590,0.0,Online Store,Returning Customer,No,7992.0,4720,3272.0
+APL100295,2025-07-18,North America,United States,MacBook Pro 14,Mac,2,1999,1280,0.05,Authorized Reseller,New Customer,No,3798.1,2560,1238.1
+APL100331,2025-07-19,North America,United States,AirPods Pro 2,Accessories,1,249,120,0.1,Authorized Reseller,Returning Customer,No,224.1,120,104.1
+APL100229,2025-07-19,Europe,United Kingdom,iPad Pro,iPad,7,999,590,0.05,Retail Store,New Customer,No,6643.35,4130,2513.35
+APL100983,2025-07-19,Asia Pacific,Japan,iPad Air,iPad,3,599,350,0.1,Online Store,Returning Customer,No,1617.3,1050,567.3
+APL100029,2025-07-19,Asia Pacific,Japan,iPad Air,iPad,5,599,350,0.0,Online Store,Business,No,2995.0,1750,1245.0
+APL100057,2025-07-19,Asia Pacific,India,iPad Air,iPad,7,599,350,0.2,Retail Store,Returning Customer,No,3354.4,2450,904.4
+APL101323,2025-07-20,North America,Canada,iPad Air,iPad,4,599,350,0.1,Online Store,Returning Customer,No,2156.4,1400,756.4
+APL100879,2025-07-20,North America,United States,iPhone 16,iPhone,5,799,430,0.05,Online Store,New Customer,No,3795.25,2150,1645.25
+APL100992,2025-07-20,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,Returning Customer,No,2198.0,1380,818.0
+APL101497,2025-07-21,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.1,Online Store,Returning Customer,No,4945.5,3450,1495.5
+APL100762,2025-07-21,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.1,Retail Store,Returning Customer,No,2158.2,1300,858.2
+APL100655,2025-07-21,North America,Canada,iPhone 16 Pro Max,iPhone,8,1199,650,0.05,Retail Store,Business,No,9112.4,5200,3912.4
+APL101222,2025-07-21,Greater China,China,iPhone 16,iPhone,2,799,430,0.1,Online Store,New Customer,No,1438.2,860,578.2
+APL100308,2025-07-22,North America,Canada,iPhone 16,iPhone,1,799,430,0.0,Online Store,Returning Customer,No,799.0,430,369.0
+APL100456,2025-07-22,North America,United States,Apple Watch Ultra 2,Wearables,3,799,430,0.05,Online Store,Returning Customer,No,2277.15,1290,987.15
+APL101365,2025-07-22,North America,Canada,Apple Watch Series 10,Wearables,5,399,210,0.2,Online Store,New Customer,No,1596.0,1050,546.0
+APL100113,2025-07-22,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,7,399,210,0.0,Online Store,Returning Customer,No,2793.0,1470,1323.0
+APL101084,2025-07-22,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.05,Retail Store,Returning Customer,No,2278.1,1300,978.1
+APL100330,2025-07-22,North America,United States,iPhone 16 Pro,iPhone,5,999,540,0.1,Authorized Reseller,New Customer,No,4495.5,2700,1795.5
+APL100034,2025-07-22,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.05,Online Store,Returning Customer,No,3796.2,2160,1636.2
+APL100755,2025-07-22,Asia Pacific,Japan,MacBook Air M3,Mac,5,1099,690,0.0,Retail Store,New Customer,No,5495.0,3450,2045.0
+APL101258,2025-07-22,North America,Canada,MacBook Air M3,Mac,8,1099,690,0.0,Authorized Reseller,New Customer,No,8792.0,5520,3272.0
+APL100132,2025-07-22,Europe,United Kingdom,AirPods Pro 2,Accessories,6,249,120,0.1,Retail Store,Returning Customer,No,1344.6,720,624.6
+APL101003,2025-07-23,Greater China,China,AirPods 4,Accessories,5,129,62,0.05,Authorized Reseller,Returning Customer,No,612.75,310,302.75
+APL101129,2025-07-23,Europe,Germany,AirPods 4,Accessories,2,129,62,0.0,Authorized Reseller,New Customer,No,258.0,124,134.0
+APL100158,2025-07-23,North America,Canada,iPhone 16,iPhone,4,799,430,0.0,Authorized Reseller,Returning Customer,No,3196.0,1720,1476.0
+APL101387,2025-07-24,North America,Canada,iPhone 16 Pro Max,iPhone,2,1199,650,0.0,Retail Store,Returning Customer,No,2398.0,1300,1098.0
+APL101412,2025-07-24,North America,United States,iPhone 16,iPhone,1,799,430,0.15,Retail Store,Returning Customer,No,679.15,430,249.15
+APL100134,2025-07-24,Europe,United Kingdom,iPhone 16,iPhone,7,799,430,0.0,Authorized Reseller,New Customer,No,5593.0,3010,2583.0
+APL101434,2025-07-25,North America,United States,MacBook Air M3,Mac,4,1099,690,0.15,Online Store,New Customer,No,3736.6,2760,976.6
+APL100079,2025-07-26,Greater China,China,iPad Air,iPad,1,599,350,0.05,Retail Store,Returning Customer,No,569.05,350,219.05
+APL101029,2025-07-26,North America,United States,MacBook Pro 14,Mac,7,1999,1280,0.1,Online Store,New Customer,No,12593.7,8960,3633.7
+APL100980,2025-07-26,Europe,Germany,iPad Pro,iPad,1,999,590,0.05,Online Store,New Customer,No,949.05,590,359.05
+APL101189,2025-07-26,North America,Canada,iPhone 16,iPhone,1,799,430,0.15,Online Store,Returning Customer,No,679.15,430,249.15
+APL100126,2025-07-26,Greater China,China,iPhone 16 Pro,iPhone,3,999,540,0.1,Retail Store,Returning Customer,No,2697.3,1620,1077.3
+APL100131,2025-07-26,Europe,United Kingdom,MacBook Air M3,Mac,5,1099,690,0.0,Online Store,Returning Customer,No,5495.0,3450,2045.0
+APL100706,2025-07-26,North America,United States,iPhone 16,iPhone,7,799,430,0.1,Retail Store,New Customer,No,5033.7,3010,2023.7
+APL100116,2025-07-27,Greater China,China,iPad Pro,iPad,6,999,590,0.2,Online Store,Business,No,4795.2,3540,1255.2
+APL100437,2025-07-27,Europe,France,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Online Store,Returning Customer,No,1199.0,650,549.0
+APL100708,2025-07-28,Europe,France,Apple Watch Series 10,Wearables,2,399,210,0.0,Authorized Reseller,Returning Customer,No,798.0,420,378.0
+APL100570,2025-07-28,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,8,1199,650,0.05,Online Store,Business,No,9112.4,5200,3912.4
+APL100288,2025-07-28,Europe,United Kingdom,MacBook Air M3,Mac,1,1099,690,0.1,Retail Store,Business,No,989.1,690,299.1
+APL100978,2025-07-28,Greater China,Hong Kong,iPhone 16,iPhone,8,799,430,0.0,Online Store,Returning Customer,No,6392.0,3440,2952.0
+APL100922,2025-07-28,Asia Pacific,Singapore,AirPods 4,Accessories,2,129,62,0.05,Online Store,Returning Customer,No,245.1,124,121.1
+APL101455,2025-07-28,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.05,Online Store,New Customer,No,1899.05,1280,619.05
+APL101344,2025-07-29,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.1,Authorized Reseller,Returning Customer,No,5394.6,3240,2154.6
+APL100129,2025-07-29,Europe,France,Apple Watch Series 10,Wearables,1,399,210,0.0,Retail Store,Returning Customer,No,399.0,210,189.0
+APL100930,2025-07-30,Europe,France,AirPods Pro 2,Accessories,2,249,120,0.05,Authorized Reseller,New Customer,No,473.1,240,233.1
+APL100535,2025-07-30,Greater China,China,Apple Watch Series 10,Wearables,1,399,210,0.0,Authorized Reseller,Returning Customer,No,399.0,210,189.0
+APL100228,2025-07-31,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.05,Online Store,Returning Customer,No,3796.2,2160,1636.2
+APL100677,2025-07-31,North America,United States,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Authorized Reseller,Returning Customer,No,7553.7,4550,3003.7
+APL100597,2025-07-31,Europe,Germany,AirPods 4,Accessories,6,129,62,0.15,Online Store,Returning Customer,No,657.9,372,285.9
+APL101161,2025-08-01,North America,United States,MacBook Pro 14,Mac,7,1999,1280,0.0,Authorized Reseller,New Customer,No,13993.0,8960,5033.0
+APL100424,2025-08-01,Asia Pacific,Australia,MacBook Air M3,Mac,2,1099,690,0.05,Retail Store,New Customer,No,2088.1,1380,708.1
+APL100266,2025-08-01,North America,United States,iPhone 16 Pro,iPhone,3,999,540,0.2,Authorized Reseller,Returning Customer,No,2397.6,1620,777.6
+APL101415,2025-08-02,Greater China,Hong Kong,iPhone 16 Pro,iPhone,3,999,540,0.0,Online Store,New Customer,No,2997.0,1620,1377.0
+APL100242,2025-08-02,Asia Pacific,Japan,iPad Air,iPad,2,599,350,0.1,Online Store,Business,No,1078.2,700,378.2
+APL101118,2025-08-03,North America,United States,AirPods 4,Accessories,5,129,62,0.0,Online Store,Returning Customer,No,645.0,310,335.0
+APL100966,2025-08-03,Asia Pacific,Australia,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL100260,2025-08-03,Europe,France,iPhone 16,iPhone,3,799,430,0.05,Retail Store,Business,No,2277.15,1290,987.15
+APL101423,2025-08-03,Europe,Germany,iPad Air,iPad,7,599,350,0.05,Retail Store,Business,No,3983.35,2450,1533.35
+APL100985,2025-08-03,Greater China,Hong Kong,MacBook Air M3,Mac,3,1099,690,0.05,Authorized Reseller,New Customer,No,3132.15,2070,1062.15
+APL100786,2025-08-03,Europe,Germany,AirPods Pro 2,Accessories,4,249,120,0.15,Authorized Reseller,New Customer,No,846.6,480,366.6
+APL101156,2025-08-03,Europe,United Kingdom,iPhone 16,iPhone,2,799,430,0.1,Online Store,Returning Customer,No,1438.2,860,578.2
+APL100548,2025-08-04,North America,Canada,Apple TV 4K,Accessories,4,129,75,0.15,Online Store,Returning Customer,No,438.6,300,138.6
+APL101396,2025-08-04,Greater China,Hong Kong,MacBook Air M3,Mac,3,1099,690,0.0,Retail Store,Returning Customer,No,3297.0,2070,1227.0
+APL101318,2025-08-04,Greater China,Hong Kong,Apple Watch Ultra 2,Wearables,4,799,430,0.05,Online Store,Returning Customer,No,3036.2,1720,1316.2
+APL100698,2025-08-04,Europe,France,iPhone 16,iPhone,2,799,430,0.1,Online Store,Returning Customer,No,1438.2,860,578.2
+APL100270,2025-08-04,Europe,United Kingdom,iPhone 16,iPhone,6,799,430,0.05,Retail Store,New Customer,No,4554.3,2580,1974.3
+APL100981,2025-08-04,Greater China,Hong Kong,iPhone 16,iPhone,4,799,430,0.15,Retail Store,New Customer,No,2716.6,1720,996.6
+APL100915,2025-08-05,Greater China,China,MacBook Air M3,Mac,5,1099,690,0.15,Online Store,Returning Customer,No,4670.75,3450,1220.75
+APL100520,2025-08-05,Europe,Germany,Apple Watch Ultra 2,Wearables,8,799,430,0.1,Online Store,New Customer,No,5752.8,3440,2312.8
+APL100688,2025-08-05,Europe,United Kingdom,AirPods Pro 2,Accessories,4,249,120,0.05,Online Store,New Customer,No,946.2,480,466.2
+APL100455,2025-08-06,North America,United States,Apple TV 4K,Accessories,3,129,75,0.05,Retail Store,Returning Customer,No,367.65,225,142.65
+APL101350,2025-08-06,North America,United States,AirPods 4,Accessories,2,129,62,0.05,Authorized Reseller,Returning Customer,No,245.1,124,121.1
+APL100468,2025-08-06,Europe,Germany,iPhone 16 Pro Max,iPhone,2,1199,650,0.2,Retail Store,New Customer,No,1918.4,1300,618.4
+APL100531,2025-08-07,North America,United States,iPhone 16,iPhone,6,799,430,0.2,Retail Store,Returning Customer,No,3835.2,2580,1255.2
+APL100720,2025-08-07,North America,United States,MacBook Air M3,Mac,3,1099,690,0.1,Retail Store,Returning Customer,No,2967.3,2070,897.3
+APL100394,2025-08-07,Asia Pacific,India,iPhone 16,iPhone,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL101188,2025-08-07,Europe,United Kingdom,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL100665,2025-08-07,North America,United States,iPhone 16 Pro,iPhone,1,999,540,0.0,Retail Store,Returning Customer,No,999.0,540,459.0
+APL100967,2025-08-08,North America,United States,MacBook Pro 14,Mac,7,1999,1280,0.05,Retail Store,Business,No,13293.35,8960,4333.35
+APL101048,2025-08-08,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.1,Authorized Reseller,Business,No,5394.6,3240,2154.6
+APL100494,2025-08-09,North America,Canada,iPad Air,iPad,4,599,350,0.15,Authorized Reseller,Returning Customer,No,2036.6,1400,636.6
+APL100137,2025-08-09,Europe,France,AirPods 4,Accessories,6,129,62,0.0,Online Store,Business,No,774.0,372,402.0
+APL100625,2025-08-09,Greater China,China,iPad Pro,iPad,7,999,590,0.0,Retail Store,New Customer,No,6993.0,4130,2863.0
+APL100193,2025-08-10,North America,Canada,iPad Air,iPad,7,599,350,0.1,Retail Store,New Customer,No,3773.7,2450,1323.7
+APL100490,2025-08-10,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.05,Authorized Reseller,Returning Customer,No,1899.05,1280,619.05
+APL100850,2025-08-10,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.0,Retail Store,Business,No,3996.0,2160,1836.0
+APL101181,2025-08-10,Asia Pacific,India,Apple Watch Series 10,Wearables,7,399,210,0.05,Online Store,Returning Customer,No,2653.35,1470,1183.35
+APL101305,2025-08-11,North America,United States,iPhone 16,iPhone,8,799,430,0.0,Authorized Reseller,New Customer,No,6392.0,3440,2952.0
+APL100767,2025-08-12,North America,Canada,MacBook Pro 14,Mac,3,1999,1280,0.0,Authorized Reseller,Returning Customer,No,5997.0,3840,2157.0
+APL100956,2025-08-12,Greater China,China,iPad Air,iPad,2,599,350,0.1,Retail Store,Returning Customer,No,1078.2,700,378.2
+APL100269,2025-08-12,North America,United States,AirPods Pro 2,Accessories,6,249,120,0.0,Online Store,Returning Customer,No,1494.0,720,774.0
+APL100896,2025-08-12,Europe,United Kingdom,iPad Pro,iPad,7,999,590,0.1,Online Store,Returning Customer,No,6293.7,4130,2163.7
+APL100672,2025-08-13,Europe,Germany,iPad Air,iPad,7,599,350,0.0,Online Store,Returning Customer,No,4193.0,2450,1743.0
+APL101135,2025-08-13,North America,Canada,MacBook Pro 14,Mac,1,1999,1280,0.0,Online Store,Returning Customer,No,1999.0,1280,719.0
+APL100702,2025-08-13,Asia Pacific,Japan,iPhone 16 Pro,iPhone,2,999,540,0.05,Online Store,Returning Customer,No,1898.1,1080,818.1
+APL100601,2025-08-13,Asia Pacific,Australia,iPhone 16 Pro,iPhone,5,999,540,0.2,Online Store,New Customer,No,3996.0,2700,1296.0
+APL100953,2025-08-13,North America,Canada,AirPods Pro 2,Accessories,1,249,120,0.05,Retail Store,Returning Customer,No,236.55,120,116.55
+APL100900,2025-08-13,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,6,999,540,0.1,Retail Store,New Customer,No,5394.6,3240,2154.6
+APL100323,2025-08-13,Europe,France,Apple Watch Series 10,Wearables,7,399,210,0.05,Online Store,Returning Customer,No,2653.35,1470,1183.35
+APL100987,2025-08-14,Greater China,China,iPhone 16 Pro,iPhone,4,999,540,0.05,Retail Store,New Customer,No,3796.2,2160,1636.2
+APL101290,2025-08-15,Asia Pacific,Singapore,iPad Air,iPad,3,599,350,0.1,Authorized Reseller,New Customer,No,1617.3,1050,567.3
+APL100343,2025-08-15,North America,United States,iPhone 16,iPhone,4,799,430,0.05,Authorized Reseller,Business,No,3036.2,1720,1316.2
+APL101397,2025-08-15,North America,United States,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,Returning Customer,No,5994.0,3240,2754.0
+APL100675,2025-08-15,Europe,United Kingdom,AirPods 4,Accessories,4,129,62,0.05,Retail Store,Returning Customer,No,490.2,248,242.2
+APL101200,2025-08-15,Greater China,China,iPhone 16,iPhone,7,799,430,0.1,Authorized Reseller,New Customer,No,5033.7,3010,2023.7
+APL100825,2025-08-16,North America,Canada,Apple Watch Series 10,Wearables,1,399,210,0.1,Online Store,Returning Customer,No,359.1,210,149.1
+APL101211,2025-08-16,Asia Pacific,Japan,Apple Watch Series 10,Wearables,2,399,210,0.0,Online Store,Business,No,798.0,420,378.0
+APL100996,2025-08-17,Asia Pacific,India,iPhone 16,iPhone,4,799,430,0.0,Retail Store,Returning Customer,No,3196.0,1720,1476.0
+APL100240,2025-08-17,Asia Pacific,Australia,iPhone 16 Pro Max,iPhone,5,1199,650,0.1,Online Store,Returning Customer,No,5395.5,3250,2145.5
+APL100245,2025-08-18,Greater China,Hong Kong,iPhone 16,iPhone,7,799,430,0.15,Retail Store,Returning Customer,No,4754.05,3010,1744.05
+APL100599,2025-08-18,Europe,France,AirPods Pro 2,Accessories,5,249,120,0.0,Online Store,Returning Customer,No,1245.0,600,645.0
+APL101171,2025-08-18,Europe,Germany,Apple TV 4K,Accessories,1,129,75,0.0,Retail Store,New Customer,No,129.0,75,54.0
+APL100085,2025-08-18,Asia Pacific,Australia,Apple Watch Ultra 2,Wearables,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL100880,2025-08-18,Europe,Germany,MacBook Air M3,Mac,2,1099,690,0.0,Authorized Reseller,Returning Customer,No,2198.0,1380,818.0
+APL101111,2025-08-19,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Retail Store,New Customer,No,5995.0,3250,2745.0
+APL100192,2025-08-19,Asia Pacific,India,iPhone 16,iPhone,8,799,430,0.1,Retail Store,New Customer,No,5752.8,3440,2312.8
+APL100040,2025-08-19,Europe,France,iPad Pro,iPad,2,999,590,0.1,Authorized Reseller,New Customer,No,1798.2,1180,618.2
+APL101172,2025-08-19,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.05,Online Store,New Customer,No,1516.2,840,676.2
+APL100958,2025-08-20,Europe,Germany,AirPods Pro 2,Accessories,7,249,120,0.0,Retail Store,Returning Customer,No,1743.0,840,903.0
+APL100743,2025-08-20,Asia Pacific,Singapore,AirPods 4,Accessories,5,129,62,0.2,Retail Store,New Customer,No,516.0,310,206.0
+APL100130,2025-08-20,Europe,Germany,AirPods Pro 2,Accessories,2,249,120,0.15,Online Store,Returning Customer,No,423.3,240,183.3
+APL100475,2025-08-20,North America,Canada,iPad Air,iPad,2,599,350,0.1,Retail Store,Returning Customer,No,1078.2,700,378.2
+APL100458,2025-08-20,Europe,Germany,AirPods Pro 2,Accessories,5,249,120,0.15,Online Store,New Customer,No,1058.25,600,458.25
+APL101467,2025-08-20,North America,Canada,iPhone 16,iPhone,3,799,430,0.1,Authorized Reseller,New Customer,No,2157.3,1290,867.3
+APL101196,2025-08-20,Greater China,China,MacBook Pro 14,Mac,6,1999,1280,0.0,Online Store,New Customer,No,11994.0,7680,4314.0
+APL100341,2025-08-20,North America,Canada,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Retail Store,Returning Customer,No,6834.3,3900,2934.3
+APL101417,2025-08-20,Greater China,China,MacBook Pro 14,Mac,2,1999,1280,0.1,Retail Store,Business,No,3598.2,2560,1038.2
+APL100658,2025-08-20,North America,United States,MacBook Air M3,Mac,7,1099,690,0.1,Retail Store,Returning Customer,No,6923.7,4830,2093.7
+APL101370,2025-08-20,North America,Canada,MacBook Air M3,Mac,1,1099,690,0.0,Retail Store,Returning Customer,No,1099.0,690,409.0
+APL100782,2025-08-21,North America,Canada,AirPods 4,Accessories,2,129,62,0.05,Online Store,Business,No,245.1,124,121.1
+APL101235,2025-08-21,Asia Pacific,Australia,iPhone 16,iPhone,7,799,430,0.2,Retail Store,Returning Customer,No,4474.4,3010,1464.4
+APL101128,2025-08-21,North America,United States,MacBook Air M3,Mac,2,1099,690,0.15,Retail Store,New Customer,No,1868.3,1380,488.3
+APL100920,2025-08-21,Greater China,Hong Kong,MacBook Air M3,Mac,6,1099,690,0.1,Retail Store,New Customer,No,5934.6,4140,1794.6
+APL101337,2025-08-21,North America,Canada,iPhone 16,iPhone,2,799,430,0.0,Authorized Reseller,New Customer,No,1598.0,860,738.0
+APL100673,2025-08-21,Europe,France,iPhone 16 Pro Max,iPhone,8,1199,650,0.1,Online Store,New Customer,No,8632.8,5200,3432.8
+APL100099,2025-08-21,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.1,Online Store,New Customer,No,3596.4,2160,1436.4
+APL101068,2025-08-22,Europe,Germany,Apple Watch Series 10,Wearables,5,399,210,0.1,Retail Store,New Customer,No,1795.5,1050,745.5
+APL100616,2025-08-22,Europe,United Kingdom,Apple Watch Series 10,Wearables,5,399,210,0.0,Online Store,Returning Customer,No,1995.0,1050,945.0
+APL100600,2025-08-23,North America,United States,MacBook Air M3,Mac,7,1099,690,0.1,Online Store,Business,No,6923.7,4830,2093.7
+APL100569,2025-08-23,Asia Pacific,India,AirPods 4,Accessories,4,129,62,0.05,Retail Store,Returning Customer,Yes,490.2,248,242.2
+APL100026,2025-08-24,Greater China,China,iPhone 16,iPhone,8,799,430,0.1,Online Store,New Customer,No,5752.8,3440,2312.8
+APL100934,2025-08-25,North America,Canada,iPhone 16,iPhone,3,799,430,0.1,Authorized Reseller,Business,No,2157.3,1290,867.3
+APL101130,2025-08-25,Europe,United Kingdom,AirPods Pro 2,Accessories,8,249,120,0.05,Authorized Reseller,New Customer,No,1892.4,960,932.4
+APL100984,2025-08-25,North America,Canada,iPhone 16 Pro,iPhone,7,999,540,0.0,Online Store,Business,Yes,6993.0,3780,3213.0
+APL100771,2025-08-26,North America,United States,AirPods Pro 2,Accessories,2,249,120,0.2,Online Store,New Customer,No,398.4,240,158.4
+APL100244,2025-08-26,North America,United States,iPhone 16 Pro Max,iPhone,8,1199,650,0.0,Retail Store,Business,No,9592.0,5200,4392.0
+APL100824,2025-08-26,Asia Pacific,Japan,iPhone 16,iPhone,4,799,430,0.0,Online Store,Returning Customer,No,3196.0,1720,1476.0
+APL101205,2025-08-26,Greater China,China,Apple Watch Series 10,Wearables,6,399,210,0.1,Authorized Reseller,Returning Customer,No,2154.6,1260,894.6
+APL101221,2025-08-26,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.05,Retail Store,Returning Customer,No,2847.15,1620,1227.15
+APL101089,2025-08-26,Asia Pacific,Singapore,iPhone 16,iPhone,4,799,430,0.0,Retail Store,Returning Customer,No,3196.0,1720,1476.0
+APL101255,2025-08-26,North America,United States,AirPods 4,Accessories,1,129,62,0.1,Retail Store,Returning Customer,No,116.1,62,54.1
+APL100502,2025-08-26,North America,United States,iPad Air,iPad,2,599,350,0.05,Retail Store,Returning Customer,Yes,1138.1,700,438.1
+APL100652,2025-08-27,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,Business,No,3996.0,2160,1836.0
+APL100003,2025-08-27,North America,Canada,iPhone 16 Pro,iPhone,6,999,540,0.0,Retail Store,Returning Customer,No,5994.0,3240,2754.0
+APL100986,2025-08-27,Asia Pacific,India,iPhone 16,iPhone,6,799,430,0.0,Online Store,New Customer,No,4794.0,2580,2214.0
+APL100123,2025-08-27,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,8,1199,650,0.0,Online Store,New Customer,No,9592.0,5200,4392.0
+APL101398,2025-08-27,Greater China,Hong Kong,Apple Watch Series 10,Wearables,7,399,210,0.0,Online Store,Returning Customer,No,2793.0,1470,1323.0
+APL101224,2025-08-27,Europe,Germany,iPhone 16,iPhone,5,799,430,0.05,Online Store,New Customer,No,3795.25,2150,1645.25
+APL101438,2025-08-27,Europe,Germany,iPhone 16 Pro,iPhone,3,999,540,0.15,Online Store,Business,No,2547.45,1620,927.45
+APL100842,2025-08-28,North America,Canada,iPad Pro,iPad,4,999,590,0.0,Authorized Reseller,Returning Customer,No,3996.0,2360,1636.0
+APL101277,2025-08-28,Asia Pacific,Japan,MacBook Air M3,Mac,7,1099,690,0.0,Online Store,Returning Customer,No,7693.0,4830,2863.0
+APL100730,2025-08-29,Europe,United Kingdom,Apple Watch Series 10,Wearables,6,399,210,0.1,Authorized Reseller,Returning Customer,No,2154.6,1260,894.6
+APL100316,2025-08-29,Greater China,China,iPhone 16,iPhone,1,799,430,0.0,Authorized Reseller,New Customer,No,799.0,430,369.0
+APL100446,2025-08-30,North America,Canada,iPhone 16 Pro Max,iPhone,3,1199,650,0.0,Authorized Reseller,Returning Customer,No,3597.0,1950,1647.0
+APL100156,2025-08-30,Asia Pacific,India,iPhone 16 Pro Max,iPhone,1,1199,650,0.1,Authorized Reseller,Returning Customer,No,1079.1,650,429.1
+APL100372,2025-08-30,North America,Canada,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL100255,2025-08-30,Asia Pacific,India,iPhone 16,iPhone,7,799,430,0.15,Authorized Reseller,Returning Customer,No,4754.05,3010,1744.05
+APL100819,2025-08-31,Europe,France,Apple Watch Series 10,Wearables,4,399,210,0.0,Authorized Reseller,Returning Customer,No,1596.0,840,756.0
+APL100822,2025-08-31,Europe,France,iPad Pro,iPad,1,999,590,0.0,Authorized Reseller,New Customer,No,999.0,590,409.0
+APL100162,2025-08-31,Greater China,Hong Kong,Apple TV 4K,Accessories,6,129,75,0.1,Retail Store,Returning Customer,No,696.6,450,246.6
+APL100479,2025-08-31,Greater China,Hong Kong,AirPods Pro 2,Accessories,3,249,120,0.15,Online Store,New Customer,No,634.95,360,274.95
+APL100237,2025-08-31,North America,United States,AirPods Pro 2,Accessories,5,249,120,0.15,Retail Store,Business,No,1058.25,600,458.25
+APL100108,2025-08-31,Greater China,China,iPad Pro,iPad,6,999,590,0.05,Online Store,New Customer,No,5694.3,3540,2154.3
+APL100311,2025-09-01,Greater China,China,AirPods Pro 2,Accessories,7,249,120,0.15,Online Store,New Customer,No,1481.55,840,641.55
+APL100122,2025-09-01,North America,Canada,iPhone 16 Pro Max,iPhone,8,1199,650,0.2,Retail Store,Returning Customer,No,7673.6,5200,2473.6
+APL101049,2025-09-01,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,3,1199,650,0.0,Online Store,Returning Customer,No,3597.0,1950,1647.0
+APL101132,2025-09-02,Asia Pacific,Australia,iPad Pro,iPad,5,999,590,0.15,Online Store,Returning Customer,No,4245.75,2950,1295.75
+APL100641,2025-09-02,Greater China,China,iPhone 16 Pro,iPhone,3,999,540,0.2,Online Store,Returning Customer,No,2397.6,1620,777.6
+APL100736,2025-09-02,North America,Canada,Apple TV 4K,Accessories,2,129,75,0.05,Retail Store,Returning Customer,No,245.1,150,95.1
+APL100080,2025-09-02,North America,United States,iPhone 16 Pro,iPhone,3,999,540,0.0,Retail Store,Returning Customer,No,2997.0,1620,1377.0
+APL100859,2025-09-02,Europe,United Kingdom,Apple Watch Series 10,Wearables,3,399,210,0.05,Online Store,Returning Customer,No,1137.15,630,507.15
+APL100283,2025-09-02,Europe,Germany,iPhone 16 Pro,iPhone,1,999,540,0.05,Online Store,New Customer,No,949.05,540,409.05
+APL101306,2025-09-03,Europe,United Kingdom,iPhone 16,iPhone,4,799,430,0.05,Retail Store,New Customer,No,3036.2,1720,1316.2
+APL101427,2025-09-03,Europe,France,iPhone 16 Pro,iPhone,7,999,540,0.05,Retail Store,Returning Customer,No,6643.35,3780,2863.35
+APL100312,2025-09-03,Asia Pacific,India,AirPods Pro 2,Accessories,7,249,120,0.05,Online Store,New Customer,No,1655.85,840,815.85
+APL101329,2025-09-04,North America,United States,AirPods 4,Accessories,5,129,62,0.2,Authorized Reseller,New Customer,No,516.0,310,206.0
+APL101424,2025-09-04,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.05,Retail Store,Returning Customer,No,1898.1,1080,818.1
+APL101274,2025-09-04,North America,United States,AirPods 4,Accessories,1,129,62,0.0,Online Store,Returning Customer,No,129.0,62,67.0
+APL101071,2025-09-04,Greater China,Hong Kong,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,Returning Customer,No,2198.0,1380,818.0
+APL100416,2025-09-05,Greater China,China,iPhone 16 Pro,iPhone,4,999,540,0.1,Online Store,Returning Customer,No,3596.4,2160,1436.4
+APL100049,2025-09-05,Asia Pacific,Australia,AirPods Pro 2,Accessories,4,249,120,0.0,Retail Store,New Customer,No,996.0,480,516.0
+APL100257,2025-09-05,Greater China,Hong Kong,iPhone 16,iPhone,4,799,430,0.0,Authorized Reseller,Returning Customer,No,3196.0,1720,1476.0
+APL101298,2025-09-05,Europe,Germany,iPad Air,iPad,8,599,350,0.05,Authorized Reseller,Returning Customer,No,4552.4,2800,1752.4
+APL101327,2025-09-05,Greater China,China,iPhone 16,iPhone,7,799,430,0.05,Online Store,New Customer,No,5313.35,3010,2303.35
+APL100711,2025-09-05,Asia Pacific,India,AirPods 4,Accessories,2,129,62,0.0,Retail Store,New Customer,Yes,258.0,124,134.0
+APL100827,2025-09-06,Asia Pacific,Australia,iPhone 16 Pro,iPhone,8,999,540,0.1,Authorized Reseller,Returning Customer,No,7192.8,4320,2872.8
+APL100550,2025-09-06,Europe,France,AirPods 4,Accessories,1,129,62,0.05,Retail Store,Returning Customer,Yes,122.55,62,60.55
+APL100098,2025-09-07,Asia Pacific,India,MacBook Air M3,Mac,6,1099,690,0.1,Online Store,New Customer,No,5934.6,4140,1794.6
+APL100060,2025-09-07,Greater China,Hong Kong,iPhone 16 Pro,iPhone,5,999,540,0.0,Retail Store,Business,No,4995.0,2700,2295.0
+APL100813,2025-09-07,Greater China,China,iPad Air,iPad,3,599,350,0.0,Online Store,Returning Customer,No,1797.0,1050,747.0
+APL100191,2025-09-07,North America,United States,iPhone 16 Pro,iPhone,2,999,540,0.0,Retail Store,Returning Customer,No,1998.0,1080,918.0
+APL100075,2025-09-08,Asia Pacific,Australia,AirPods 4,Accessories,4,129,62,0.0,Retail Store,Business,No,516.0,248,268.0
+APL100788,2025-09-08,Asia Pacific,Singapore,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,Returning Customer,No,2397.0,1290,1107.0
+APL100615,2025-09-08,Europe,United Kingdom,iPad Air,iPad,6,599,350,0.1,Online Store,New Customer,No,3234.6,2100,1134.6
+APL100636,2025-09-08,North America,United States,iPhone 16,iPhone,5,799,430,0.0,Retail Store,New Customer,No,3995.0,2150,1845.0
+APL101062,2025-09-08,Europe,United Kingdom,Apple Watch Series 10,Wearables,1,399,210,0.15,Retail Store,Returning Customer,No,339.15,210,129.15
+APL100587,2025-09-09,North America,Canada,MacBook Air M3,Mac,8,1099,690,0.15,Retail Store,Returning Customer,No,7473.2,5520,1953.2
+APL101149,2025-09-09,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.05,Authorized Reseller,Returning Customer,No,5220.25,3450,1770.25
+APL100941,2025-09-10,Asia Pacific,Australia,iPhone 16,iPhone,5,799,430,0.15,Online Store,Returning Customer,No,3395.75,2150,1245.75
+APL101183,2025-09-10,Asia Pacific,Japan,Apple Watch Series 10,Wearables,1,399,210,0.0,Online Store,Returning Customer,No,399.0,210,189.0
+APL100666,2025-09-11,Asia Pacific,India,MacBook Air M3,Mac,6,1099,690,0.05,Authorized Reseller,New Customer,Yes,6264.3,4140,2124.3
+APL100422,2025-09-11,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,7,1199,650,0.15,Retail Store,New Customer,No,7134.05,4550,2584.05
+APL101472,2025-09-12,Europe,United Kingdom,iPhone 16 Pro,iPhone,6,999,540,0.05,Retail Store,Business,No,5694.3,3240,2454.3
+APL100175,2025-09-12,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.15,Online Store,New Customer,No,1356.6,840,516.6
+APL100008,2025-09-12,Greater China,Hong Kong,iPhone 16,iPhone,4,799,430,0.05,Authorized Reseller,New Customer,No,3036.2,1720,1316.2
+APL100875,2025-09-12,Europe,France,Apple TV 4K,Accessories,8,129,75,0.0,Online Store,Business,No,1032.0,600,432.0
+APL100866,2025-09-12,North America,United States,iPhone 16 Pro Max,iPhone,7,1199,650,0.1,Authorized Reseller,Returning Customer,No,7553.7,4550,3003.7
+APL100184,2025-09-12,Asia Pacific,India,iPhone 16 Pro,iPhone,4,999,540,0.05,Retail Store,Returning Customer,No,3796.2,2160,1636.2
+APL100086,2025-09-13,Europe,Germany,iPhone 16 Pro Max,iPhone,8,1199,650,0.1,Online Store,Returning Customer,No,8632.8,5200,3432.8
+APL100043,2025-09-13,North America,Canada,Apple Watch Ultra 2,Wearables,5,799,430,0.15,Retail Store,Returning Customer,No,3395.75,2150,1245.75
+APL100204,2025-09-13,North America,Canada,iPad Pro,iPad,8,999,590,0.0,Retail Store,Business,No,7992.0,4720,3272.0
+APL100932,2025-09-13,Asia Pacific,India,iPad Air,iPad,1,599,350,0.05,Retail Store,New Customer,No,569.05,350,219.05
+APL101303,2025-09-13,Europe,Germany,Apple TV 4K,Accessories,2,129,75,0.15,Authorized Reseller,Returning Customer,No,219.3,150,69.3
+APL101348,2025-09-13,Europe,France,AirPods 4,Accessories,1,129,62,0.0,Retail Store,New Customer,No,129.0,62,67.0
+APL100982,2025-09-14,North America,United States,MacBook Air M3,Mac,1,1099,690,0.05,Online Store,Returning Customer,No,1044.05,690,354.05
+APL101194,2025-09-14,North America,United States,AirPods 4,Accessories,6,129,62,0.1,Retail Store,New Customer,No,696.6,372,324.6
+APL100223,2025-09-14,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.15,Online Store,Returning Customer,Yes,1356.6,840,516.6
+APL100110,2025-09-15,Europe,Germany,AirPods Pro 2,Accessories,3,249,120,0.1,Online Store,New Customer,No,672.3,360,312.3
+APL101041,2025-09-15,Asia Pacific,Japan,MacBook Air M3,Mac,5,1099,690,0.1,Retail Store,Returning Customer,No,4945.5,3450,1495.5
+APL101064,2025-09-15,North America,United States,iPad Air,iPad,7,599,350,0.0,Online Store,Returning Customer,No,4193.0,2450,1743.0
+APL100541,2025-09-16,Europe,Germany,AirPods Pro 2,Accessories,1,249,120,0.1,Online Store,Business,No,224.1,120,104.1
+APL101045,2025-09-16,Greater China,China,MacBook Pro 14,Mac,5,1999,1280,0.0,Retail Store,New Customer,No,9995.0,6400,3595.0
+APL100906,2025-09-16,Europe,Germany,iPad Pro,iPad,2,999,590,0.0,Retail Store,Business,No,1998.0,1180,818.0
+APL101077,2025-09-17,Europe,Germany,iPad Pro,iPad,5,999,590,0.15,Retail Store,Returning Customer,No,4245.75,2950,1295.75
+APL100892,2025-09-17,North America,United States,iPad Pro,iPad,7,999,590,0.0,Authorized Reseller,Business,No,6993.0,4130,2863.0
+APL101317,2025-09-17,Europe,Germany,AirPods Pro 2,Accessories,3,249,120,0.05,Online Store,New Customer,No,709.65,360,349.65
+APL101197,2025-09-18,North America,United States,iPhone 16,iPhone,5,799,430,0.1,Authorized Reseller,Returning Customer,Yes,3595.5,2150,1445.5
+APL101276,2025-09-18,Europe,France,iPhone 16,iPhone,1,799,430,0.2,Retail Store,Returning Customer,No,639.2,430,209.2
+APL100015,2025-09-19,Greater China,Hong Kong,iPhone 16 Pro,iPhone,7,999,540,0.05,Online Store,Returning Customer,No,6643.35,3780,2863.35
+APL100430,2025-09-19,North America,United States,AirPods 4,Accessories,5,129,62,0.05,Online Store,Returning Customer,No,612.75,310,302.75
+APL100177,2025-09-19,North America,Canada,AirPods 4,Accessories,1,129,62,0.2,Online Store,Returning Customer,No,103.2,62,41.2
+APL101332,2025-09-19,North America,United States,AirPods Pro 2,Accessories,6,249,120,0.1,Retail Store,New Customer,No,1344.6,720,624.6
+APL100774,2025-09-19,Asia Pacific,Japan,AirPods 4,Accessories,1,129,62,0.15,Online Store,Returning Customer,No,109.65,62,47.65
+APL100212,2025-09-19,Europe,France,Apple Watch Series 10,Wearables,3,399,210,0.0,Online Store,Returning Customer,No,1197.0,630,567.0
+APL100395,2025-09-20,Europe,Germany,Apple Watch Series 10,Wearables,2,399,210,0.1,Authorized Reseller,New Customer,No,718.2,420,298.2
+APL100236,2025-09-20,Greater China,China,iPhone 16,iPhone,5,799,430,0.15,Retail Store,Returning Customer,No,3395.75,2150,1245.75
+APL100225,2025-09-21,North America,United States,iPhone 16,iPhone,1,799,430,0.1,Retail Store,New Customer,No,719.1,430,289.1
+APL101119,2025-09-21,Europe,France,iPhone 16 Pro Max,iPhone,5,1199,650,0.05,Retail Store,Returning Customer,No,5695.25,3250,2445.25
+APL101208,2025-09-21,North America,United States,iPhone 16,iPhone,5,799,430,0.1,Online Store,New Customer,No,3595.5,2150,1445.5
+APL100793,2025-09-21,Europe,Germany,iPhone 16,iPhone,1,799,430,0.1,Retail Store,New Customer,No,719.1,430,289.1
+APL100727,2025-09-21,Europe,United Kingdom,Apple TV 4K,Accessories,8,129,75,0.1,Retail Store,New Customer,No,928.8,600,328.8
+APL100697,2025-09-21,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,4,1199,650,0.0,Retail Store,New Customer,No,4796.0,2600,2196.0
+APL100174,2025-09-21,Europe,France,Apple TV 4K,Accessories,5,129,75,0.0,Retail Store,Business,No,645.0,375,270.0
+APL100681,2025-09-22,Greater China,Hong Kong,Apple Watch Series 10,Wearables,1,399,210,0.2,Authorized Reseller,Returning Customer,No,319.2,210,109.2
+APL100676,2025-09-22,Europe,United Kingdom,AirPods 4,Accessories,1,129,62,0.0,Online Store,Returning Customer,No,129.0,62,67.0
+APL101137,2025-09-22,North America,United States,MacBook Pro 14,Mac,4,1999,1280,0.0,Online Store,Business,No,7996.0,5120,2876.0
+APL100461,2025-09-22,Asia Pacific,Japan,MacBook Air M3,Mac,2,1099,690,0.1,Retail Store,Returning Customer,No,1978.2,1380,598.2
+APL100713,2025-09-23,North America,United States,Apple TV 4K,Accessories,5,129,75,0.05,Online Store,Returning Customer,No,612.75,375,237.75
+APL100318,2025-09-23,Asia Pacific,Japan,iPhone 16,iPhone,5,799,430,0.0,Authorized Reseller,Returning Customer,Yes,3995.0,2150,1845.0
+APL101033,2025-09-24,North America,Canada,iPad Pro,iPad,7,999,590,0.05,Retail Store,Returning Customer,No,6643.35,4130,2513.35
+APL100731,2025-09-24,Europe,United Kingdom,AirPods Pro 2,Accessories,8,249,120,0.05,Retail Store,Returning Customer,Yes,1892.4,960,932.4
+APL100737,2025-09-24,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,New Customer,No,1998.0,1080,918.0
+APL100317,2025-09-24,Europe,France,Apple Watch Series 10,Wearables,8,399,210,0.1,Retail Store,Business,No,2872.8,1680,1192.8
+APL100760,2025-09-24,Asia Pacific,India,iPhone 16,iPhone,3,799,430,0.15,Retail Store,New Customer,No,2037.45,1290,747.45
+APL101232,2025-09-25,Europe,United Kingdom,iPhone 16,iPhone,8,799,430,0.05,Authorized Reseller,New Customer,No,6072.4,3440,2632.4
+APL101218,2025-09-25,Asia Pacific,Australia,iPhone 16,iPhone,5,799,430,0.1,Authorized Reseller,Returning Customer,No,3595.5,2150,1445.5
+APL101009,2025-09-25,Greater China,Hong Kong,iPhone 16,iPhone,8,799,430,0.05,Online Store,New Customer,No,6072.4,3440,2632.4
+APL100557,2025-09-26,Europe,France,MacBook Pro 14,Mac,7,1999,1280,0.1,Online Store,New Customer,No,12593.7,8960,3633.7
+APL101349,2025-09-26,North America,Canada,MacBook Pro 14,Mac,6,1999,1280,0.0,Retail Store,Returning Customer,No,11994.0,7680,4314.0
+APL100886,2025-09-26,Europe,France,iPhone 16,iPhone,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL100631,2025-09-26,Europe,United Kingdom,iPhone 16,iPhone,1,799,430,0.0,Online Store,Returning Customer,No,799.0,430,369.0
+APL101002,2025-09-26,North America,United States,iPhone 16 Pro Max,iPhone,2,1199,650,0.0,Online Store,New Customer,No,2398.0,1300,1098.0
+APL100662,2025-09-26,Greater China,China,AirPods Pro 2,Accessories,5,249,120,0.0,Retail Store,Returning Customer,No,1245.0,600,645.0
+APL100377,2025-09-26,Europe,Germany,iPhone 16,iPhone,4,799,430,0.1,Online Store,New Customer,No,2876.4,1720,1156.4
+APL100013,2025-09-26,North America,United States,Apple Watch Ultra 2,Wearables,7,799,430,0.0,Authorized Reseller,Returning Customer,No,5593.0,3010,2583.0
+APL100215,2025-09-26,Greater China,China,iPhone 16,iPhone,8,799,430,0.0,Online Store,Returning Customer,No,6392.0,3440,2952.0
+APL101449,2025-09-27,North America,Canada,iPad Air,iPad,4,599,350,0.1,Online Store,New Customer,No,2156.4,1400,756.4
+APL100603,2025-09-27,North America,United States,MacBook Pro 14,Mac,2,1999,1280,0.0,Authorized Reseller,New Customer,No,3998.0,2560,1438.0
+APL100739,2025-09-27,Greater China,Hong Kong,AirPods 4,Accessories,8,129,62,0.2,Online Store,New Customer,Yes,825.6,496,329.6
+APL101282,2025-09-27,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,5,1199,650,0.2,Online Store,Returning Customer,No,4796.0,3250,1546.0
+APL100757,2025-09-27,Asia Pacific,India,iPhone 16 Pro,iPhone,3,999,540,0.1,Authorized Reseller,New Customer,No,2697.3,1620,1077.3
+APL100432,2025-09-27,North America,Canada,iPad Air,iPad,2,599,350,0.05,Online Store,Returning Customer,No,1138.1,700,438.1
+APL100471,2025-09-27,North America,Canada,MacBook Air M3,Mac,4,1099,690,0.1,Online Store,Returning Customer,No,3956.4,2760,1196.4
+APL100805,2025-09-27,North America,United States,iPhone 16,iPhone,8,799,430,0.0,Retail Store,Returning Customer,No,6392.0,3440,2952.0
+APL101281,2025-09-28,North America,United States,iPhone 16,iPhone,6,799,430,0.0,Retail Store,Returning Customer,No,4794.0,2580,2214.0
+APL101394,2025-09-28,Asia Pacific,Japan,iPad Pro,iPad,4,999,590,0.0,Online Store,New Customer,No,3996.0,2360,1636.0
+APL100062,2025-09-29,North America,United States,MacBook Air M3,Mac,7,1099,690,0.0,Online Store,New Customer,No,7693.0,4830,2863.0
+APL101139,2025-09-29,Greater China,China,Apple Watch Series 10,Wearables,2,399,210,0.2,Retail Store,New Customer,No,638.4,420,218.4
+APL100059,2025-09-29,Europe,France,iPhone 16 Pro,iPhone,8,999,540,0.0,Online Store,New Customer,No,7992.0,4320,3672.0
+APL100878,2025-09-29,North America,United States,AirPods Pro 2,Accessories,6,249,120,0.0,Authorized Reseller,Returning Customer,No,1494.0,720,774.0
+APL101036,2025-09-29,Asia Pacific,Australia,MacBook Air M3,Mac,4,1099,690,0.05,Authorized Reseller,New Customer,No,4176.2,2760,1416.2
+APL100378,2025-09-30,Asia Pacific,Japan,AirPods Pro 2,Accessories,7,249,120,0.1,Retail Store,Business,No,1568.7,840,728.7
+APL100391,2025-09-30,North America,Canada,iPhone 16,iPhone,4,799,430,0.05,Online Store,New Customer,No,3036.2,1720,1316.2
+APL100512,2025-09-30,Europe,United Kingdom,Apple Watch Series 10,Wearables,5,399,210,0.15,Authorized Reseller,New Customer,Yes,1695.75,1050,645.75
+APL100463,2025-10-01,Europe,France,iPhone 16,iPhone,4,799,430,0.2,Retail Store,Returning Customer,No,2556.8,1720,836.8
+APL101234,2025-10-01,North America,United States,Apple Watch Ultra 2,Wearables,5,799,430,0.1,Authorized Reseller,Returning Customer,No,3595.5,2150,1445.5
+APL100895,2025-10-01,North America,Canada,AirPods Pro 2,Accessories,4,249,120,0.1,Retail Store,New Customer,No,896.4,480,416.4
+APL100360,2025-10-01,North America,Canada,iPad Pro,iPad,7,999,590,0.1,Online Store,New Customer,No,6293.7,4130,2163.7
+APL100493,2025-10-02,Europe,France,AirPods 4,Accessories,5,129,62,0.1,Retail Store,New Customer,No,580.5,310,270.5
+APL101065,2025-10-02,Asia Pacific,India,iPhone 16,iPhone,1,799,430,0.1,Retail Store,New Customer,No,719.1,430,289.1
+APL101378,2025-10-02,North America,United States,iPhone 16 Pro,iPhone,8,999,540,0.05,Retail Store,New Customer,No,7592.4,4320,3272.4
+APL101098,2025-10-03,Asia Pacific,Australia,iPad Pro,iPad,2,999,590,0.1,Online Store,Returning Customer,No,1798.2,1180,618.2
+APL100247,2025-10-04,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,8,1199,650,0.2,Retail Store,New Customer,No,7673.6,5200,2473.6
+APL100234,2025-10-04,Europe,United Kingdom,iPhone 16,iPhone,2,799,430,0.05,Retail Store,Returning Customer,No,1518.1,860,658.1
+APL101073,2025-10-04,Europe,United Kingdom,MacBook Air M3,Mac,3,1099,690,0.15,Online Store,New Customer,No,2802.45,2070,732.45
+APL100042,2025-10-04,Europe,Germany,AirPods Pro 2,Accessories,1,249,120,0.05,Online Store,Business,No,236.55,120,116.55
+APL101204,2025-10-05,Greater China,China,iPad Air,iPad,3,599,350,0.0,Online Store,Returning Customer,No,1797.0,1050,747.0
+APL100014,2025-10-05,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.15,Retail Store,Business,No,1356.6,840,516.6
+APL101301,2025-10-05,Greater China,China,MacBook Air M3,Mac,1,1099,690,0.15,Online Store,Business,No,934.15,690,244.15
+APL100051,2025-10-05,Asia Pacific,India,AirPods Pro 2,Accessories,1,249,120,0.05,Online Store,Returning Customer,No,236.55,120,116.55
+APL100742,2025-10-06,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,4,999,540,0.1,Authorized Reseller,New Customer,No,3596.4,2160,1436.4
+APL100714,2025-10-06,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.0,Authorized Reseller,Returning Customer,No,1596.0,840,756.0
+APL100207,2025-10-06,Asia Pacific,Japan,iPhone 16,iPhone,3,799,430,0.0,Online Store,Business,No,2397.0,1290,1107.0
+APL101134,2025-10-06,Asia Pacific,Japan,MacBook Pro 14,Mac,5,1999,1280,0.1,Retail Store,Business,No,8995.5,6400,2595.5
+APL101275,2025-10-06,Europe,Germany,iPhone 16 Pro,iPhone,2,999,540,0.0,Online Store,New Customer,No,1998.0,1080,918.0
+APL100128,2025-10-07,North America,United States,iPhone 16,iPhone,7,799,430,0.1,Online Store,Returning Customer,No,5033.7,3010,2023.7
+APL100489,2025-10-07,North America,Canada,iPhone 16 Pro,iPhone,5,999,540,0.15,Retail Store,Returning Customer,No,4245.75,2700,1545.75
+APL100423,2025-10-07,North America,Canada,iPad Pro,iPad,4,999,590,0.05,Retail Store,Business,No,3796.2,2360,1436.2
+APL100657,2025-10-07,Greater China,Hong Kong,iPhone 16,iPhone,7,799,430,0.1,Authorized Reseller,Returning Customer,No,5033.7,3010,2023.7
+APL100089,2025-10-08,Europe,Germany,iPad Air,iPad,2,599,350,0.15,Authorized Reseller,Returning Customer,No,1018.3,700,318.3
+APL101148,2025-10-08,North America,Canada,Apple Watch Series 10,Wearables,5,399,210,0.0,Online Store,Business,No,1995.0,1050,945.0
+APL100320,2025-10-08,Europe,France,iPhone 16 Pro Max,iPhone,2,1199,650,0.15,Retail Store,Returning Customer,No,2038.3,1300,738.3
+APL100911,2025-10-09,North America,United States,MacBook Pro 14,Mac,8,1999,1280,0.1,Online Store,New Customer,No,14392.8,10240,4152.8
+APL100370,2025-10-09,Greater China,Hong Kong,MacBook Air M3,Mac,8,1099,690,0.0,Retail Store,Returning Customer,No,8792.0,5520,3272.0
+APL100645,2025-10-09,Asia Pacific,Australia,iPhone 16,iPhone,4,799,430,0.0,Authorized Reseller,New Customer,No,3196.0,1720,1476.0
+APL101058,2025-10-09,Europe,United Kingdom,AirPods Pro 2,Accessories,5,249,120,0.15,Online Store,Business,No,1058.25,600,458.25
+APL101061,2025-10-09,North America,United States,Apple TV 4K,Accessories,1,129,75,0.0,Online Store,New Customer,No,129.0,75,54.0
+APL100173,2025-10-09,Asia Pacific,India,Apple Watch Series 10,Wearables,1,399,210,0.1,Online Store,Returning Customer,No,359.1,210,149.1
+APL100864,2025-10-09,Europe,France,iPhone 16 Pro Max,iPhone,6,1199,650,0.2,Online Store,Returning Customer,No,5755.2,3900,1855.2
+APL101339,2025-10-10,Asia Pacific,Japan,MacBook Pro 14,Mac,8,1999,1280,0.15,Retail Store,Returning Customer,No,13593.2,10240,3353.2
+APL100002,2025-10-10,North America,Canada,iPad Air,iPad,1,599,350,0.0,Online Store,New Customer,No,599.0,350,249.0
+APL100734,2025-10-10,North America,United States,iPad Air,iPad,3,599,350,0.0,Retail Store,Returning Customer,No,1797.0,1050,747.0
+APL101278,2025-10-10,Europe,United Kingdom,AirPods 4,Accessories,2,129,62,0.0,Retail Store,New Customer,No,258.0,124,134.0
+APL101469,2025-10-11,Greater China,China,Apple TV 4K,Accessories,7,129,75,0.1,Online Store,Returning Customer,No,812.7,525,287.7
+APL100836,2025-10-11,Greater China,China,MacBook Air M3,Mac,6,1099,690,0.1,Online Store,New Customer,No,5934.6,4140,1794.6
+APL101242,2025-10-11,Asia Pacific,Australia,AirPods 4,Accessories,5,129,62,0.1,Authorized Reseller,Business,No,580.5,310,270.5
+APL100815,2025-10-11,Asia Pacific,Japan,MacBook Air M3,Mac,5,1099,690,0.0,Online Store,New Customer,No,5495.0,3450,2045.0
+APL100402,2025-10-11,Greater China,Hong Kong,AirPods 4,Accessories,8,129,62,0.05,Retail Store,Business,No,980.4,496,484.4
+APL101498,2025-10-12,Asia Pacific,Singapore,MacBook Pro 14,Mac,1,1999,1280,0.05,Online Store,Business,No,1899.05,1280,619.05
+APL100598,2025-10-12,Europe,United Kingdom,AirPods Pro 2,Accessories,7,249,120,0.0,Retail Store,Returning Customer,No,1743.0,840,903.0
+APL100050,2025-10-12,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,6,999,540,0.0,Online Store,New Customer,No,5994.0,3240,2754.0
+APL101441,2025-10-12,North America,United States,iPhone 16,iPhone,4,799,430,0.05,Retail Store,Returning Customer,No,3036.2,1720,1316.2
+APL100112,2025-10-12,Asia Pacific,Japan,iPhone 16 Pro,iPhone,6,999,540,0.0,Authorized Reseller,Business,No,5994.0,3240,2754.0
+APL100766,2025-10-12,North America,Canada,AirPods 4,Accessories,5,129,62,0.0,Retail Store,Returning Customer,No,645.0,310,335.0
+APL101313,2025-10-12,Europe,United Kingdom,iPhone 16 Pro,iPhone,4,999,540,0.0,Retail Store,New Customer,No,3996.0,2160,1836.0
+APL100107,2025-10-12,Asia Pacific,India,iPhone 16 Pro Max,iPhone,4,1199,650,0.05,Online Store,Returning Customer,No,4556.2,2600,1956.2
+APL100210,2025-10-12,Europe,Germany,iPhone 16,iPhone,6,799,430,0.0,Authorized Reseller,Returning Customer,No,4794.0,2580,2214.0
+APL100602,2025-10-12,Asia Pacific,Australia,iPhone 16,iPhone,4,799,430,0.15,Online Store,New Customer,No,2716.6,1720,996.6
+APL100025,2025-10-13,North America,Canada,iPhone 16 Pro Max,iPhone,7,1199,650,0.05,Retail Store,New Customer,No,7973.35,4550,3423.35
+APL101212,2025-10-13,Europe,France,iPhone 16 Pro Max,iPhone,4,1199,650,0.1,Online Store,New Customer,No,4316.4,2600,1716.4
+APL100278,2025-10-13,Europe,France,MacBook Pro 14,Mac,2,1999,1280,0.0,Online Store,Returning Customer,No,3998.0,2560,1438.0
+APL100806,2025-10-13,Asia Pacific,Singapore,iPhone 16,iPhone,2,799,430,0.0,Authorized Reseller,Business,No,1598.0,860,738.0
+APL100690,2025-10-13,Greater China,China,MacBook Air M3,Mac,4,1099,690,0.15,Authorized Reseller,Business,No,3736.6,2760,976.6
+APL100476,2025-10-14,Greater China,Hong Kong,MacBook Air M3,Mac,1,1099,690,0.15,Online Store,Business,No,934.15,690,244.15
+APL100725,2025-10-14,Europe,Germany,AirPods 4,Accessories,3,129,62,0.2,Online Store,New Customer,No,309.6,186,123.6
+APL101416,2025-10-14,North America,United States,Apple Watch Ultra 2,Wearables,8,799,430,0.1,Retail Store,Returning Customer,No,5752.8,3440,2312.8
+APL100613,2025-10-14,Asia Pacific,Singapore,iPad Air,iPad,1,599,350,0.1,Authorized Reseller,Business,No,539.1,350,189.1
+APL100016,2025-10-14,North America,Canada,Apple Watch Series 10,Wearables,2,399,210,0.0,Retail Store,Business,No,798.0,420,378.0
+APL100955,2025-10-14,Europe,United Kingdom,iPhone 16,iPhone,5,799,430,0.0,Online Store,New Customer,No,3995.0,2150,1845.0
+APL100918,2025-10-14,North America,United States,iPad Air,iPad,3,599,350,0.05,Online Store,New Customer,No,1707.15,1050,657.15
+APL100160,2025-10-14,North America,United States,iPhone 16 Pro Max,iPhone,1,1199,650,0.1,Online Store,Returning Customer,No,1079.1,650,429.1
+APL101430,2025-10-15,Greater China,China,iPhone 16,iPhone,4,799,430,0.05,Online Store,Returning Customer,No,3036.2,1720,1316.2
+APL100249,2025-10-15,Greater China,Hong Kong,AirPods 4,Accessories,5,129,62,0.0,Authorized Reseller,Returning Customer,No,645.0,310,335.0
+APL100990,2025-10-15,Asia Pacific,Japan,Apple TV 4K,Accessories,5,129,75,0.05,Online Store,Business,No,612.75,375,237.75
+APL100213,2025-10-15,North America,Canada,AirPods 4,Accessories,8,129,62,0.0,Retail Store,Returning Customer,No,1032.0,496,536.0
+APL100106,2025-10-15,Europe,Germany,Apple Watch Series 10,Wearables,1,399,210,0.15,Online Store,Returning Customer,No,339.15,210,129.15
+APL101461,2025-10-16,Greater China,China,MacBook Air M3,Mac,8,1099,690,0.0,Online Store,Returning Customer,No,8792.0,5520,3272.0
+APL101133,2025-10-17,Europe,Germany,MacBook Air M3,Mac,8,1099,690,0.1,Online Store,Returning Customer,No,7912.8,5520,2392.8
+APL100559,2025-10-17,North America,United States,iPad Pro,iPad,7,999,590,0.0,Online Store,Business,No,6993.0,4130,2863.0
+APL101414,2025-10-17,Europe,United Kingdom,iPhone 16,iPhone,1,799,430,0.15,Online Store,Returning Customer,No,679.15,430,249.15
+APL101254,2025-10-17,Asia Pacific,Japan,MacBook Pro 14,Mac,4,1999,1280,0.15,Online Store,New Customer,Yes,6796.6,5120,1676.6
+APL100639,2025-10-17,Greater China,China,AirPods 4,Accessories,8,129,62,0.15,Online Store,Returning Customer,No,877.2,496,381.2
+APL100261,2025-10-17,Asia Pacific,Singapore,iPhone 16,iPhone,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL100745,2025-10-18,Europe,Germany,iPhone 16,iPhone,5,799,430,0.05,Authorized Reseller,Returning Customer,No,3795.25,2150,1645.25
+APL100135,2025-10-18,North America,United States,Apple Watch Series 10,Wearables,2,399,210,0.0,Authorized Reseller,New Customer,No,798.0,420,378.0
+APL100484,2025-10-18,Asia Pacific,Japan,iPad Air,iPad,2,599,350,0.15,Online Store,Returning Customer,No,1018.3,700,318.3
+APL100105,2025-10-18,North America,United States,iPad Pro,iPad,2,999,590,0.15,Online Store,Returning Customer,No,1698.3,1180,518.3
+APL100692,2025-10-18,North America,Canada,iPad Air,iPad,3,599,350,0.05,Authorized Reseller,New Customer,No,1707.15,1050,657.15
+APL100071,2025-10-18,North America,Canada,iPhone 16,iPhone,1,799,430,0.0,Retail Store,New Customer,No,799.0,430,369.0
+APL100716,2025-10-19,Asia Pacific,India,AirPods 4,Accessories,6,129,62,0.0,Online Store,New Customer,No,774.0,372,402.0
+APL101012,2025-10-19,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.0,Authorized Reseller,New Customer,No,3996.0,2160,1836.0
+APL100591,2025-10-20,North America,Canada,AirPods 4,Accessories,2,129,62,0.05,Retail Store,New Customer,No,245.1,124,121.1
+APL100852,2025-10-20,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.0,Authorized Reseller,Returning Customer,No,2997.0,1620,1377.0
+APL101284,2025-10-20,Europe,France,iPhone 16,iPhone,5,799,430,0.0,Online Store,Returning Customer,No,3995.0,2150,1845.0
+APL100686,2025-10-20,Greater China,Hong Kong,iPhone 16,iPhone,3,799,430,0.05,Online Store,Business,Yes,2277.15,1290,987.15
+APL101260,2025-10-20,Asia Pacific,India,iPhone 16 Pro,iPhone,8,999,540,0.05,Retail Store,New Customer,No,7592.4,4320,3272.4
+APL100596,2025-10-20,Europe,United Kingdom,Apple TV 4K,Accessories,4,129,75,0.15,Retail Store,Returning Customer,No,438.6,300,138.6
+APL101087,2025-10-20,North America,United States,MacBook Pro 14,Mac,5,1999,1280,0.05,Online Store,Returning Customer,No,9495.25,6400,3095.25
+APL100860,2025-10-20,Europe,Germany,iPhone 16,iPhone,3,799,430,0.1,Authorized Reseller,New Customer,No,2157.3,1290,867.3
+APL100428,2025-10-21,Europe,Germany,AirPods 4,Accessories,8,129,62,0.05,Authorized Reseller,Returning Customer,No,980.4,496,484.4
+APL100103,2025-10-21,Greater China,China,AirPods Pro 2,Accessories,4,249,120,0.1,Retail Store,Returning Customer,No,896.4,480,416.4
+APL100472,2025-10-21,North America,United States,MacBook Air M3,Mac,6,1099,690,0.0,Online Store,Returning Customer,No,6594.0,4140,2454.0
+APL101199,2025-10-21,North America,Canada,iPhone 16 Pro,iPhone,8,999,540,0.1,Online Store,New Customer,No,7192.8,4320,2872.8
+APL100092,2025-10-21,Asia Pacific,India,AirPods Pro 2,Accessories,3,249,120,0.0,Authorized Reseller,Returning Customer,No,747.0,360,387.0
+APL100551,2025-10-21,North America,United States,AirPods 4,Accessories,7,129,62,0.05,Retail Store,New Customer,No,857.85,434,423.85
+APL100654,2025-10-21,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.1,Retail Store,New Customer,No,1798.2,1080,718.2
+APL101334,2025-10-22,North America,United States,MacBook Air M3,Mac,3,1099,690,0.0,Retail Store,Returning Customer,No,3297.0,2070,1227.0
+APL100291,2025-10-22,North America,United States,iPhone 16 Pro Max,iPhone,5,1199,650,0.2,Retail Store,New Customer,No,4796.0,3250,1546.0
+APL101001,2025-10-23,Asia Pacific,Singapore,Apple Watch Series 10,Wearables,3,399,210,0.15,Authorized Reseller,New Customer,No,1017.45,630,387.45
+APL100227,2025-10-23,Europe,United Kingdom,Apple Watch Series 10,Wearables,6,399,210,0.0,Authorized Reseller,Returning Customer,No,2394.0,1260,1134.0
+APL100837,2025-10-23,North America,Canada,Apple Watch Series 10,Wearables,5,399,210,0.05,Online Store,New Customer,No,1895.25,1050,845.25
+APL101219,2025-10-23,Europe,United Kingdom,Apple TV 4K,Accessories,6,129,75,0.2,Online Store,Returning Customer,No,619.2,450,169.2
+APL100336,2025-10-23,Asia Pacific,Australia,iPhone 16 Pro Max,iPhone,3,1199,650,0.2,Retail Store,New Customer,No,2877.6,1950,927.6
+APL100885,2025-10-24,Greater China,China,Apple TV 4K,Accessories,2,129,75,0.0,Online Store,New Customer,No,258.0,150,108.0
+APL101426,2025-10-25,Europe,United Kingdom,MacBook Air M3,Mac,8,1099,690,0.0,Authorized Reseller,New Customer,No,8792.0,5520,3272.0
+APL100166,2025-10-25,Greater China,Hong Kong,Apple Watch Series 10,Wearables,7,399,210,0.05,Authorized Reseller,Returning Customer,No,2653.35,1470,1183.35
+APL100514,2025-10-26,Greater China,Hong Kong,Apple TV 4K,Accessories,4,129,75,0.15,Online Store,Returning Customer,No,438.6,300,138.6
+APL100741,2025-10-26,North America,United States,iPhone 16 Pro,iPhone,3,999,540,0.0,Authorized Reseller,Business,No,2997.0,1620,1377.0
+APL100849,2025-10-27,Asia Pacific,Japan,iPhone 16 Pro,iPhone,6,999,540,0.1,Online Store,Returning Customer,No,5394.6,3240,2154.6
+APL100867,2025-10-27,North America,United States,iPad Air,iPad,3,599,350,0.05,Online Store,New Customer,No,1707.15,1050,657.15
+APL100149,2025-10-27,North America,United States,AirPods 4,Accessories,4,129,62,0.1,Retail Store,Business,No,464.4,248,216.4
+APL101231,2025-10-27,Greater China,Hong Kong,Apple TV 4K,Accessories,1,129,75,0.1,Online Store,Business,No,116.1,75,41.1
+APL101025,2025-10-27,Asia Pacific,Australia,AirPods 4,Accessories,1,129,62,0.0,Retail Store,Returning Customer,No,129.0,62,67.0
+APL101264,2025-10-28,Europe,United Kingdom,AirPods 4,Accessories,2,129,62,0.1,Online Store,Returning Customer,No,232.2,124,108.2
+APL100028,2025-10-28,North America,United States,AirPods 4,Accessories,1,129,62,0.1,Retail Store,Returning Customer,No,116.1,62,54.1
+APL100794,2025-10-29,North America,Canada,iPhone 16,iPhone,2,799,430,0.2,Authorized Reseller,Returning Customer,No,1278.4,860,418.4
+APL100605,2025-10-29,Greater China,China,AirPods Pro 2,Accessories,4,249,120,0.0,Retail Store,Returning Customer,No,996.0,480,516.0
+APL100433,2025-10-29,North America,Canada,Apple TV 4K,Accessories,7,129,75,0.0,Retail Store,Returning Customer,No,903.0,525,378.0
+APL100524,2025-10-29,Europe,Germany,MacBook Air M3,Mac,5,1099,690,0.05,Online Store,Returning Customer,No,5220.25,3450,1770.25
+APL100302,2025-10-29,North America,Canada,iPhone 16 Pro Max,iPhone,7,1199,650,0.0,Online Store,Returning Customer,No,8393.0,4550,3843.0
+APL101040,2025-10-29,North America,Canada,AirPods 4,Accessories,4,129,62,0.15,Online Store,New Customer,No,438.6,248,190.6
+APL100482,2025-10-30,Europe,France,Apple Watch Series 10,Wearables,2,399,210,0.15,Online Store,Returning Customer,No,678.3,420,258.3
+APL100038,2025-10-30,North America,Canada,iPhone 16,iPhone,7,799,430,0.05,Retail Store,Business,No,5313.35,3010,2303.35
+APL100334,2025-10-30,Asia Pacific,India,iPhone 16 Pro,iPhone,7,999,540,0.1,Online Store,New Customer,No,6293.7,3780,2513.7
+APL100553,2025-10-30,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,4,1199,650,0.1,Authorized Reseller,New Customer,No,4316.4,2600,1716.4
+APL100388,2025-10-31,Europe,Germany,AirPods Pro 2,Accessories,7,249,120,0.1,Online Store,New Customer,No,1568.7,840,728.7
+APL100545,2025-10-31,North America,Canada,iPhone 16 Pro Max,iPhone,6,1199,650,0.1,Retail Store,Returning Customer,No,6474.6,3900,2574.6
+APL100101,2025-10-31,North America,Canada,AirPods Pro 2,Accessories,2,249,120,0.15,Authorized Reseller,Business,No,423.3,240,183.3
+APL100084,2025-10-31,Asia Pacific,Australia,Apple Watch Ultra 2,Wearables,1,799,430,0.0,Authorized Reseller,Returning Customer,No,799.0,430,369.0
+APL100090,2025-10-31,Europe,United Kingdom,AirPods Pro 2,Accessories,3,249,120,0.0,Authorized Reseller,Returning Customer,Yes,747.0,360,387.0
+APL101097,2025-11-01,North America,Canada,iPad Air,iPad,8,599,350,0.2,Retail Store,New Customer,No,3833.6,2800,1033.6
+APL100611,2025-11-01,Asia Pacific,Australia,iPad Pro,iPad,8,999,590,0.1,Retail Store,New Customer,No,7192.8,4720,2472.8
+APL100582,2025-11-01,Europe,Germany,AirPods 4,Accessories,4,129,62,0.0,Authorized Reseller,Returning Customer,No,516.0,248,268.0
+APL101080,2025-11-02,Europe,Germany,MacBook Air M3,Mac,7,1099,690,0.0,Online Store,Returning Customer,No,7693.0,4830,2863.0
+APL101016,2025-11-02,North America,Canada,iPad Air,iPad,6,599,350,0.15,Online Store,Returning Customer,No,3054.9,2100,954.9
+APL100816,2025-11-02,Europe,Germany,MacBook Air M3,Mac,1,1099,690,0.15,Authorized Reseller,Returning Customer,No,934.15,690,244.15
+APL100868,2025-11-02,Europe,Germany,iPhone 16 Pro,iPhone,3,999,540,0.0,Retail Store,Returning Customer,No,2997.0,1620,1377.0
+APL100589,2025-11-02,Greater China,China,Apple Watch Ultra 2,Wearables,5,799,430,0.05,Online Store,New Customer,No,3795.25,2150,1645.25
+APL100019,2025-11-03,North America,Canada,iPhone 16 Pro Max,iPhone,1,1199,650,0.15,Authorized Reseller,Returning Customer,No,1019.15,650,369.15
+APL101125,2025-11-03,Greater China,China,Apple TV 4K,Accessories,8,129,75,0.0,Retail Store,Returning Customer,Yes,1032.0,600,432.0
+APL100513,2025-11-03,North America,Canada,Apple TV 4K,Accessories,4,129,75,0.1,Retail Store,New Customer,No,464.4,300,164.4
+APL100963,2025-11-03,Greater China,Hong Kong,Apple Watch Series 10,Wearables,7,399,210,0.05,Online Store,New Customer,No,2653.35,1470,1183.35
+APL101086,2025-11-03,North America,Canada,AirPods Pro 2,Accessories,3,249,120,0.05,Online Store,Returning Customer,No,709.65,360,349.65
+APL100459,2025-11-03,North America,Canada,iPhone 16,iPhone,7,799,430,0.0,Online Store,New Customer,No,5593.0,3010,2583.0
+APL101500,2025-11-04,North America,United States,Apple Watch Ultra 2,Wearables,7,799,430,0.1,Online Store,New Customer,No,5033.7,3010,2023.7
+APL101093,2025-11-04,North America,Canada,AirPods 4,Accessories,5,129,62,0.15,Online Store,Returning Customer,No,548.25,310,238.25
+APL100590,2025-11-04,Europe,Germany,iPhone 16 Pro Max,iPhone,3,1199,650,0.0,Authorized Reseller,Returning Customer,No,3597.0,1950,1647.0
+APL101024,2025-11-04,Greater China,Hong Kong,AirPods Pro 2,Accessories,5,249,120,0.0,Authorized Reseller,Returning Customer,No,1245.0,600,645.0
+APL101126,2025-11-04,Asia Pacific,Australia,iPhone 16,iPhone,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL100093,2025-11-04,Europe,United Kingdom,AirPods 4,Accessories,6,129,62,0.15,Retail Store,Returning Customer,No,657.9,372,285.9
+APL100361,2025-11-05,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.0,Authorized Reseller,New Customer,No,7194.0,3900,3294.0
+APL100723,2025-11-05,North America,Canada,AirPods 4,Accessories,1,129,62,0.05,Online Store,Returning Customer,No,122.55,62,60.55
+APL100865,2025-11-05,Asia Pacific,Japan,AirPods Pro 2,Accessories,6,249,120,0.05,Online Store,Returning Customer,No,1419.3,720,699.3
+APL100775,2025-11-05,Asia Pacific,Australia,AirPods 4,Accessories,1,129,62,0.15,Online Store,Returning Customer,No,109.65,62,47.65
+APL101144,2025-11-05,North America,Canada,MacBook Air M3,Mac,3,1099,690,0.0,Online Store,New Customer,No,3297.0,2070,1227.0
+APL100477,2025-11-06,Europe,Germany,AirPods 4,Accessories,3,129,62,0.1,Online Store,Business,No,348.3,186,162.3
+APL101163,2025-11-06,Greater China,Hong Kong,AirPods 4,Accessories,4,129,62,0.05,Online Store,New Customer,No,490.2,248,242.2
+APL100650,2025-11-06,Europe,Germany,AirPods 4,Accessories,4,129,62,0.0,Retail Store,New Customer,No,516.0,248,268.0
+APL100856,2025-11-07,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.2,Authorized Reseller,Returning Customer,No,3196.8,2160,1036.8
+APL100780,2025-11-07,North America,United States,Apple TV 4K,Accessories,8,129,75,0.0,Online Store,New Customer,No,1032.0,600,432.0
+APL100560,2025-11-07,Greater China,Hong Kong,MacBook Pro 14,Mac,6,1999,1280,0.1,Online Store,Business,No,10794.6,7680,3114.6
+APL101465,2025-11-07,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.1,Online Store,New Customer,No,1798.2,1080,718.2
+APL101158,2025-11-07,North America,Canada,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,New Customer,No,2397.0,1290,1107.0
+APL101007,2025-11-07,North America,United States,MacBook Pro 14,Mac,6,1999,1280,0.1,Online Store,Returning Customer,No,10794.6,7680,3114.6
+APL101150,2025-11-07,North America,Canada,MacBook Air M3,Mac,8,1099,690,0.1,Online Store,Returning Customer,No,7912.8,5520,2392.8
+APL100297,2025-11-07,North America,Canada,Apple Watch Series 10,Wearables,7,399,210,0.2,Online Store,Returning Customer,No,2234.4,1470,764.4
+APL100882,2025-11-07,Greater China,Hong Kong,AirPods Pro 2,Accessories,7,249,120,0.1,Retail Store,Returning Customer,No,1568.7,840,728.7
+APL101401,2025-11-08,Asia Pacific,Singapore,AirPods 4,Accessories,8,129,62,0.1,Retail Store,Returning Customer,No,928.8,496,432.8
+APL100643,2025-11-08,North America,Canada,AirPods 4,Accessories,4,129,62,0.05,Online Store,Returning Customer,No,490.2,248,242.2
+APL101127,2025-11-08,North America,United States,MacBook Pro 14,Mac,4,1999,1280,0.0,Retail Store,Business,No,7996.0,5120,2876.0
+APL101314,2025-11-08,North America,Canada,AirPods 4,Accessories,3,129,62,0.15,Retail Store,Returning Customer,No,328.95,186,142.95
+APL100835,2025-11-08,Europe,Germany,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Retail Store,New Customer,No,1199.0,650,549.0
+APL101310,2025-11-08,North America,United States,iPad Pro,iPad,1,999,590,0.0,Authorized Reseller,Returning Customer,No,999.0,590,409.0
+APL100146,2025-11-08,Greater China,China,iPad Pro,iPad,2,999,590,0.05,Online Store,Returning Customer,No,1898.1,1180,718.1
+APL100151,2025-11-09,Europe,Germany,iPhone 16,iPhone,7,799,430,0.1,Online Store,Returning Customer,No,5033.7,3010,2023.7
+APL101042,2025-11-09,North America,United States,Apple Watch Series 10,Wearables,8,399,210,0.15,Retail Store,Business,No,2713.2,1680,1033.2
+APL100125,2025-11-09,Asia Pacific,Japan,iPhone 16 Pro,iPhone,1,999,540,0.1,Online Store,Returning Customer,No,899.1,540,359.1
+APL101347,2025-11-09,North America,United States,Apple Watch Ultra 2,Wearables,8,799,430,0.0,Online Store,New Customer,No,6392.0,3440,2952.0
+APL100232,2025-11-09,Asia Pacific,Australia,iPhone 16,iPhone,3,799,430,0.0,Authorized Reseller,New Customer,No,2397.0,1290,1107.0
+APL100006,2025-11-10,North America,United States,Apple Watch Ultra 2,Wearables,5,799,430,0.15,Online Store,New Customer,No,3395.75,2150,1245.75
+APL100610,2025-11-10,North America,United States,iPhone 16 Pro,iPhone,7,999,540,0.0,Retail Store,New Customer,No,6993.0,3780,3213.0
+APL100037,2025-11-10,Asia Pacific,India,iPad Air,iPad,5,599,350,0.1,Retail Store,Returning Customer,No,2695.5,1750,945.5
+APL101247,2025-11-10,North America,United States,AirPods 4,Accessories,3,129,62,0.05,Online Store,New Customer,No,367.65,186,181.65
+APL101292,2025-11-10,Asia Pacific,India,iPhone 16,iPhone,7,799,430,0.0,Online Store,Business,No,5593.0,3010,2583.0
+APL100668,2025-11-11,Europe,United Kingdom,iPhone 16,iPhone,6,799,430,0.1,Authorized Reseller,New Customer,No,4314.6,2580,1734.6
+APL101419,2025-11-11,North America,Canada,iPhone 16,iPhone,6,799,430,0.0,Online Store,Business,No,4794.0,2580,2214.0
+APL101486,2025-11-11,Greater China,China,iPhone 16 Pro,iPhone,3,999,540,0.2,Online Store,Returning Customer,No,2397.6,1620,777.6
+APL100829,2025-11-12,Greater China,China,AirPods Pro 2,Accessories,7,249,120,0.0,Online Store,New Customer,No,1743.0,840,903.0
+APL101280,2025-11-12,Europe,United Kingdom,Apple Watch Series 10,Wearables,7,399,210,0.0,Retail Store,New Customer,No,2793.0,1470,1323.0
+APL100427,2025-11-12,Europe,Germany,iPhone 16,iPhone,4,799,430,0.0,Online Store,Returning Customer,No,3196.0,1720,1476.0
+APL100504,2025-11-13,Asia Pacific,Australia,iPad Pro,iPad,5,999,590,0.1,Retail Store,Returning Customer,No,4495.5,2950,1545.5
+APL101325,2025-11-13,Europe,Germany,iPhone 16 Pro,iPhone,5,999,540,0.05,Authorized Reseller,New Customer,No,4745.25,2700,2045.25
+APL100492,2025-11-13,North America,Canada,iPhone 16,iPhone,1,799,430,0.1,Online Store,Returning Customer,No,719.1,430,289.1
+APL101214,2025-11-13,North America,Canada,iPhone 16,iPhone,2,799,430,0.0,Retail Store,New Customer,No,1598.0,860,738.0
+APL101023,2025-11-14,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,5,1199,650,0.05,Online Store,Business,No,5695.25,3250,2445.25
+APL100921,2025-11-15,North America,Canada,iPhone 16 Pro,iPhone,2,999,540,0.2,Authorized Reseller,New Customer,No,1598.4,1080,518.4
+APL101408,2025-11-16,North America,Canada,MacBook Air M3,Mac,4,1099,690,0.2,Online Store,New Customer,No,3516.8,2760,756.8
+APL101245,2025-11-16,Europe,United Kingdom,Apple Watch Series 10,Wearables,1,399,210,0.15,Online Store,New Customer,No,339.15,210,129.15
+APL100396,2025-11-16,North America,United States,AirPods Pro 2,Accessories,4,249,120,0.0,Retail Store,New Customer,No,996.0,480,516.0
+APL100558,2025-11-16,Asia Pacific,Singapore,AirPods Pro 2,Accessories,3,249,120,0.15,Retail Store,Returning Customer,No,634.95,360,274.95
+APL100812,2025-11-17,Asia Pacific,Singapore,iPhone 16,iPhone,5,799,430,0.05,Online Store,Business,No,3795.25,2150,1645.25
+APL100781,2025-11-17,North America,Canada,iPhone 16,iPhone,3,799,430,0.05,Online Store,New Customer,No,2277.15,1290,987.15
+APL101201,2025-11-17,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.0,Retail Store,Business,No,1998.0,1080,918.0
+APL100517,2025-11-18,North America,United States,iPad Air,iPad,4,599,350,0.05,Online Store,Returning Customer,No,2276.2,1400,876.2
+APL101371,2025-11-18,North America,Canada,iPhone 16 Pro,iPhone,1,999,540,0.1,Online Store,New Customer,No,899.1,540,359.1
+APL101141,2025-11-18,North America,Canada,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,Returning Customer,No,4396.0,2760,1636.0
+APL100904,2025-11-19,North America,Canada,MacBook Pro 14,Mac,6,1999,1280,0.0,Online Store,Business,No,11994.0,7680,4314.0
+APL101324,2025-11-20,Greater China,China,iPhone 16,iPhone,8,799,430,0.1,Online Store,Returning Customer,No,5752.8,3440,2312.8
+APL101375,2025-11-20,Europe,France,iPad Air,iPad,6,599,350,0.0,Authorized Reseller,Returning Customer,No,3594.0,2100,1494.0
+APL101004,2025-11-20,Asia Pacific,Australia,iPhone 16 Pro,iPhone,6,999,540,0.05,Authorized Reseller,Returning Customer,No,5694.3,3240,2454.3
+APL100375,2025-11-20,Europe,United Kingdom,MacBook Pro 14,Mac,3,1999,1280,0.0,Online Store,New Customer,No,5997.0,3840,2157.0
+APL100035,2025-11-21,Greater China,China,Apple TV 4K,Accessories,7,129,75,0.0,Retail Store,New Customer,No,903.0,525,378.0
+APL100565,2025-11-21,North America,Canada,Apple TV 4K,Accessories,8,129,75,0.05,Online Store,Business,No,980.4,600,380.4
+APL100358,2025-11-22,Europe,Germany,MacBook Pro 14,Mac,1,1999,1280,0.05,Retail Store,Returning Customer,No,1899.05,1280,619.05
+APL100048,2025-11-22,North America,Canada,iPad Pro,iPad,7,999,590,0.0,Online Store,New Customer,No,6993.0,4130,2863.0
+APL100362,2025-11-22,Europe,France,iPhone 16 Pro Max,iPhone,8,1199,650,0.1,Retail Store,Returning Customer,No,8632.8,5200,3432.8
+APL101389,2025-11-22,Asia Pacific,Australia,Apple Watch Series 10,Wearables,1,399,210,0.1,Retail Store,Returning Customer,No,359.1,210,149.1
+APL100389,2025-11-22,North America,United States,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,Returning Customer,No,4396.0,2760,1636.0
+APL100364,2025-11-23,Greater China,Hong Kong,iPad Air,iPad,1,599,350,0.1,Retail Store,New Customer,No,539.1,350,189.1
+APL101304,2025-11-23,Asia Pacific,Singapore,iPhone 16 Pro Max,iPhone,1,1199,650,0.0,Retail Store,New Customer,No,1199.0,650,549.0
+APL100579,2025-11-23,North America,Canada,Apple Watch Series 10,Wearables,2,399,210,0.05,Online Store,New Customer,No,758.1,420,338.1
+APL101471,2025-11-24,North America,Canada,AirPods Pro 2,Accessories,5,249,120,0.05,Online Store,Returning Customer,No,1182.75,600,582.75
+APL100828,2025-11-24,Asia Pacific,India,iPhone 16 Pro Max,iPhone,8,1199,650,0.05,Online Store,Returning Customer,No,9112.4,5200,3912.4
+APL100095,2025-11-24,North America,Canada,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,Returning Customer,No,2198.0,1380,818.0
+APL100740,2025-11-24,Europe,France,MacBook Air M3,Mac,6,1099,690,0.05,Online Store,New Customer,No,6264.3,4140,2124.3
+APL100304,2025-11-24,North America,Canada,Apple TV 4K,Accessories,7,129,75,0.0,Online Store,Returning Customer,No,903.0,525,378.0
+APL101384,2025-11-24,Greater China,China,MacBook Air M3,Mac,6,1099,690,0.05,Authorized Reseller,New Customer,Yes,6264.3,4140,2124.3
+APL100179,2025-11-25,Europe,Germany,iPhone 16,iPhone,2,799,430,0.15,Online Store,Business,No,1358.3,860,498.3
+APL101315,2025-11-26,Europe,Germany,iPhone 16,iPhone,5,799,430,0.05,Authorized Reseller,Returning Customer,No,3795.25,2150,1645.25
+APL101428,2025-11-26,Asia Pacific,Australia,iPhone 16,iPhone,8,799,430,0.15,Retail Store,Returning Customer,No,5433.2,3440,1993.2
+APL101206,2025-11-26,Greater China,Hong Kong,Apple Watch Series 10,Wearables,1,399,210,0.1,Retail Store,New Customer,Yes,359.1,210,149.1
+APL101037,2025-11-26,North America,United States,iPhone 16 Pro Max,iPhone,4,1199,650,0.05,Retail Store,Business,No,4556.2,2600,1956.2
+APL100220,2025-11-26,North America,United States,iPhone 16 Pro Max,iPhone,8,1199,650,0.0,Retail Store,New Customer,No,9592.0,5200,4392.0
+APL100592,2025-11-26,Asia Pacific,Japan,iPhone 16 Pro Max,iPhone,2,1199,650,0.0,Online Store,New Customer,Yes,2398.0,1300,1098.0
+APL100067,2025-11-27,Greater China,Hong Kong,MacBook Air M3,Mac,7,1099,690,0.0,Retail Store,Business,No,7693.0,4830,2863.0
+APL100345,2025-11-27,Europe,France,MacBook Pro 14,Mac,8,1999,1280,0.05,Retail Store,New Customer,No,15192.4,10240,4952.4
+APL101154,2025-11-28,North America,United States,MacBook Air M3,Mac,4,1099,690,0.05,Retail Store,Returning Customer,No,4176.2,2760,1416.2
+APL101108,2025-11-28,North America,Canada,Apple Watch Series 10,Wearables,1,399,210,0.15,Online Store,Returning Customer,No,339.15,210,129.15
+APL101390,2025-11-28,Asia Pacific,Japan,iPad Air,iPad,8,599,350,0.05,Online Store,New Customer,No,4552.4,2800,1752.4
+APL101287,2025-11-28,Greater China,Hong Kong,AirPods Pro 2,Accessories,6,249,120,0.0,Online Store,Business,No,1494.0,720,774.0
+APL100843,2025-11-28,Greater China,Hong Kong,iPad Pro,iPad,6,999,590,0.1,Authorized Reseller,New Customer,No,5394.6,3540,1854.6
+APL100202,2025-11-28,North America,United States,AirPods Pro 2,Accessories,5,249,120,0.05,Authorized Reseller,New Customer,Yes,1182.75,600,582.75
+APL100840,2025-11-29,North America,United States,iPhone 16 Pro,iPhone,4,999,540,0.1,Online Store,Returning Customer,No,3596.4,2160,1436.4
+APL100943,2025-11-30,North America,Canada,iPhone 16 Pro,iPhone,7,999,540,0.0,Online Store,Returning Customer,No,6993.0,3780,3213.0
+APL100642,2025-12-01,Asia Pacific,India,iPhone 16,iPhone,6,799,430,0.05,Online Store,Returning Customer,No,4554.3,2580,1974.3
+APL101354,2025-12-01,Greater China,Hong Kong,iPhone 16,iPhone,2,799,430,0.0,Retail Store,New Customer,No,1598.0,860,738.0
+APL100153,2025-12-01,North America,United States,iPhone 16 Pro Max,iPhone,3,1199,650,0.05,Retail Store,Returning Customer,No,3417.15,1950,1467.15
+APL100324,2025-12-01,Greater China,Hong Kong,AirPods 4,Accessories,8,129,62,0.15,Retail Store,Returning Customer,No,877.2,496,381.2
+APL100529,2025-12-01,Greater China,Hong Kong,AirPods 4,Accessories,2,129,62,0.1,Retail Store,Business,No,232.2,124,108.2
+APL101170,2025-12-01,Greater China,Hong Kong,MacBook Air M3,Mac,8,1099,690,0.1,Online Store,Business,No,7912.8,5520,2392.8
+APL100969,2025-12-02,Asia Pacific,Australia,MacBook Air M3,Mac,2,1099,690,0.0,Retail Store,Returning Customer,No,2198.0,1380,818.0
+APL100669,2025-12-02,Greater China,China,MacBook Air M3,Mac,2,1099,690,0.15,Retail Store,Business,No,1868.3,1380,488.3
+APL100715,2025-12-02,Asia Pacific,Singapore,AirPods 4,Accessories,6,129,62,0.1,Authorized Reseller,New Customer,No,696.6,372,324.6
+APL101103,2025-12-02,Europe,United Kingdom,iPad Air,iPad,8,599,350,0.1,Retail Store,New Customer,No,4312.8,2800,1512.8
+APL100804,2025-12-02,Europe,Germany,iPhone 16 Pro,iPhone,3,999,540,0.0,Online Store,Returning Customer,No,2997.0,1620,1377.0
+APL101081,2025-12-02,Europe,Germany,iPhone 16 Pro Max,iPhone,2,1199,650,0.05,Authorized Reseller,Returning Customer,No,2278.1,1300,978.1
+APL101006,2025-12-03,Europe,France,iPhone 16 Pro,iPhone,7,999,540,0.15,Authorized Reseller,New Customer,No,5944.05,3780,2164.05
+APL100530,2025-12-03,Europe,United Kingdom,MacBook Pro 14,Mac,4,1999,1280,0.0,Retail Store,New Customer,Yes,7996.0,5120,2876.0
+APL100061,2025-12-03,North America,United States,iPad Air,iPad,6,599,350,0.05,Online Store,Business,No,3414.3,2100,1314.3
+APL100733,2025-12-03,Europe,United Kingdom,iPad Air,iPad,5,599,350,0.15,Retail Store,Returning Customer,No,2545.75,1750,795.75
+APL100452,2025-12-04,Europe,United Kingdom,iPad Air,iPad,3,599,350,0.0,Online Store,Returning Customer,No,1797.0,1050,747.0
+APL100527,2025-12-04,North America,United States,iPhone 16,iPhone,7,799,430,0.1,Online Store,Returning Customer,No,5033.7,3010,2023.7
+APL100586,2025-12-04,Greater China,China,AirPods 4,Accessories,3,129,62,0.0,Authorized Reseller,New Customer,No,387.0,186,201.0
+APL101262,2025-12-04,North America,United States,AirPods Pro 2,Accessories,3,249,120,0.0,Retail Store,Returning Customer,No,747.0,360,387.0
+APL100577,2025-12-04,Europe,United Kingdom,AirPods 4,Accessories,3,129,62,0.1,Authorized Reseller,Returning Customer,No,348.3,186,162.3
+APL100264,2025-12-04,Greater China,China,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,Business,No,4396.0,2760,1636.0
+APL101067,2025-12-04,Asia Pacific,India,iPhone 16 Pro,iPhone,7,999,540,0.05,Retail Store,Business,No,6643.35,3780,2863.35
+APL100438,2025-12-05,Greater China,Hong Kong,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Online Store,New Customer,No,5995.0,3250,2745.0
+APL100024,2025-12-05,Asia Pacific,Singapore,iPad Air,iPad,5,599,350,0.15,Authorized Reseller,Returning Customer,No,2545.75,1750,795.75
+APL101182,2025-12-05,Asia Pacific,Singapore,iPhone 16,iPhone,4,799,430,0.05,Retail Store,New Customer,No,3036.2,1720,1316.2
+APL100499,2025-12-05,Greater China,Hong Kong,MacBook Air M3,Mac,8,1099,690,0.2,Retail Store,Returning Customer,No,7033.6,5520,1513.6
+APL100862,2025-12-05,Asia Pacific,Singapore,iPhone 16,iPhone,7,799,430,0.05,Retail Store,New Customer,No,5313.35,3010,2303.35
+APL100421,2025-12-05,Europe,France,AirPods 4,Accessories,4,129,62,0.1,Retail Store,New Customer,No,464.4,248,216.4
+APL101143,2025-12-06,Europe,France,iPhone 16,iPhone,4,799,430,0.0,Online Store,Returning Customer,No,3196.0,1720,1476.0
+APL100722,2025-12-06,North America,Canada,MacBook Pro 14,Mac,5,1999,1280,0.0,Authorized Reseller,New Customer,No,9995.0,6400,3595.0
+APL100693,2025-12-06,North America,United States,iPhone 16,iPhone,5,799,430,0.0,Retail Store,New Customer,Yes,3995.0,2150,1845.0
+APL100491,2025-12-07,Greater China,Hong Kong,iPad Air,iPad,2,599,350,0.1,Retail Store,New Customer,No,1078.2,700,378.2
+APL101273,2025-12-07,North America,United States,AirPods 4,Accessories,5,129,62,0.0,Authorized Reseller,New Customer,Yes,645.0,310,335.0
+APL100470,2025-12-07,North America,Canada,Apple TV 4K,Accessories,8,129,75,0.0,Online Store,New Customer,No,1032.0,600,432.0
+APL100764,2025-12-08,Asia Pacific,Japan,iPhone 16 Pro,iPhone,5,999,540,0.1,Retail Store,New Customer,No,4495.5,2700,1795.5
+APL100409,2025-12-08,Europe,France,MacBook Pro 14,Mac,3,1999,1280,0.0,Online Store,Returning Customer,No,5997.0,3840,2157.0
+APL100382,2025-12-08,Europe,France,AirPods 4,Accessories,4,129,62,0.0,Retail Store,Returning Customer,No,516.0,248,268.0
+APL100754,2025-12-08,Europe,Germany,Apple Watch Series 10,Wearables,2,399,210,0.0,Online Store,New Customer,No,798.0,420,378.0
+APL100680,2025-12-08,Europe,Germany,iPhone 16,iPhone,2,799,430,0.0,Authorized Reseller,New Customer,No,1598.0,860,738.0
+APL101443,2025-12-08,Asia Pacific,India,AirPods 4,Accessories,3,129,62,0.15,Online Store,Returning Customer,No,328.95,186,142.95
+APL100348,2025-12-08,Asia Pacific,India,iPad Air,iPad,3,599,350,0.05,Online Store,Returning Customer,Yes,1707.15,1050,657.15
+APL100286,2025-12-09,Asia Pacific,Japan,iPad Pro,iPad,4,999,590,0.1,Retail Store,New Customer,No,3596.4,2360,1236.4
+APL100319,2025-12-09,North America,Canada,iPhone 16,iPhone,4,799,430,0.0,Online Store,Returning Customer,No,3196.0,1720,1476.0
+APL100181,2025-12-09,North America,United States,AirPods Pro 2,Accessories,7,249,120,0.05,Online Store,New Customer,No,1655.85,840,815.85
+APL101447,2025-12-09,North America,United States,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,Returning Customer,No,4396.0,2760,1636.0
+APL100936,2025-12-10,North America,Canada,iPhone 16 Pro,iPhone,3,999,540,0.1,Authorized Reseller,Business,No,2697.3,1620,1077.3
+APL101109,2025-12-10,North America,Canada,AirPods Pro 2,Accessories,5,249,120,0.05,Authorized Reseller,Returning Customer,No,1182.75,600,582.75
+APL100081,2025-12-10,Asia Pacific,India,iPhone 16 Pro,iPhone,8,999,540,0.1,Retail Store,New Customer,No,7192.8,4320,2872.8
+APL100694,2025-12-12,North America,United States,iPad Air,iPad,2,599,350,0.1,Online Store,Returning Customer,No,1078.2,700,378.2
+APL100926,2025-12-12,Greater China,China,iPad Air,iPad,4,599,350,0.2,Retail Store,Business,No,1916.8,1400,516.8
+APL100383,2025-12-12,North America,United States,AirPods Pro 2,Accessories,6,249,120,0.05,Online Store,New Customer,No,1419.3,720,699.3
+APL100949,2025-12-12,Greater China,China,AirPods 4,Accessories,8,129,62,0.05,Online Store,New Customer,No,980.4,496,484.4
+APL100763,2025-12-13,Asia Pacific,Australia,iPhone 16,iPhone,8,799,430,0.0,Online Store,Business,No,6392.0,3440,2952.0
+APL101421,2025-12-13,Europe,United Kingdom,iPhone 16 Pro Max,iPhone,8,1199,650,0.05,Authorized Reseller,New Customer,No,9112.4,5200,3912.4
+APL100965,2025-12-13,North America,United States,iPhone 16 Pro Max,iPhone,6,1199,650,0.0,Online Store,New Customer,No,7194.0,3900,3294.0
+APL100640,2025-12-13,North America,Canada,MacBook Pro 14,Mac,5,1999,1280,0.0,Online Store,New Customer,No,9995.0,6400,3595.0
+APL100571,2025-12-13,Europe,France,Apple Watch Ultra 2,Wearables,8,799,430,0.1,Online Store,New Customer,No,5752.8,3440,2312.8
+APL100776,2025-12-14,North America,United States,MacBook Pro 14,Mac,6,1999,1280,0.15,Online Store,Returning Customer,No,10194.9,7680,2514.9
+APL101295,2025-12-14,Greater China,China,AirPods 4,Accessories,7,129,62,0.0,Authorized Reseller,Returning Customer,No,903.0,434,469.0
+APL100340,2025-12-14,Europe,France,MacBook Pro 14,Mac,3,1999,1280,0.1,Online Store,Returning Customer,No,5397.3,3840,1557.3
+APL100671,2025-12-14,Asia Pacific,Australia,iPhone 16 Pro Max,iPhone,6,1199,650,0.05,Online Store,Returning Customer,No,6834.3,3900,2934.3
+APL101269,2025-12-14,Asia Pacific,Japan,AirPods 4,Accessories,3,129,62,0.0,Online Store,New Customer,No,387.0,186,201.0
+APL101440,2025-12-15,Greater China,China,iPhone 16 Pro Max,iPhone,1,1199,650,0.05,Authorized Reseller,New Customer,No,1139.05,650,489.05
+APL100293,2025-12-15,Asia Pacific,Singapore,iPad Air,iPad,6,599,350,0.05,Online Store,New Customer,No,3414.3,2100,1314.3
+APL100448,2025-12-15,Asia Pacific,Australia,Apple Watch Series 10,Wearables,5,399,210,0.15,Authorized Reseller,New Customer,No,1695.75,1050,645.75
+APL101083,2025-12-16,Europe,France,Apple Watch Series 10,Wearables,2,399,210,0.05,Online Store,New Customer,No,758.1,420,338.1
+APL100274,2025-12-16,Europe,France,Apple Watch Series 10,Wearables,3,399,210,0.1,Retail Store,Returning Customer,Yes,1077.3,630,447.3
+APL101054,2025-12-16,Asia Pacific,Australia,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,Returning Customer,No,4396.0,2760,1636.0
+APL100684,2025-12-16,North America,Canada,MacBook Pro 14,Mac,4,1999,1280,0.0,Online Store,Business,No,7996.0,5120,2876.0
+APL100751,2025-12-17,Asia Pacific,India,iPhone 16,iPhone,3,799,430,0.05,Retail Store,Business,No,2277.15,1290,987.15
+APL100451,2025-12-17,Europe,United Kingdom,Apple Watch Series 10,Wearables,7,399,210,0.15,Online Store,New Customer,No,2374.05,1470,904.05
+APL100195,2025-12-17,Europe,France,iPad Pro,iPad,2,999,590,0.2,Online Store,Business,No,1598.4,1180,418.4
+APL101448,2025-12-17,Europe,France,MacBook Pro 14,Mac,1,1999,1280,0.0,Online Store,Returning Customer,No,1999.0,1280,719.0
+APL100649,2025-12-17,Europe,Germany,iPhone 16 Pro,iPhone,8,999,540,0.05,Authorized Reseller,New Customer,No,7592.4,4320,3272.4
+APL101223,2025-12-17,Asia Pacific,Australia,iPhone 16 Pro Max,iPhone,4,1199,650,0.2,Retail Store,New Customer,No,3836.8,2600,1236.8
+APL101376,2025-12-17,Europe,United Kingdom,iPhone 16,iPhone,5,799,430,0.15,Online Store,Returning Customer,No,3395.75,2150,1245.75
+APL100683,2025-12-17,North America,Canada,MacBook Air M3,Mac,4,1099,690,0.0,Retail Store,New Customer,No,4396.0,2760,1636.0
+APL100515,2025-12-17,Europe,Germany,AirPods Pro 2,Accessories,6,249,120,0.05,Retail Store,New Customer,No,1419.3,720,699.3
+APL101377,2025-12-18,North America,Canada,Apple Watch Series 10,Wearables,4,399,210,0.1,Online Store,New Customer,No,1436.4,840,596.4
+APL100853,2025-12-18,Asia Pacific,India,iPhone 16 Pro Max,iPhone,7,1199,650,0.15,Retail Store,Returning Customer,No,7134.05,4550,2584.05
+APL101243,2025-12-18,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.15,Online Store,Business,No,4670.75,3450,1220.75
+APL100337,2025-12-18,Asia Pacific,India,MacBook Pro 14,Mac,4,1999,1280,0.05,Retail Store,New Customer,No,7596.2,5120,2476.2
+APL100503,2025-12-18,North America,Canada,iPhone 16,iPhone,2,799,430,0.1,Authorized Reseller,Returning Customer,No,1438.2,860,578.2
+APL100999,2025-12-18,Europe,France,iPhone 16 Pro Max,iPhone,5,1199,650,0.1,Online Store,Returning Customer,No,5395.5,3250,2145.5
+APL101210,2025-12-18,Asia Pacific,Singapore,iPhone 16 Pro,iPhone,7,999,540,0.1,Authorized Reseller,Business,Yes,6293.7,3780,2513.7
+APL100200,2025-12-18,North America,United States,AirPods Pro 2,Accessories,4,249,120,0.05,Authorized Reseller,Returning Customer,No,946.2,480,466.2
+APL101369,2025-12-18,North America,Canada,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL100466,2025-12-19,Europe,United Kingdom,AirPods 4,Accessories,3,129,62,0.0,Online Store,New Customer,No,387.0,186,201.0
+APL100609,2025-12-19,Asia Pacific,Japan,iPhone 16 Pro,iPhone,4,999,540,0.05,Online Store,New Customer,No,3796.2,2160,1636.2
+APL100797,2025-12-20,North America,United States,iPad Pro,iPad,5,999,590,0.05,Retail Store,New Customer,No,4745.25,2950,1795.25
+APL100208,2025-12-20,Europe,Germany,iPhone 16,iPhone,6,799,430,0.1,Retail Store,Business,No,4314.6,2580,1734.6
+APL100417,2025-12-20,Asia Pacific,India,iPad Pro,iPad,4,999,590,0.0,Retail Store,Returning Customer,No,3996.0,2360,1636.0
+APL100861,2025-12-20,North America,Canada,MacBook Air M3,Mac,5,1099,690,0.0,Retail Store,Business,No,5495.0,3450,2045.0
+APL100064,2025-12-20,Europe,United Kingdom,AirPods Pro 2,Accessories,3,249,120,0.1,Online Store,New Customer,No,672.3,360,312.3
+APL100355,2025-12-20,North America,United States,MacBook Pro 14,Mac,4,1999,1280,0.05,Online Store,Returning Customer,No,7596.2,5120,2476.2
+APL101226,2025-12-20,North America,United States,AirPods 4,Accessories,7,129,62,0.0,Authorized Reseller,Business,No,903.0,434,469.0
+APL100404,2025-12-21,North America,Canada,AirPods Pro 2,Accessories,4,249,120,0.05,Retail Store,New Customer,No,946.2,480,466.2
+APL101233,2025-12-21,Greater China,Hong Kong,Apple Watch Series 10,Wearables,2,399,210,0.15,Authorized Reseller,Business,No,678.3,420,258.3
+APL100959,2025-12-21,Greater China,Hong Kong,iPhone 16,iPhone,3,799,430,0.0,Online Store,New Customer,No,2397.0,1290,1107.0
+APL100046,2025-12-21,North America,Canada,Apple TV 4K,Accessories,7,129,75,0.05,Retail Store,Returning Customer,No,857.85,525,332.85
+APL100947,2025-12-22,North America,Canada,iPhone 16 Pro,iPhone,6,999,540,0.1,Online Store,Returning Customer,No,5394.6,3240,2154.6
+APL100325,2025-12-22,Greater China,China,iPad Air,iPad,4,599,350,0.0,Retail Store,Business,No,2396.0,1400,996.0
+APL100441,2025-12-22,Europe,France,iPhone 16 Pro,iPhone,4,999,540,0.05,Retail Store,Returning Customer,No,3796.2,2160,1636.2
+APL101250,2025-12-23,Europe,United Kingdom,AirPods 4,Accessories,5,129,62,0.05,Authorized Reseller,New Customer,No,612.75,310,302.75
+APL101475,2025-12-23,Greater China,Hong Kong,MacBook Pro 14,Mac,4,1999,1280,0.05,Online Store,Returning Customer,No,7596.2,5120,2476.2
+APL100012,2025-12-23,North America,Canada,AirPods Pro 2,Accessories,4,249,120,0.05,Retail Store,New Customer,No,946.2,480,466.2
+APL101381,2025-12-24,North America,United States,MacBook Pro 14,Mac,6,1999,1280,0.1,Retail Store,Returning Customer,No,10794.6,7680,3114.6
+APL100594,2025-12-24,Europe,France,iPhone 16,iPhone,2,799,430,0.05,Online Store,Returning Customer,No,1518.1,860,658.1
+APL100914,2025-12-24,North America,Canada,MacBook Air M3,Mac,7,1099,690,0.05,Authorized Reseller,Returning Customer,No,7308.35,4830,2478.35
+APL100894,2025-12-24,North America,Canada,MacBook Pro 14,Mac,5,1999,1280,0.1,Retail Store,Returning Customer,Yes,8995.5,6400,2595.5
+APL100851,2025-12-24,Greater China,China,MacBook Air M3,Mac,2,1099,690,0.05,Authorized Reseller,New Customer,No,2088.1,1380,708.1
+APL101198,2025-12-25,Greater China,Hong Kong,AirPods Pro 2,Accessories,7,249,120,0.05,Online Store,Returning Customer,No,1655.85,840,815.85
+APL100141,2025-12-25,North America,Canada,iPhone 16 Pro Max,iPhone,5,1199,650,0.05,Retail Store,Returning Customer,No,5695.25,3250,2445.25
+APL101246,2025-12-26,Asia Pacific,India,iPhone 16 Pro,iPhone,4,999,540,0.0,Online Store,New Customer,No,3996.0,2160,1836.0
+APL100555,2025-12-26,Asia Pacific,India,iPhone 16 Pro Max,iPhone,4,1199,650,0.05,Retail Store,Returning Customer,No,4556.2,2600,1956.2
+APL101457,2025-12-26,Asia Pacific,India,iPhone 16,iPhone,3,799,430,0.0,Online Store,Returning Customer,No,2397.0,1290,1107.0
+APL101228,2025-12-26,Greater China,China,iPhone 16 Pro,iPhone,8,999,540,0.05,Authorized Reseller,Returning Customer,No,7592.4,4320,3272.4
+APL101203,2025-12-26,Asia Pacific,Japan,iPhone 16,iPhone,7,799,430,0.05,Authorized Reseller,Returning Customer,No,5313.35,3010,2303.35
+APL101393,2025-12-26,Asia Pacific,India,MacBook Pro 14,Mac,6,1999,1280,0.0,Online Store,Business,No,11994.0,7680,4314.0
+APL100772,2025-12-27,Europe,Germany,Apple TV 4K,Accessories,7,129,75,0.15,Online Store,Business,No,767.55,525,242.55
+APL100347,2025-12-28,North America,Canada,AirPods 4,Accessories,7,129,62,0.15,Retail Store,Returning Customer,No,767.55,434,333.55
+APL101088,2025-12-28,Europe,France,iPad Air,iPad,4,599,350,0.0,Retail Store,Returning Customer,No,2396.0,1400,996.0
+APL101082,2025-12-28,Greater China,Hong Kong,iPhone 16 Pro,iPhone,2,999,540,0.2,Retail Store,New Customer,No,1598.4,1080,518.4
+APL100265,2025-12-28,North America,United States,iPhone 16 Pro Max,iPhone,5,1199,650,0.0,Online Store,New Customer,No,5995.0,3250,2745.0
+APL100145,2025-12-29,Asia Pacific,India,AirPods 4,Accessories,7,129,62,0.05,Online Store,New Customer,No,857.85,434,423.85
+APL100356,2025-12-29,Asia Pacific,Australia,iPhone 16 Pro Max,iPhone,2,1199,650,0.05,Online Store,Returning Customer,No,2278.1,1300,978.1
+APL100691,2025-12-30,North America,Canada,iPhone 16,iPhone,1,799,430,0.1,Authorized Reseller,New Customer,No,719.1,430,289.1
+APL100511,2025-12-30,North America,Canada,AirPods Pro 2,Accessories,2,249,120,0.0,Authorized Reseller,Returning Customer,No,498.0,240,258.0
+APL101117,2025-12-30,Greater China,Hong Kong,iPad Air,iPad,8,599,350,0.05,Online Store,Returning Customer,No,4552.4,2800,1752.4
+APL101056,2025-12-30,Asia Pacific,Australia,AirPods 4,Accessories,3,129,62,0.0,Retail Store,Returning Customer,No,387.0,186,201.0
+APL100810,2025-12-30,Greater China,China,AirPods 4,Accessories,6,129,62,0.15,Authorized Reseller,Returning Customer,No,657.9,372,285.9
+APL101422,2025-12-30,North America,Canada,iPhone 16 Pro,iPhone,4,999,540,0.0,Retail Store,Business,No,3996.0,2160,1836.0
+APL100161,2025-12-30,Asia Pacific,Singapore,Apple TV 4K,Accessories,6,129,75,0.0,Retail Store,Returning Customer,No,774.0,450,324.0
+APL100401,2025-12-31,North America,United States,iPhone 16,iPhone,4,799,430,0.15,Retail Store,New Customer,No,2716.6,1720,996.6
+APL101336,2025-12-31,North America,Canada,iPhone 16,iPhone,6,799,430,0.0,Authorized Reseller,Business,Yes,4794.0,2580,2214.0
+APL100820,2025-12-31,Europe,United Kingdom,AirPods 4,Accessories,2,129,62,0.0,Authorized Reseller,New Customer,No,258.0,124,134.0
+APL101169,2025-12-31,Europe,France,MacBook Pro 14,Mac,7,1999,1280,0.15,Authorized Reseller,Returning Customer,No,11894.05,8960,2934.05
+APL101346,2025-12-31,North America,United States,AirPods Pro 2,Accessories,7,249,120,0.0,Authorized Reseller,Returning Customer,No,1743.0,840,903.0
